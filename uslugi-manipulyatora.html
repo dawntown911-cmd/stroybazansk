@@ -2108,8 +2108,8 @@
                 </form>
 
                 <div id="cb-del-success" class="cb-success" style="display:none;">
-                    <div style="font-size: 1.05rem; margin-bottom: 6px;">Запрос отправлен. Запись заявки в Google Таблице не подтверждена. Данные сохранены; подтвердите получение у менеджера.</div>
-                    <div style="font-size: 0.82rem; color: var(--muted); margin-bottom: 12px;">Хотите ускорить расчет? Напишите напрямую:</div>
+                    <div style="font-size: 1.05rem; margin-bottom: 6px;">Запрос отправлен. Менеджер свяжется с вами для подтверждения заказа</div>
+                    <div style="font-size: 0.82rem; color: var(--muted); margin-bottom: 12px;">Связаться с менеджером:</div>
                     <div style="display: flex; gap: 8px; justify-content: center; flex-wrap: wrap;">
                         <a class="btn btn-ghost" style="height:34px; padding:0 14px; font-size:0.8rem;" href="https://wa.me/79887328161" target="_blank" rel="noopener">WhatsApp</a>
                         <a class="btn btn-ghost" style="height:34px; padding:0 14px; font-size:0.8rem;" href="https://t.me/TimurSB" target="_blank" rel="noopener">Telegram (@TimurSB)</a>
@@ -2396,11 +2396,40 @@
     }
 
     // Обработка формы вызова
+        function sbRequestButton(handler, formId) {
+      const button = document.querySelector('#' + formId + ' button[type="submit"]');
+      if (!button) return;
+      if (handler.sbButtonHTML === undefined) handler.sbButtonHTML = button.innerHTML;
+      button.disabled = handler.sbState === 'sending' || handler.sbState === 'sent';
+      if (handler.sbState === 'sending') button.textContent = 'Отправляем заявку…';
+      else if (handler.sbState === 'sent') button.textContent = 'Запрос отправлен';
+      else if (handler.sbState === 'uncertain') button.textContent = 'Повторить отправку';
+      else button.innerHTML = handler.sbButtonHTML;
+    }
+    function sbRequestStart(handler, formId) {
+      if (handler.sbState === 'sending' || handler.sbState === 'sent') return false;
+      if (handler.sbState === 'uncertain' && !window.confirm('Предыдущую отправку не удалось подтвердить. Сначала уточните получение у менеджера: +7 (988) 732-81-61. Повторная отправка может создать дубль. Отправить повторно?')) return false;
+      handler.sbState = 'sending';
+      sbRequestButton(handler, formId);
+      return true;
+    }
+    function sbRequestSent(handler, formId) {
+      handler.sbState = 'sent';
+      sbRequestButton(handler, formId);
+    }
+    function sbRequestFailed(handler, formId) {
+      handler.sbState = 'uncertain';
+      sbRequestButton(handler, formId);
+      window.alert('Не удалось подтвердить отправку заявки. Данные сохранены. Свяжитесь с менеджером: +7 (988) 732-81-61 или WhatsApp. Перед повторной отправкой уточните, получена ли заявка.');
+    }
+
     async function handleDeliveryCallback(e) {
         e.preventDefault();
+        if (handleDeliveryCallback.sbState === 'sending' || handleDeliveryCallback.sbState === 'sent') return;
         const name = document.getElementById('cb-del-name').value.trim();
         const phone = document.getElementById('cb-del-phone').value.trim();
         if (!name || !phone) return;
+        if (!sbRequestStart(handleDeliveryCallback, 'deliveryCallbackForm')) return;
 
 
 
@@ -2408,8 +2437,9 @@
         try {
         const googleResponse = await fetch('https://script.google.com/macros/s/AKfycbwJYhnZdgVJFjzk2L7kFlD-GD90Sy7p03V0NKmxp-1KAJM_sPAI1_Agc9jQwyB0HgiEGA/exec', {method:'POST',mode:'no-cors',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:name,phone:phone,source:'uslugi-manipulyatora'})});
         if (googleResponse.type !== 'opaque' && !googleResponse.ok) throw new Error('Google response error');
+        sbRequestSent(handleDeliveryCallback, 'deliveryCallbackForm');
       } catch (error) {
-        window.alert('Не удалось передать заявку в Google Таблицы. Корзина и данные сохранены. Повторите отправку.');
+        sbRequestFailed(handleDeliveryCallback, 'deliveryCallbackForm');
         return;
       }
         document.getElementById('deliveryCallbackForm').style.display = 'none';
