@@ -4,7 +4,7 @@
   <!-- 1. ГЛАВНАЯ СТРАНИЦА -->
   <url>
     <loc>https://stroybazansk.ru/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -12,31 +12,31 @@
   <!-- 2. ОСНОВНЫЕ ТОВАРНЫЕ ХАБЫ КАТАЛОГА -->
   <url>
     <loc>https://stroybazansk.ru/armatura.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/truby.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/tsement-m500.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/fbs-shlakoblok.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/koltsa-zhbi.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -44,19 +44,19 @@
   <!-- 3. РЕГИОНАЛЬНЫЙ КЛАСТЕР: СТАВРОПОЛЬСКИЙ КРАЙ (ЦЕЛЬ №2) -->
   <url>
     <loc>https://stroybazansk.ru/dostavka-armatury-stavropolskiy-kray.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/armatura-stavropol.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/armatura-kochubeevskoe.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -64,25 +64,25 @@
   <!-- 4. СЕРВИСНЫЕ И ИНЖЕНЕРНЫЕ РАЗДЕЛЫ БАЗЫ -->
   <url>
     <loc>https://stroybazansk.ru/spravochnik-gost.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/zadachi-stroyki.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/uslugi-manipulyatora.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/opt-b2b.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -90,25 +90,25 @@
   <!-- 5. ПОСАДОЧНЫЕ СТРАНИЦЫ: АРМАТУРА ПО ДИАМЕТРАМ (ГРУППА 1) -->
   <url>
     <loc>https://stroybazansk.ru/armatura-12mm.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/armatura-10mm.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/armatura-8mm.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/armatura-6mm.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -116,25 +116,25 @@
   <!-- 6. ПОСАДОЧНЫЕ СТРАНИЦЫ: ПРОФИЛЬНЫЕ ТРУБЫ (ГРУППА 1) -->
   <url>
     <loc>https://stroybazansk.ru/truba-40x20x2.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/truba-60x40x3.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/truba-40x40x2.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/truba-80x80x3.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -142,13 +142,13 @@
   <!-- 7. ПОСАДОЧНЫЕ СТРАНИЦЫ: ЦЕМЕНТ М500 (ГРУППА 1) -->
   <url>
     <loc>https://stroybazansk.ru/tsement-m500-d0.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/tsement-m500-d20.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -156,19 +156,19 @@
   <!-- 8. ПОСАДОЧНЫЕ СТРАНИЦЫ: ФБС И ШЛАКОБЛОК (ГРУППА 1) -->
   <url>
     <loc>https://stroybazansk.ru/bloki-fbs-24-4-6.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/bloki-fbs-24-3-6.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/shlakoblok.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -176,19 +176,19 @@
   <!-- 9. ИНТЕРАКТИВНЫЕ ОНЛАЙН-КАЛЬКУЛЯТОРЫ (ГРУППА 2) -->
   <url>
     <loc>https://stroybazansk.ru/kalkulyator-navesa.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/kalkulyator-zabora.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/kalkulyator-fundamenta.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -196,37 +196,37 @@
   <!-- 10. ГОТОВЫЕ ИНЖЕНЕРНЫЕ СМЕТЫ И РАСЧЕТЫ (ГРУППА 3) -->
   <url>
     <loc>https://stroybazansk.ru/raschet-garazha.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/raschet-armopoyasa.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/raschet-monolitnoy-plity.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/raschet-otmostki.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/raschet-septika.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://stroybazansk.ru/raschet-vorot.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -240,7 +240,7 @@
   </url>
   <url>
     <loc>https://stroybazansk.ru/about.html</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
