@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-05 11:01">
+<?xml version='1.0' encoding='UTF-8'?>
+<yml_catalog date="2026-12-05T11:01:00+03:00">
   <shop>
     <name>Стройбаза на Монтажной</name>
     <company>ИП Кардава Тимур Кукуриевич</company>
@@ -7,302 +7,230 @@
     <currencies>
       <currency id="RUR" rate="1"/>
     </currencies>
-    
     <categories>
-      <category id="1">Черный металлопрокат</category>
+      <category id="1">Металлопрокат</category>
       <category id="11" parentId="1">Арматура строительная</category>
       <category id="12" parentId="1">Трубы профильные</category>
-      <category id="2">Цемент и смеси</category>
-      <category id="3">Кирпич и блоки</category>
-      <category id="4">ЖБИ</category>
-      <category id="5">Грузоперевозки</category>
+      <category id="2">Цемент</category>
+      <category id="3">Строительные блоки</category>
+      <category id="4">Железобетонные изделия</category>
+      <category id="41" parentId="4">Блоки фундаментные</category>
     </categories>
-
     <offers>
-      <!-- ==================== АРМАТУРА СТРОИТЕЛЬНАЯ ==================== -->
-      <!-- 1. Арматура 12 мм (Флагман) -->
-      <offer id="ARM-12-A500C" group_id="ARM-A500C" available="true">
-        <name>Арматура 12 мм рифленая А500С, цена за метр</name>
+      <offer id="ARM-12-A500C" available="true">
+        <name>Арматура рифленая А500С 12 мм ГОСТ 34028-2016, 1 м</name>
         <url>https://stroybazansk.ru/armatura-12mm.html</url>
         <price>56</price>
         <currencyId>RUR</currencyId>
         <categoryId>11</categoryId>
-        <picture>https://stroybazansk.ru/armatura-2.jpg</picture>
-        <picture>https://stroybazansk.ru/armatura.jpg</picture>
+        <picture>https://stroybazansk.ru/armatura-12.jpg</picture>
         <delivery>true</delivery>
         <pickup>true</pickup>
-        <vendor>Северсталь / НЛМК</vendor>
-        <vendorCode>ARM-12-A500C</vendorCode>
-        <description>Вес 0.888 кг/м, заводская длина 6 и 11.7 м. Цена 56 ₽/м; тоннажный тариф 48700 ₽/т от 3 т отдельно этой позиции. Целые 11.7 м перевозятся длинномером; условия резки согласуются. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Тип">Товар</param>
+        <description>Стальная арматура периодического профиля для армирования железобетонных конструкций. Применяется в каркасах фундаментов, монолитных плит и ростверков. Рифление обеспечивает сцепление с бетоном. Класс А500С допускает сварку в соответствии с проектом.</description>
+        <sales_notes>Цена за 1 погонный метр. Заводские прутки 6 и 11,7 м; длина и резка согласуются. Доставка и разгрузка согласуются отдельно. Оплата по счету для организаций: наценка 7% на товары согласно условиям сайта.</sales_notes>
         <param name="Диаметр">12 мм</param>
         <param name="Класс стали">А500С</param>
         <param name="Стандарт">ГОСТ 34028-2016</param>
         <param name="Вес 1 метра">0.888 кг</param>
         <param name="Длина хлыста">6 и 11.7 м</param>
         <param name="Единица измерения">м</param>
-        <param name="НДС">Без НДС</param>
       </offer>
-
-      <!-- 2. Арматура 10 мм -->
-      <offer id="ARM-10-A500C" group_id="ARM-A500C" available="true">
-        <name>Арматура 10 мм рифленая А500С, цена за метр</name>
+      <offer id="ARM-10-A500C" available="true">
+        <name>Арматура рифленая А500С 10 мм ГОСТ 34028-2016, 1 м</name>
         <url>https://stroybazansk.ru/armatura-10mm.html</url>
         <price>45</price>
         <currencyId>RUR</currencyId>
         <categoryId>11</categoryId>
-        <picture>https://stroybazansk.ru/armatura-4.jpg</picture>
-        <picture>https://stroybazansk.ru/armatura.jpg</picture>
+        <picture>https://stroybazansk.ru/armatura-10.jpg</picture>
         <delivery>true</delivery>
         <pickup>true</pickup>
-        <vendor>Северсталь / НЛМК</vendor>
-        <vendorCode>ARM-10-A500C</vendorCode>
-        <description>Вес 0.617 кг/м, заводская длина 6 и 11.7 м. Цена 45 ₽/м; тоннажный тариф 51500 ₽/т от 1 т отдельно этой позиции. Целые 11.7 м перевозятся длинномером; условия резки согласуются. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Тип">Товар</param>
+        <description>Стальная арматура периодического профиля для железобетонных конструкций. Применяется для армирующих каркасов, поясов и плит. Рифленая поверхность обеспечивает сцепление с бетоном.</description>
+        <sales_notes>Цена за 1 погонный метр. Заводские прутки 6 и 11,7 м; длина и резка согласуются. Доставка и разгрузка согласуются отдельно. Оплата по счету для организаций: наценка 7% на товары согласно условиям сайта.</sales_notes>
         <param name="Диаметр">10 мм</param>
         <param name="Класс стали">А500С</param>
         <param name="Стандарт">ГОСТ 34028-2016</param>
         <param name="Вес 1 метра">0.617 кг</param>
         <param name="Длина хлыста">6 и 11.7 м</param>
         <param name="Единица измерения">м</param>
-        <param name="НДС">Без НДС</param>
       </offer>
-
-      <!-- 3. Арматура 8 мм -->
-      <offer id="ARM-08-A500C" group_id="ARM-A500C" available="true">
-        <name>Арматура 8 мм гладкая и рифленая (А500С для рифленой), цена за метр</name>
+      <offer id="ARM-08-A500C" available="true">
+        <name>Арматура рифленая А500С 8 мм ГОСТ 34028-2016, 1 м</name>
         <url>https://stroybazansk.ru/armatura-8mm.html</url>
         <price>30</price>
         <currencyId>RUR</currencyId>
         <categoryId>11</categoryId>
-        <picture>https://stroybazansk.ru/armatura-1.jpg</picture>
-        <picture>https://stroybazansk.ru/armatura.jpg</picture>
+        <picture>https://stroybazansk.ru/armatura-8.jpg</picture>
         <delivery>true</delivery>
         <pickup>true</pickup>
-        <vendor>Северсталь / НЛМК</vendor>
-        <vendorCode>ARM-8-A500C</vendorCode>
-        <description>Вес 0.395 кг/м, заводская длина 6 м. Цена 30 ₽/м; тоннажный тариф 53000 ₽/т от 1 т отдельно этой позиции. Условия резки согласуются. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Тип">Товар</param>
+        <description>Стальная арматура периодического профиля для железобетонных конструкций и вспомогательных элементов армирующих каркасов. Предложение относится только к рифленой разновидности.</description>
+        <sales_notes>Цена за 1 погонный метр. Заводские прутки 6 м; резка согласуется. Доставка и разгрузка согласуются отдельно. Оплата по счету для организаций: наценка 7% на товары согласно условиям сайта.</sales_notes>
         <param name="Диаметр">8 мм</param>
-        <param name="Класс стали">А500С для рифленой; гладкая — марка уточняется</param>
+        <param name="Класс стали">А500С</param>
         <param name="Стандарт">ГОСТ 34028-2016</param>
         <param name="Вес 1 метра">0.395 кг</param>
         <param name="Длина хлыста">6 м</param>
         <param name="Единица измерения">м</param>
-        <param name="НДС">Без НДС</param>
       </offer>
-
-      <!-- 4. Арматура 6 мм (Катанка) -->
-      <offer id="ARM-06-A240" group_id="ARM-A500C" available="true">
-        <name>Арматура 6 мм гладкая А240, цена за метр</name>
+      <offer id="ARM-06-A240" available="true">
+        <name>Арматура гладкая А240 6 мм ГОСТ 34028-2016, 1 м</name>
         <url>https://stroybazansk.ru/armatura-6mm.html</url>
         <price>21</price>
         <currencyId>RUR</currencyId>
         <categoryId>11</categoryId>
-        <picture>https://stroybazansk.ru/armatura.jpg</picture>
+        <picture>https://stroybazansk.ru/armatura-6.jpg</picture>
         <delivery>true</delivery>
         <pickup>true</pickup>
-        <vendor>Северсталь / НЛМК</vendor>
-        <vendorCode>ARM-6-A240</vendorCode>
-        <description>Вес 0.222 кг/м, заводская длина 6 м. Цена 21 ₽/м; тоннажный тариф 59000 ₽/т от 1 т отдельно этой позиции. Условия резки согласуются. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Тип">Товар</param>
+        <description>Гладкий стальной прокат круглого сечения. Применяется для хомутов и поперечных элементов арматурных каркасов в соответствии с проектом.</description>
+        <sales_notes>Цена за 1 погонный метр. Заводские прутки 6 м; резка согласуется. Доставка и разгрузка согласуются отдельно. Оплата по счету для организаций: наценка 7% на товары согласно условиям сайта.</sales_notes>
         <param name="Диаметр">6 мм</param>
         <param name="Класс стали">А240 (гладкая)</param>
         <param name="Стандарт">ГОСТ 34028-2016</param>
         <param name="Вес 1 метра">0.222 кг</param>
         <param name="Единица измерения">м</param>
-        <param name="НДС">Без НДС</param>
+        <param name="Длина заводского прутка">6 м</param>
       </offer>
-
-      <!-- ==================== ПРОФИЛЬНЫЕ ТРУБЫ ==================== -->
-      <!-- 5. Труба 40х20х2.0 -->
-      <offer id="TRB-40-20-2" group_id="TRB-PROF" available="true">
-        <name>Труба профильная 40×20×2 мм, целый хлыст 6 м</name>
+      <offer id="TRB-40-20-2" available="true">
+        <name>Труба профильная 40х20х2 мм ГОСТ 8645-68, 6 м</name>
         <url>https://stroybazansk.ru/truba-40x20x2.html</url>
         <price>690</price>
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
-        <picture>https://stroybazansk.ru/truba.jpg</picture>
-        <picture>https://stroybazansk.ru/truba-1.jpg</picture>
+        <picture>https://stroybazansk.ru/truba-40-20.jpg</picture>
         <delivery>true</delivery>
         <pickup>true</pickup>
-        <vendor>Северсталь</vendor>
-        <vendorCode>TRUBA-40-20-2</vendorCode>
-        <description>Продажа только целыми хлыстами 6 м. Цена 690 ₽ за хлыст, справочно 115 ₽/м; вес 1.7 кг/м. Тоннажный тариф 67600 ₽/т от 1 т этой позиции по массе закупаемых хлыстов. Минимум по суммарной длине; достаточность раскроя уточняется. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Тип">Товар</param>
+        <description>Стальная электросварная труба прямоугольного сечения для каркасов ограждений, ворот и других металлоконструкций. Замкнутый профиль имеет четыре плоские грани.</description>
+        <sales_notes>Цена за один целый хлыст длиной 6 м. Доставка и разгрузка согласуются отдельно. Оплата по счету для организаций: наценка 7% на товары согласно условиям сайта.</sales_notes>
         <param name="Сечение">40х20 мм</param>
         <param name="Толщина стенки">2.0 мм</param>
         <param name="Стандарт">ГОСТ 8645-68</param>
         <param name="Длина хлыста">6.0 м</param>
         <param name="Вес 1 метра">1.70 кг</param>
         <param name="Единица измерения">хлыст 6 м</param>
-        <param name="НДС">Без НДС</param>
       </offer>
-
-      <!-- 6. Труба 40х40х2.0 -->
-      <offer id="TRB-40-40-2" group_id="TRB-PROF" available="true">
-        <name>Труба профильная 40×40×2 мм, целый хлыст 6 м</name>
+      <offer id="TRB-40-40-2" available="true">
+        <name>Труба профильная 40х40х2 мм ГОСТ 8639-82, 6 м</name>
         <url>https://stroybazansk.ru/truba-40x40x2.html</url>
         <price>960</price>
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
-        <picture>https://stroybazansk.ru/truba-1.jpg</picture>
+        <picture>https://stroybazansk.ru/truba-40-40.jpg</picture>
         <delivery>true</delivery>
         <pickup>true</pickup>
-        <vendor>Северсталь</vendor>
-        <vendorCode>TRUBA-40-40-2</vendorCode>
-        <description>Продажа только целыми хлыстами 6 м. Цена 960 ₽ за хлыст, справочно 160 ₽/м; вес 2.35 кг/м. Тоннажный тариф 68000 ₽/т от 1 т этой позиции по массе закупаемых хлыстов. Минимум по суммарной длине; достаточность раскроя уточняется. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Тип">Товар</param>
+        <description>Стальная труба квадратного сечения для каркасных металлоконструкций, ограждений и стоек. Замкнутый профиль имеет четыре плоские грани.</description>
+        <sales_notes>Цена за один целый хлыст длиной 6 м. Доставка и разгрузка согласуются отдельно. Оплата по счету для организаций: наценка 7% на товары согласно условиям сайта.</sales_notes>
         <param name="Сечение">40х40 мм</param>
         <param name="Толщина стенки">2.0 мм</param>
         <param name="Стандарт">ГОСТ 8639-82</param>
         <param name="Длина хлыста">6.0 м</param>
         <param name="Вес 1 метра">2.35 кг</param>
         <param name="Единица измерения">хлыст 6 м</param>
-        <param name="НДС">Без НДС</param>
       </offer>
-
-      <!-- 7. Труба 60х40х3.0 -->
-      <offer id="TRB-60-40-3" group_id="TRB-PROF" available="true">
-        <name>Труба профильная 60×40×3 мм, целый хлыст 6 м</name>
+      <offer id="TRB-60-40-3" available="true">
+        <name>Труба профильная 60х40х3 мм ГОСТ 8645-68, 6 м</name>
         <url>https://stroybazansk.ru/truba-60x40x3.html</url>
         <price>1560</price>
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
-        <picture>https://stroybazansk.ru/truba-2.jpg</picture>
+        <picture>https://stroybazansk.ru/truba-60-40.jpg</picture>
         <delivery>true</delivery>
         <pickup>true</pickup>
-        <vendor>Северсталь</vendor>
-        <vendorCode>TRUBA-60-40-3</vendorCode>
-        <description>Продажа только целыми хлыстами 6 м. Цена 1560 ₽ за хлыст, справочно 260 ₽/м; вес 4.3 кг/м. Тоннажный тариф 60300 ₽/т от 1 т этой позиции по массе закупаемых хлыстов. Минимум по суммарной длине; достаточность раскроя уточняется. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Тип">Товар</param>
+        <description>Стальная профильная труба прямоугольного сечения. Применяется для каркасов навесов, рам и других металлоконструкций, размеры которых определяются проектом.</description>
+        <sales_notes>Цена за один целый хлыст длиной 6 м. Доставка и разгрузка согласуются отдельно. Оплата по счету для организаций: наценка 7% на товары согласно условиям сайта.</sales_notes>
         <param name="Сечение">60х40 мм</param>
         <param name="Толщина стенки">3.0 мм (усиленная)</param>
         <param name="Стандарт">ГОСТ 8645-68</param>
         <param name="Длина хлыста">6.0 м</param>
         <param name="Вес 1 метра">4.30 кг</param>
         <param name="Единица измерения">хлыст 6 м</param>
-        <param name="НДС">Без НДС</param>
       </offer>
-
-      <!-- 8. Труба 80х80х3.0 -->
-      <offer id="TRB-80-80-3" group_id="TRB-PROF" available="true">
-        <name>Труба профильная 80×80×3 мм, целый хлыст 6 м</name>
+      <offer id="TRB-80-80-3" available="true">
+        <name>Труба профильная 80х80х3 мм ГОСТ 8639-82, 6 м</name>
         <url>https://stroybazansk.ru/truba-80x80x3.html</url>
         <price>2760</price>
         <currencyId>RUR</currencyId>
         <categoryId>12</categoryId>
-        <picture>https://stroybazansk.ru/truba-4.jpg</picture>
+        <picture>https://stroybazansk.ru/truba-80.jpg</picture>
         <delivery>true</delivery>
         <pickup>true</pickup>
-        <vendor>Северсталь</vendor>
-        <vendorCode>TRUBA-80-80-3</vendorCode>
-        <description>Продажа только целыми хлыстами 6 м. Цена 2760 ₽ за хлыст, справочно 460 ₽/м; вес 7.1 кг/м. Тоннажный тариф 64400 ₽/т от 1 т этой позиции по массе закупаемых хлыстов. Минимум по суммарной длине; достаточность раскроя уточняется. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Тип">Товар</param>
+        <description>Стальная профильная труба квадратного сечения для стоек, каркасов ворот и иных металлоконструкций. Замкнутое сечение подходит для соединения элементов каркаса.</description>
+        <sales_notes>Цена за один целый хлыст длиной 6 м. Доставка и разгрузка согласуются отдельно. Оплата по счету для организаций: наценка 7% на товары согласно условиям сайта.</sales_notes>
         <param name="Сечение">80х80 мм</param>
         <param name="Толщина стенки">3.0 мм</param>
         <param name="Стандарт">ГОСТ 8639-82</param>
         <param name="Длина хлыста">6.0 м</param>
         <param name="Вес 1 метра">7.10 кг</param>
         <param name="Единица измерения">хлыст 6 м</param>
-        <param name="НДС">Без НДС</param>
       </offer>
-
-      <!-- ==================== ЦЕМЕНТ НОВОРОССИЙСКИЙ ==================== -->
-      <!-- 9. Цемент М500 Д0 -->
-      <offer id="CEM-M500-D0" group_id="CEM-NOVOROS" available="true">
-        <name>Цемент М500 Д0, мешок 50 кг</name>
+      <offer id="CEM-M500-D0" available="true">
+        <name>Цемент Новоросцемент М500 Д0 ЦЕМ I 42,5Н, 50 кг</name>
+        <vendor>Новоросцемент</vendor>
         <url>https://stroybazansk.ru/tsement-m500-d0.html</url>
         <price>570</price>
         <currencyId>RUR</currencyId>
         <categoryId>2</categoryId>
-        <picture>https://stroybazansk.ru/cement.jpg</picture>
-        <picture>https://stroybazansk.ru/cement-6.jpg</picture>
+        <picture>https://stroybazansk.ru/cement-d0.jpg</picture>
         <delivery>true</delivery>
         <pickup>true</pickup>
-        <vendor>ОАО Новоросцемент</vendor>
-        <vendorCode>CEM-M500-D0-50</vendorCode>
-        <description>Цена 570 ₽/мешок, 30 мешков/поддон — 17100 ₽. Продажа от одного мешка. Паспорт на сайте — образец исторической партии, актуальные документы по запросу; показатели новых партий подтверждаются их паспортами. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Тип">Товар</param>
+        <description>Бездобавочный портландцемент для приготовления бетонных и растворных смесей. Используется в монолитных железобетонных конструкциях, фундаментах и других общестроительных работах. Фасуется в мешки.</description>
+        <sales_notes>Цена за один мешок. Доставка и разгрузка согласуются отдельно. Оплата по счету для организаций: наценка 7% на товары согласно условиям сайта.</sales_notes>
         <param name="Марка">М500 Д0 (ЦЕМ I 42,5Н)</param>
-        <param name="Производитель">ОАО Новоросцемент</param>
         <param name="Стандарт">ГОСТ 31108-2020</param>
         <param name="Вес мешка">50 кг</param>
-        <param name="Единица измерения">упак</param>
-        <param name="НДС">Без НДС</param>
+        <param name="Единица измерения">мешок 50 кг</param>
       </offer>
-
-      <!-- 10. Цемент М500 Д20 -->
-      <offer id="CEM-M500-D20" group_id="CEM-NOVOROS" available="true">
-        <name>Цемент М500 Д20, мешок 50 кг</name>
+      <offer id="CEM-M500-D20" available="true">
+        <name>Цемент Новоросцемент М500 Д20 ЦЕМ II/А-Ш 42,5Н, 50 кг</name>
+        <vendor>Новоросцемент</vendor>
         <url>https://stroybazansk.ru/tsement-m500-d20.html</url>
         <price>570</price>
         <currencyId>RUR</currencyId>
         <categoryId>2</categoryId>
-        <picture>https://stroybazansk.ru/cement-1.jpg</picture>
-        <picture>https://stroybazansk.ru/cement.jpg</picture>
+        <picture>https://stroybazansk.ru/cement-d20.jpg</picture>
         <delivery>true</delivery>
         <pickup>true</pickup>
-        <vendor>ОАО Новоросцемент</vendor>
-        <vendorCode>CEM-M500-D20-50</vendorCode>
-        <description>Цена 570 ₽/мешок, 30 мешков/поддон — 17100 ₽. Продажа от одного мешка. Паспорт на сайте — образец исторической партии, актуальные документы по запросу; показатели новых партий подтверждаются их паспортами. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Тип">Товар</param>
+        <description>Портландцемент со шлаковой минеральной добавкой для приготовления строительных растворов и бетона. Применяется в кладочных, штукатурных и общестроительных работах. Фасуется в мешки.</description>
+        <sales_notes>Цена за один мешок. Доставка и разгрузка согласуются отдельно. Оплата по счету для организаций: наценка 7% на товары согласно условиям сайта.</sales_notes>
         <param name="Марка">М500 Д20 (ЦЕМ II/А-Ш 42,5Н)</param>
-        <param name="Производитель">ОАО Новоросцемент</param>
         <param name="Стандарт">ГОСТ 31108-2020</param>
         <param name="Вес мешка">50 кг</param>
-        <param name="Единица измерения">упак</param>
-        <param name="НДС">Без НДС</param>
+        <param name="Единица измерения">мешок 50 кг</param>
       </offer>
-
-      <!-- ==================== БЛОКИ ФБС И ШЛАКОБЛОК ==================== -->
-      <!-- 11. ФБС 24.4.6 -->
-      <offer id="FBS-24-4-6" group_id="FBS-BLOCKS" available="true">
-        <name>Блок ФБС 24.4.6</name>
+      <offer id="FBS-24-4-6" available="true">
+        <name>Блок фундаментный ФБС 24.4.6-Т ГОСТ 13579-78</name>
         <url>https://stroybazansk.ru/bloki-fbs-24-4-6.html</url>
         <price>2800</price>
         <currencyId>RUR</currencyId>
-        <categoryId>3</categoryId>
+        <categoryId>41</categoryId>
         <picture>https://stroybazansk.ru/fbs-1.jpg</picture>
-        <picture>https://stroybazansk.ru/fbs.jpg</picture>
         <delivery>true</delivery>
         <pickup>true</pickup>
-        <vendorCode>FBS-24-4-6</vendorCode>
-        <description>ФБС 24.4.6, цена за штуку. Потребность в рейсах предварительно по массе, укладка и монтаж согласуются. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Тип">Товар</param>
+        <description>Сборный сплошной бетонный фундаментный блок. Используется при устройстве фундаментов и стен подвалов в соответствии с проектом.</description>
+        <sales_notes>Цена за одну штуку. Доставка и разгрузка согласуются отдельно. Оплата по счету для организаций: наценка 7% на товары согласно условиям сайта.</sales_notes>
         <param name="Размеры">2380х400х580 мм</param>
         <param name="Масса">1 300 кг</param>
         <param name="Класс бетона">В7.5 - В12.5</param>
         <param name="Стандарт">ГОСТ 13579-78</param>
         <param name="Единица измерения">шт</param>
-        <param name="НДС">Без НДС</param>
       </offer>
-
-      <!-- 12. ФБС 24.3.6 -->
-      <offer id="FBS-24-3-6" group_id="FBS-BLOCKS" available="true">
-        <name>Блок ФБС 24.3.6</name>
+      <offer id="FBS-24-3-6" available="true">
+        <name>Блок фундаментный ФБС 24.3.6-Т ГОСТ 13579-78</name>
         <url>https://stroybazansk.ru/bloki-fbs-24-3-6.html</url>
         <price>2600</price>
         <currencyId>RUR</currencyId>
-        <categoryId>3</categoryId>
-        <picture>https://stroybazansk.ru/fbs.jpg</picture>
-        <picture>https://stroybazansk.ru/fbs-1.jpg</picture>
+        <categoryId>41</categoryId>
+        <picture>https://stroybazansk.ru/fbs-24-3-6.jpg</picture>
         <delivery>true</delivery>
         <pickup>true</pickup>
-        <vendorCode>FBS-24-3-6</vendorCode>
-        <description>ФБС 24.3.6, цена за штуку. Потребность в рейсах предварительно по массе, укладка и монтаж согласуются. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Тип">Товар</param>
+        <description>Сборный сплошной бетонный фундаментный блок для фундаментов и стен подвалов. Применяется в соответствии с проектными требованиями к ширине и несущей способности конструкции.</description>
+        <sales_notes>Цена за одну штуку. Доставка и разгрузка согласуются отдельно. Оплата по счету для организаций: наценка 7% на товары согласно условиям сайта.</sales_notes>
         <param name="Размеры">2380х300х580 мм</param>
         <param name="Масса">970 кг</param>
         <param name="Класс бетона">В7.5 - В12.5</param>
         <param name="Стандарт">ГОСТ 13579-78</param>
         <param name="Единица измерения">шт</param>
-        <param name="НДС">Без НДС</param>
       </offer>
-
-      <!-- 13. Шлакоблок 390х190х190 -->
       <offer id="SHLAK-390-190" available="true">
-        <name>Шлакоблок М75, 390×190×190 мм</name>
+        <name>Шлакоблок стеновой М75 390х190х190 мм ГОСТ 6133-2019</name>
         <url>https://stroybazansk.ru/shlakoblok.html</url>
         <price>48</price>
         <currencyId>RUR</currencyId>
@@ -310,282 +238,13 @@
         <picture>https://stroybazansk.ru/shlakoblok.jpg</picture>
         <delivery>true</delivery>
         <pickup>true</pickup>
-        <vendorCode>SHLAK-390-190-M75</vendorCode>
-        <description>Марка М75, масса около 18 кг/шт. Поддон 60 шт — 2880 ₽, около 1080 кг без поддона. Остаток уточняйте; расход раствора зависит от шва и состава. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Тип">Товар</param>
+        <description>Стеновой строительный блок для кладки стен и хозяйственных построек. Форма и размеры рассчитаны на применение в блочной кладке. Отгружается поштучно или поддонами.</description>
+        <sales_notes>Цена за одну штуку. На поддоне 60 шт.; поштучная продажа предусмотрена на сайте. Доставка и разгрузка согласуются отдельно. Оплата по счету для организаций: наценка 7% на товары согласно условиям сайта.</sales_notes>
         <param name="Размеры">390х190х190 мм</param>
         <param name="Марка прочности">М75</param>
         <param name="Стандарт">ГОСТ 6133-2019</param>
         <param name="Единица измерения">шт</param>
-        <param name="НДС">Без НДС</param>
       </offer>
-
-      <!-- ==================== КОЛЬЦА ЖБИ ДЛЯ СЕПТИКА ==================== -->
-      <!-- 14. Кольцо КС 15.9 -->
-      <offer id="KS-15-9" group_id="KS-ZHBI" available="true">
-        <name>Кольцо КС 15.9</name>
-        <url>https://stroybazansk.ru/koltsa-zhbi.html</url>
-        <price>3900</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>4</categoryId>
-        <picture>https://stroybazansk.ru/kolca-2.jpg</picture>
-        <delivery>true</delivery>
-        <pickup>true</pickup>
-        <vendorCode>KS-15-9</vendorCode>
-        <description>Кольцо КС 15.9, цена за штуку. Номинальная высота 900 мм, фактическая по паспорту. Геометрический и рабочий объем различаются; рабочий зависит от перелива и монтажа. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Тип">Товар</param>
-        <param name="Диаметр внутренний">1500 мм</param>
-        <param name="Высота">900 мм</param>
-        <param name="Объем">1.59 м³</param>
-        <param name="Масса">1000 кг</param>
-        <param name="Стандарт">ГОСТ 8020-90</param>
-        <param name="Единица измерения">шт</param>
-        <param name="НДС">Без НДС</param>
-      </offer>
-
-      <!-- 15. Кольцо КС 10.9 -->
-      <offer id="KS-10-9" group_id="KS-ZHBI" available="true">
-        <name>Кольцо КС 10.9</name>
-        <url>https://stroybazansk.ru/koltsa-zhbi.html</url>
-        <price>3100</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>4</categoryId>
-        <picture>https://stroybazansk.ru/kolca-1.jpg</picture>
-        <delivery>true</delivery>
-        <pickup>true</pickup>
-        <vendorCode>KS-10-9</vendorCode>
-        <description>Кольцо КС 10.9, цена за штуку. Номинальная высота 900 мм, фактическая по паспорту. Геометрический и рабочий объем различаются; рабочий зависит от перелива и монтажа. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Тип">Товар</param>
-        <param name="Диаметр внутренний">1000 мм</param>
-        <param name="Высота">900 мм</param>
-        <param name="Объем">0.71 м³</param>
-        <param name="Масса">600 кг</param>
-        <param name="Стандарт">ГОСТ 8020-90</param>
-        <param name="Единица измерения">шт</param>
-        <param name="НДС">Без НДС</param>
-      </offer>
-
-      <!-- ==================== СПЕЦТЕХНИКА И ДОСТАВКА ==================== -->
-      <!-- 16. Аренда манипулятора 15т -->
-      <offer id="SRV-MANIPULATOR" available="true">
-        <name>Аренда манипулятора 15 тонн (стрела 5 тонн) с монтажом ЖБИ в котлован</name>
-        <url>https://stroybazansk.ru/uslugi-manipulyatora.html</url>
-        <price>3000</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>5</categoryId>
-        <picture>https://stroybazansk.ru/tech-1.jpg</picture>
-        <delivery>true</delivery>
-        <vendorCode>SRV-MANIP-15T</vendorCode>
-        <description><![CDATA[
-Услуги тяжелого манипулятора со склада на Монтажной 10 по Невинномысску, Кочубеевскому району и Ставропольскому краю.
-• Грузоподъемность борта: 15 тонн (длина кузова 6.5 м).
-• Стрела: грузоподъемность до 5 тонн, вылет 10 метров.
-• Выполняем профессиональный монтаж блоков ФБС прямо в траншею и колодезных колец септика в яму по уровню в ориентировочный срок 1.5–2 часа (по согласованию) без вызова отдельного автокрана (возможная экономия рассчитывается индивидуально).
-• Минимальный рейс по Невинномысску: от 3 500 ₽. Почасовая аренда: 3 000 ₽/час. Расчет на объекте.
-        ]]></description>
-        <param name="Тип">Услуга</param>
-        <param name="Грузоподъемность борта">15 тонн</param>
-        <param name="Грузоподъемность стрелы">5 тонн</param>
-        <param name="Вылет стрелы">10 метров</param>
-        <param name="Единица измерения">ч</param>
-        <param name="НДС">Без НДС</param>
-      </offer>
-
-      <!-- 17. Доставка Газелью 6м -->
-      <offer id="SRV-GAZELLE-6M" available="true">
-        <name>Доставка стройматериалов удлиненной Газелью 6 метров (до 2 тонн)</name>
-        <url>https://stroybazansk.ru/uslugi-manipulyatora.html</url>
-        <price>1000</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>5</categoryId>
-        <picture>https://stroybazansk.ru/tech-2.jpg</picture>
-        <delivery>true</delivery>
-        <vendorCode>SRV-GAZ-6M</vendorCode>
-        <description><![CDATA[
-Оперативная доставка металлопроката и цемента удлиненной бортовой Газелью 6 м по Невинномысску.
-• Кузов 6 м: хлысты арматуры и профильных труб перевозятся целиком без прогиба и без опасного свеса.
-• Грузоподъемность: до 2 000 кг (до 40 мешков цемента М500).
-• Подача машины за 1–1.5 часа с момента заказа. Резка по согласованию хлыстов на базе пополам.
-• Тариф по городу: от 1 000 ₽. Оплата водителю при выгрузке.
-        ]]></description>
-        <param name="Тип">Услуга</param>
-        <param name="Длина кузова">6 м</param>
-        <param name="Грузоподъемность">2 тонны</param>
-        <param name="Единица измерения">рейс</param>
-        <param name="НДС">Без НДС</param>
-      </offer>
-    
-      <offer id="ARM-14-A500C" available="true">
-        <name>Арматура 14 мм рифленая А500С, цена за метр</name>
-        <url>https://stroybazansk.ru/armatura.html#catalog</url>
-        <price>76</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>11</categoryId>
-        <picture>https://stroybazansk.ru/armatura.jpg</picture>
-        <delivery>true</delivery><pickup>true</pickup>
-        <vendorCode>ARM-14-A500C</vendorCode>
-        <description>Вес 1.21 кг/м, заводская длина 6 и 11.7 м. Цена 76 ₽/м; тоннажный тариф 51000 ₽/т от 1 т отдельно этой позиции. Целые 11.7 м перевозятся длинномером; условия резки согласуются. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Единица измерения">м</param>
-      </offer>
-      <offer id="ARM-16-A500C" available="true">
-        <name>Арматура 16 мм рифленая А500С, цена за метр</name>
-        <url>https://stroybazansk.ru/armatura.html#catalog</url>
-        <price>98</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>11</categoryId>
-        <picture>https://stroybazansk.ru/armatura.jpg</picture>
-        <delivery>true</delivery><pickup>true</pickup>
-        <vendorCode>ARM-16-A500C</vendorCode>
-        <description>Вес 1.58 кг/м, заводская длина 6 и 11.7 м. Цена 98 ₽/м; тоннажный тариф 50800 ₽/т от 1 т отдельно этой позиции. Целые 11.7 м перевозятся длинномером; условия резки согласуются. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Единица измерения">м</param>
-      </offer>
-      <offer id="ARM-20-A500C" available="true">
-        <name>Арматура 20 мм рифленая А500С, цена за метр</name>
-        <url>https://stroybazansk.ru/armatura.html#catalog</url>
-        <price>152</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>11</categoryId>
-        <picture>https://stroybazansk.ru/armatura.jpg</picture>
-        <delivery>true</delivery><pickup>true</pickup>
-        <vendorCode>ARM-20-A500C</vendorCode>
-        <description>Вес 2.47 кг/м, заводская длина 6 и 11.7 м. Цена 152 ₽/м; тоннажный тариф 50500 ₽/т от 1 т отдельно этой позиции. Целые 11.7 м перевозятся длинномером; условия резки согласуются. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Единица измерения">м</param>
-      </offer>
-      <offer id="TRUBA-20-20-1.5" available="true">
-        <name>Труба профильная 20×20×1.5 мм, целый хлыст 6 м</name>
-        <url>https://stroybazansk.ru/truby.html#catalog</url>
-        <price>408</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>12</categoryId>
-        <picture>https://stroybazansk.ru/truba.jpg</picture>
-        <delivery>true</delivery><pickup>true</pickup>
-        <vendorCode>TRUBA-20-20-1.5</vendorCode>
-        <description>Продажа только целыми хлыстами 6 м. Цена 408 ₽ за хлыст, справочно 68 ₽/м; вес 0.85 кг/м. Тоннажный тариф 79900 ₽/т от 1 т этой позиции по массе закупаемых хлыстов. Минимум по суммарной длине; достаточность раскроя уточняется. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Единица измерения">хлыст 6 м</param>
-      </offer>
-      <offer id="TRUBA-60-60-3" available="true">
-        <name>Труба профильная 60×60×3 мм, целый хлыст 6 м</name>
-        <url>https://stroybazansk.ru/truby.html#catalog</url>
-        <price>1980</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>12</categoryId>
-        <picture>https://stroybazansk.ru/truba.jpg</picture>
-        <delivery>true</delivery><pickup>true</pickup>
-        <vendorCode>TRUBA-60-60-3</vendorCode>
-        <description>Продажа только целыми хлыстами 6 м. Цена 1980 ₽ за хлыст, справочно 330 ₽/м; вес 5.25 кг/м. Тоннажный тариф 62700 ₽/т от 1 т этой позиции по массе закупаемых хлыстов. Минимум по суммарной длине; достаточность раскроя уточняется. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Единица измерения">хлыст 6 м</param>
-      </offer>
-      <offer id="KS-20-9" available="true">
-        <name>Кольцо КС 20.9</name>
-        <url>https://stroybazansk.ru/koltsa-zhbi.html#catalog</url>
-        <price>6200</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>4</categoryId>
-        <picture>https://stroybazansk.ru/kolca.jpg</picture>
-        <delivery>true</delivery><pickup>true</pickup>
-        <vendorCode>KS-20-9</vendorCode>
-        <description>Кольцо КС 20.9, цена за штуку. Номинальная высота 900 мм, фактическая по паспорту. Геометрический и рабочий объем различаются; рабочий зависит от перелива и монтажа. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Единица измерения">шт</param>
-      </offer>
-      <offer id="PP-10" available="true">
-        <name>Плита перекрытия ПП 10</name>
-        <url>https://stroybazansk.ru/koltsa-zhbi.html#catalog</url>
-        <price>2400</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>4</categoryId>
-        <delivery>true</delivery><pickup>true</pickup>
-        <vendorCode>PP-10</vendorCode>
-        <description>Цена за штуку. Совместимость и паспортные характеристики уточняются при заказе. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Единица измерения">шт</param>
-      </offer>
-      <offer id="PP-15" available="true">
-        <name>Плита перекрытия ПП 15</name>
-        <url>https://stroybazansk.ru/koltsa-zhbi.html#catalog</url>
-        <price>3800</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>4</categoryId>
-        <delivery>true</delivery><pickup>true</pickup>
-        <vendorCode>PP-15</vendorCode>
-        <description>Цена за штуку. Совместимость и паспортные характеристики уточняются при заказе. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Единица измерения">шт</param>
-      </offer>
-      <offer id="PP-20" available="true">
-        <name>Плита перекрытия ПП 20</name>
-        <url>https://stroybazansk.ru/koltsa-zhbi.html#catalog</url>
-        <price>6500</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>4</categoryId>
-        <delivery>true</delivery><pickup>true</pickup>
-        <vendorCode>PP-20</vendorCode>
-        <description>Цена за штуку. Совместимость и паспортные характеристики уточняются при заказе. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Единица измерения">шт</param>
-      </offer>
-      <offer id="PN-10" available="true">
-        <name>Днище ПН 10</name>
-        <url>https://stroybazansk.ru/koltsa-zhbi.html#catalog</url>
-        <price>2400</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>4</categoryId>
-        <delivery>true</delivery><pickup>true</pickup>
-        <vendorCode>PN-10</vendorCode>
-        <description>Цена за штуку. Совместимость и паспортные характеристики уточняются при заказе. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Единица измерения">шт</param>
-      </offer>
-      <offer id="PN-15" available="true">
-        <name>Днище ПН 15</name>
-        <url>https://stroybazansk.ru/koltsa-zhbi.html#catalog</url>
-        <price>3800</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>4</categoryId>
-        <delivery>true</delivery><pickup>true</pickup>
-        <vendorCode>PN-15</vendorCode>
-        <description>Цена за штуку. Совместимость и паспортные характеристики уточняются при заказе. Расчетная масса ПН15 около 0.95 т. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Единица измерения">шт</param>
-      </offer>
-      <offer id="PN-20" available="true">
-        <name>Днище ПН 20</name>
-        <url>https://stroybazansk.ru/koltsa-zhbi.html#catalog</url>
-        <price>6500</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>4</categoryId>
-        <delivery>true</delivery><pickup>true</pickup>
-        <vendorCode>PN-20</vendorCode>
-        <description>Цена за штуку. Совместимость и паспортные характеристики уточняются при заказе. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Единица измерения">шт</param>
-      </offer>
-      <offer id="HATCH-1-5T" available="true">
-        <name>Люк полимерпесчаный 1.5 т</name>
-        <url>https://stroybazansk.ru/koltsa-zhbi.html#catalog</url>
-        <price>1350</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>4</categoryId>
-        <delivery>true</delivery><pickup>true</pickup>
-        <vendorCode>HATCH-1-5T</vendorCode>
-        <description>Цена за штуку. В основном комплекте септика два люка 3 т, комплект изделий 30700 ₽; альтернатива с люками 1.5 т — 29700 ₽. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Единица измерения">шт</param>
-      </offer>
-      <offer id="HATCH-3T" available="true">
-        <name>Люк полимерпесчаный 3 т</name>
-        <url>https://stroybazansk.ru/koltsa-zhbi.html#catalog</url>
-        <price>1850</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>4</categoryId>
-        <delivery>true</delivery><pickup>true</pickup>
-        <vendorCode>HATCH-3T</vendorCode>
-        <description>Цена за штуку. В основном комплекте септика два люка 3 т, комплект изделий 30700 ₽; альтернатива с люками 1.5 т — 29700 ₽. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Единица измерения">шт</param>
-      </offer>
-      <offer id="WIRE-5KG" available="true">
-        <name>Проволока вязальная, бухта 5 кг</name>
-        <url>https://stroybazansk.ru/raschet-armopoyasa.html</url>
-        <price>650</price>
-        <currencyId>RUR</currencyId>
-        <categoryId>1</categoryId>
-        <delivery>true</delivery><pickup>true</pickup>
-        <vendorCode>WIRE-5KG</vendorCode>
-        <description>Цена за бухту 5 кг — 650 ₽. Количество по проекту и условиям вязки. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</description>
-        <param name="Единица измерения">бухта 5 кг</param>
-      </offer>
-</offers>
+    </offers>
   </shop>
 </yml_catalog>
