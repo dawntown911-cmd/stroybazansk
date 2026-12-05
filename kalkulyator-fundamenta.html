@@ -2237,7 +2237,7 @@
         <div style="font-size: 48px; color: #4ade80; margin-bottom: 10px;">✔</div>
         <h3 style="color: #fff; margin: 0 0 8px; font-size: 18px;">Запрос №<span id="order-num"></span> отправлен</h3>
         <p style="color: #9ca3af; font-size: 13.5px; line-height: 1.5; margin: 0 0 16px;">
-          Запись заявки в Google Таблице не подтверждена. Корзина и данные сохранены. Подтвердите получение у менеджера по телефону или продублируйте в WhatsApp перед повторной отправкой.
+          Запрос отправлен. Менеджер свяжется с вами для подтверждения заказа
         </p>
         <div id="wa-btn-container" style="margin-bottom: 14px;"></div>
         <button type="button" onclick="closeCart()" style="background: rgba(255,255,255,0.08); color: #fff; border: 1px solid rgba(255,255,255,0.15); padding: 10px 24px; border-radius: 9999px; font-weight: 700; cursor: pointer;">
@@ -2435,6 +2435,22 @@
     // ==========================================================================
     var cart = JSON.parse(localStorage.getItem('sb_cart') || '[]');
     // Уточнение существующей корзины sb_cart по утвержденному прайсу.
+        function sbCartOrderKey() {
+      return JSON.stringify([
+        cart.map(x => [x.title, x.price, x.qty, x.purchaseQty]),
+        ['cust-name', 'cust-phone', 'cust-addr'].map(id => document.getElementById(id).value),
+        ['cart-delivery', 'cart-payment'].map(name => document.querySelector('input[name="' + name + '"]:checked')?.value)
+      ]);
+    }
+    function sbCartLine(item) {
+      const p = sbCartProduct(item.title), whips = item.purchaseQty / 6;
+      if (p && p.pipe && Number.isInteger(whips) && whips > 0) {
+        const word = whips % 10 === 1 && whips % 100 !== 11 ? 'хлыст' : whips % 10 >= 2 && whips % 10 <= 4 && (whips % 100 < 12 || whips % 100 > 14) ? 'хлыста' : 'хлыстов';
+        return whips + ' ' + word + ' (' + item.purchaseQty + ' м) × ' + (item.price * 6).toLocaleString('ru-RU', {maximumFractionDigits:2}) + ' ₽';
+      }
+      return item.purchaseQty + ' ' + item.sbUnit + ' × ' + item.price + ' ₽';
+    }
+
     function sbCartProduct(title) {
       const t = String(title || '').toLowerCase().replace(/[х×]/g, 'x').replace(/,/g, '.').replace(/\s+/g, ' ');
       let m;
@@ -2548,6 +2564,15 @@
 
       sbRepriceCart();
       modal.style.display = 'flex';
+      if (submitOrder.sbState === 'sent') {
+        if (submitOrder.sbOrderKey === sbCartOrderKey()) {
+          document.getElementById('order-form').style.display = 'none';
+          document.getElementById('order-success').style.display = 'block';
+          return;
+        }
+        submitOrder.sbState = '';
+      }
+      sbRequestButton(submitOrder, 'order-form');
       document.getElementById('order-form').style.display = 'block';
       document.getElementById('order-success').style.display = 'none';
 
@@ -2563,14 +2588,14 @@
         var s = Math.round(cart[i].price * cart[i].purchaseQty * 100) / 100;
         tot += s;
         h += '<div class="cart-item-row">' +
-             '<div><b style="color:#fff;">' + cart[i].title + '</b><br><span style="color:#71717a; font-size:12px;">' + cart[i].purchaseQty + ' м/шт × ' + cart[i].price + ' ₽</span></div>' +
+             '<div><b style="color:#fff;">' + cart[i].title + '</b><br><span style="color:#71717a; font-size:12px;">' + sbCartLine(cart[i]) + '</span></div>' +
              '<div style="display:flex; align-items:center; gap:10px;"><b style="color:var(--gold);">' + s.toLocaleString('ru-RU') + ' ₽</b><span onclick="delCartItem(' + i + ')" style="color:#ef4444; cursor:pointer; font-weight:bold; font-size:18px;">✕</span></div>' +
              '</div>';
       }
       div.innerHTML = h;
-      const quoteNotice=document.createElement('p');quoteNotice.textContent=sbCartNotice();div.prepend(quoteNotice);
+      const quoteNotice=document.createElement('p');quoteNotice.textContent=sbCartNotice()+(sbCartTotals().extra?'\nВключая наценку 7% при оплате по счету.':'');div.prepend(quoteNotice);
       const quoteTotals=sbCartTotals();
-      document.getElementById('cart-total').innerText=quoteTotals.total.toLocaleString('ru-RU')+(quoteTotals.extra?' (включая +7% за товары по счету)':'');
+      document.getElementById('cart-total').innerText=quoteTotals.total.toLocaleString('ru-RU', {minimumFractionDigits:quoteTotals.extra?2:0,maximumFractionDigits:2});
     }
 
     function delCartItem(idx) {
@@ -2585,11 +2610,42 @@
       if (modal) modal.style.display = 'none';
     }
 
+        function sbRequestButton(handler, formId) {
+      const button = document.querySelector('#' + formId + ' button[type="submit"]');
+      if (!button) return;
+      if (handler.sbButtonHTML === undefined) handler.sbButtonHTML = button.innerHTML;
+      button.disabled = handler.sbState === 'sending' || handler.sbState === 'sent';
+      if (handler.sbState === 'sending') button.textContent = 'Отправляем заявку…';
+      else if (handler.sbState === 'sent') button.textContent = 'Запрос отправлен';
+      else if (handler.sbState === 'uncertain') button.textContent = 'Повторить отправку';
+      else button.innerHTML = handler.sbButtonHTML;
+    }
+    function sbRequestStart(handler, formId) {
+      if (handler.sbState === 'sending' || handler.sbState === 'sent') return false;
+      if (handler.sbState === 'uncertain' && !window.confirm('Предыдущую отправку не удалось подтвердить. Сначала уточните получение у менеджера: +7 (988) 732-81-61. Повторная отправка может создать дубль. Отправить повторно?')) return false;
+      handler.sbState = 'sending';
+      sbRequestButton(handler, formId);
+      return true;
+    }
+    function sbRequestSent(handler, formId) {
+      handler.sbState = 'sent';
+      sbRequestButton(handler, formId);
+    }
+    function sbRequestFailed(handler, formId) {
+      handler.sbState = 'uncertain';
+      sbRequestButton(handler, formId);
+      window.alert('Не удалось подтвердить отправку заявки. Данные сохранены. Свяжитесь с менеджером: +7 (988) 732-81-61 или WhatsApp. Перед повторной отправкой уточните, получена ли заявка.');
+    }
+
     async function submitOrder(e) {
       e.preventDefault();
+      if (submitOrder.sbState === 'sending') return;
+      if (submitOrder.sbState === 'sent' && submitOrder.sbOrderKey === sbCartOrderKey()) { openCart(); return; }
       if (cart.length === 0) return;
       if (!sbConfirmCart()) return;
       openCart();
+      if (!sbRequestStart(submitOrder, 'order-form')) return;
+      submitOrder.sbOrderKey = sbCartOrderKey();
 
       var num = Math.floor(1000 + Math.random() * 9000);
       var name = document.getElementById('cust-name').value;
@@ -2633,8 +2689,9 @@
         })
       });
         if (googleResponse.type !== 'opaque' && !googleResponse.ok) throw new Error('Google response error');
+        sbRequestSent(submitOrder, 'order-form');
       } catch (error) {
-        window.alert('Не удалось передать заявку в Google Таблицы. Корзина и данные сохранены. Повторите отправку.');
+        sbRequestFailed(submitOrder, 'order-form');
         return;
       }
 
@@ -2646,7 +2703,7 @@
       var waText = encodeURIComponent("Здравствуйте! Оформил заказ №СБ-" + num + " на арматуру фундамента (stroybazansk.ru):\n" + itemsText + "Итого: " + tot + " ₽\nИмя: " + name + ", Телефон: " + phone + ", Адрес: " + addr);
       document.getElementById('wa-btn-container').innerHTML = 
         '<a href="https://wa.me/79887328161?text=' + waText + '" target="_blank" style="display:block; background:#22c55e; color:#fff; padding:12px; border-radius:10px; text-decoration:none; font-weight:bold; font-size:14px;">' +
-        '💬 Продублировать заказ в WhatsApp базы' +
+        '💬 Связаться в WhatsApp' +
         '</a>';
 
       document.getElementById('order-success').style.display = 'block';

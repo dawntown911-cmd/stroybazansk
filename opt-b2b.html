@@ -1449,7 +1449,7 @@
                         </form>
 
                         <div id="b2b-success-msg" style="display: none; padding: 16px; background: rgba(34, 197, 94, 0.12); border: 1px solid rgba(34, 197, 94, 0.35); border-radius: var(--radius-md); color: #4ade80; font-size: 0.88rem; text-align: center;">
-                            <strong>Запрос отправлен. Запись заявки в Google Таблице не подтверждена. Данные сохранены; подтвердите получение у менеджера.</strong><br>
+                            <strong>Запрос отправлен. Менеджер свяжется с вами для подтверждения заказа</strong><br>
                             При необходимости свяжитесь с менеджером по указанным контактам.
                         </div>
 
@@ -2201,13 +2201,42 @@
     <!-- СКРИПТЫ УПРАВЛЕНИЯ -->
     <script>
     // Обработка формы B2B
+        function sbRequestButton(handler, formId) {
+      const button = document.querySelector('#' + formId + ' button[type="submit"]');
+      if (!button) return;
+      if (handler.sbButtonHTML === undefined) handler.sbButtonHTML = button.innerHTML;
+      button.disabled = handler.sbState === 'sending' || handler.sbState === 'sent';
+      if (handler.sbState === 'sending') button.textContent = 'Отправляем заявку…';
+      else if (handler.sbState === 'sent') button.textContent = 'Запрос отправлен';
+      else if (handler.sbState === 'uncertain') button.textContent = 'Повторить отправку';
+      else button.innerHTML = handler.sbButtonHTML;
+    }
+    function sbRequestStart(handler, formId) {
+      if (handler.sbState === 'sending' || handler.sbState === 'sent') return false;
+      if (handler.sbState === 'uncertain' && !window.confirm('Предыдущую отправку не удалось подтвердить. Сначала уточните получение у менеджера: +7 (988) 732-81-61. Повторная отправка может создать дубль. Отправить повторно?')) return false;
+      handler.sbState = 'sending';
+      sbRequestButton(handler, formId);
+      return true;
+    }
+    function sbRequestSent(handler, formId) {
+      handler.sbState = 'sent';
+      sbRequestButton(handler, formId);
+    }
+    function sbRequestFailed(handler, formId) {
+      handler.sbState = 'uncertain';
+      sbRequestButton(handler, formId);
+      window.alert('Не удалось подтвердить отправку заявки. Данные сохранены. Свяжитесь с менеджером: +7 (988) 732-81-61 или WhatsApp. Перед повторной отправкой уточните, получена ли заявка.');
+    }
+
     async function handleB2BSubmit(e) {
         e.preventDefault();
+        if (handleB2BSubmit.sbState === 'sending' || handleB2BSubmit.sbState === 'sent') return;
         const company = document.getElementById('b2b-company').value.trim();
         const phone = document.getElementById('b2b-phone').value.trim();
         const comment = document.getElementById('b2b-comment').value.trim();
 
         if (!company || !phone) return;
+        if (!sbRequestStart(handleB2BSubmit, 'b2bOrderForm')) return;
 
         const form = document.getElementById('b2bOrderForm');
         const successMsg = document.getElementById('b2b-success-msg');
@@ -2219,8 +2248,9 @@
         try {
         const googleResponse = await fetch('https://script.google.com/macros/s/AKfycbwJYhnZdgVJFjzk2L7kFlD-GD90Sy7p03V0NKmxp-1KAJM_sPAI1_Agc9jQwyB0HgiEGA/exec', {method:'POST',mode:'no-cors',headers:{'Content-Type':'application/json'},body:JSON.stringify({type:'order',orderNum:Math.floor(1000+Math.random()*9000),name:company,phone:phone,address:'Не указан',delivery:'По согласованию',payment:'По счету +7%, без НДС',items:comment,total:'По согласованию'})});
         if (googleResponse.type !== 'opaque' && !googleResponse.ok) throw new Error('Google response error');
+        sbRequestSent(handleB2BSubmit, 'b2bOrderForm');
       } catch (error) {
-        window.alert('Не удалось передать заявку в Google Таблицы. Корзина и данные сохранены. Повторите отправку.');
+        sbRequestFailed(handleB2BSubmit, 'b2bOrderForm');
         return;
       }
         form.style.display = 'none';

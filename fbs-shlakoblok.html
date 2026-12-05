@@ -1188,7 +1188,7 @@
                 </form>
                 
                 <div id="cb-success" style="display:none; margin-top: 20px; padding: 18px 24px; background: rgba(34, 197, 94, 0.12); border: 1px solid rgba(34, 197, 94, 0.35); color: #4ade80; border-radius: var(--radius-lg); font-weight: 700;">
-                    Запрос отправлен. Запись заявки в Google Таблице не подтверждена. Данные сохранены; подтвердите получение у менеджера.
+                    Запрос отправлен. Менеджер свяжется с вами для подтверждения заказа
                 </div>
             </div>
         </div>
@@ -1428,7 +1428,7 @@
                 <div style="font-size: 48px; color: #4ade80; margin-bottom: 10px;">✔</div>
                 <h3 style="color: #fff; margin: 0 0 8px; font-size: 18px;">Запрос №<span id="order-num"></span> отправлен</h3>
                 <p style="color: #9ca3af; font-size: 13.5px; line-height: 1.5; margin: 0 0 16px;">
-                    Запись заявки в Google Таблице не подтверждена. Корзина и данные сохранены. Подтвердите получение у менеджера по телефону или продублируйте в WhatsApp перед повторной отправкой.
+                    Запрос отправлен. Менеджер свяжется с вами для подтверждения заказа
                 </p>
                 <div id="wa-btn-container" style="margin-bottom: 14px;"></div>
                 <button type="button" onclick="closeCart()" style="background: rgba(255,255,255,0.08); color: #fff; border: 1px solid rgba(255,255,255,0.15); padding: 10px 24px; border-radius: 9999px; font-weight: 700; cursor: pointer;">
@@ -1563,6 +1563,22 @@
     // --- КОРЗИНА И СИНХРОНИЗАЦИЯ LOCALSTORAGE (SB_CART) ---
     let cart = JSON.parse(localStorage.getItem('sb_cart') || '[]');
     // Уточнение существующей корзины sb_cart по утвержденному прайсу.
+        function sbCartOrderKey() {
+      return JSON.stringify([
+        cart.map(x => [x.title, x.price, x.qty, x.purchaseQty]),
+        ['cust-name', 'cust-phone', 'cust-addr'].map(id => document.getElementById(id).value),
+        ['cart-delivery', 'cart-payment'].map(name => document.querySelector('input[name="' + name + '"]:checked')?.value)
+      ]);
+    }
+    function sbCartLine(item) {
+      const p = sbCartProduct(item.title), whips = item.purchaseQty / 6;
+      if (p && p.pipe && Number.isInteger(whips) && whips > 0) {
+        const word = whips % 10 === 1 && whips % 100 !== 11 ? 'хлыст' : whips % 10 >= 2 && whips % 10 <= 4 && (whips % 100 < 12 || whips % 100 > 14) ? 'хлыста' : 'хлыстов';
+        return whips + ' ' + word + ' (' + item.purchaseQty + ' м) × ' + (item.price * 6).toLocaleString('ru-RU', {maximumFractionDigits:2}) + ' ₽';
+      }
+      return item.purchaseQty + ' ' + item.sbUnit + ' × ' + item.price + ' ₽';
+    }
+
     function sbCartProduct(title) {
       const t = String(title || '').toLowerCase().replace(/[х×]/g, 'x').replace(/,/g, '.').replace(/\s+/g, ' ');
       let m;
@@ -1676,6 +1692,15 @@
 
         sbRepriceCart();
       modal.style.display = 'flex';
+      if (submitOrder.sbState === 'sent') {
+        if (submitOrder.sbOrderKey === sbCartOrderKey()) {
+          document.getElementById('order-form').style.display = 'none';
+          document.getElementById('order-success').style.display = 'block';
+          return;
+        }
+        submitOrder.sbState = '';
+      }
+      sbRequestButton(submitOrder, 'order-form');
         document.getElementById('order-form').style.display = 'block';
         document.getElementById('order-success').style.display = 'none';
 
@@ -1694,7 +1719,7 @@
                 <div style="display:flex; justify-content:space-between; align-items:center; padding:10px 0; border-bottom:1px solid rgba(255,255,255,0.08); font-size:13.5px;">
                     <div>
                         <b style="color:#fff;">${cart[i].title}</b><br>
-                        <span style="color:#71717a; font-size:12px;">${cart[i].purchaseQty} ${/^(Арматура|Труба|Катанка)/i.test(cart[i].title) ? 'м' : 'шт'} × ${cart[i].price} ₽</span>
+                        <span style="color:#71717a; font-size:12px;">${sbCartLine(cart[i])}</span>
                     </div>
                     <div style="display:flex; align-items:center; gap:10px;">
                         <b style="color:var(--accent);">${sum.toLocaleString('ru-RU')} ₽</b>
@@ -1704,9 +1729,9 @@
             `;
         }
         div.innerHTML = html;
-      const quoteNotice=document.createElement('p');quoteNotice.textContent=sbCartNotice();div.prepend(quoteNotice);
+      const quoteNotice=document.createElement('p');quoteNotice.textContent=sbCartNotice()+(sbCartTotals().extra?'\nВключая наценку 7% при оплате по счету.':'');div.prepend(quoteNotice);
         const quoteTotals=sbCartTotals();
-      document.getElementById('cart-total').innerText=quoteTotals.total.toLocaleString('ru-RU')+(quoteTotals.extra?' (включая +7% за товары по счету)':'');
+      document.getElementById('cart-total').innerText=quoteTotals.total.toLocaleString('ru-RU', {minimumFractionDigits:quoteTotals.extra?2:0,maximumFractionDigits:2});
     }
 
     function delCartItem(idx) {
@@ -1721,11 +1746,42 @@
         if (modal) modal.style.display = 'none';
     }
 
+        function sbRequestButton(handler, formId) {
+      const button = document.querySelector('#' + formId + ' button[type="submit"]');
+      if (!button) return;
+      if (handler.sbButtonHTML === undefined) handler.sbButtonHTML = button.innerHTML;
+      button.disabled = handler.sbState === 'sending' || handler.sbState === 'sent';
+      if (handler.sbState === 'sending') button.textContent = 'Отправляем заявку…';
+      else if (handler.sbState === 'sent') button.textContent = 'Запрос отправлен';
+      else if (handler.sbState === 'uncertain') button.textContent = 'Повторить отправку';
+      else button.innerHTML = handler.sbButtonHTML;
+    }
+    function sbRequestStart(handler, formId) {
+      if (handler.sbState === 'sending' || handler.sbState === 'sent') return false;
+      if (handler.sbState === 'uncertain' && !window.confirm('Предыдущую отправку не удалось подтвердить. Сначала уточните получение у менеджера: +7 (988) 732-81-61. Повторная отправка может создать дубль. Отправить повторно?')) return false;
+      handler.sbState = 'sending';
+      sbRequestButton(handler, formId);
+      return true;
+    }
+    function sbRequestSent(handler, formId) {
+      handler.sbState = 'sent';
+      sbRequestButton(handler, formId);
+    }
+    function sbRequestFailed(handler, formId) {
+      handler.sbState = 'uncertain';
+      sbRequestButton(handler, formId);
+      window.alert('Не удалось подтвердить отправку заявки. Данные сохранены. Свяжитесь с менеджером: +7 (988) 732-81-61 или WhatsApp. Перед повторной отправкой уточните, получена ли заявка.');
+    }
+
     async function submitOrder(e) {
         e.preventDefault();
+      if (submitOrder.sbState === 'sending') return;
+      if (submitOrder.sbState === 'sent' && submitOrder.sbOrderKey === sbCartOrderKey()) { openCart(); return; }
         if (cart.length === 0) return;
       if (!sbConfirmCart()) return;
       openCart();
+      if (!sbRequestStart(submitOrder, 'order-form')) return;
+      submitOrder.sbOrderKey = sbCartOrderKey();
 
         const num = Math.floor(1000 + Math.random() * 9000);
         const name = document.getElementById('cust-name').value;
@@ -1741,7 +1797,7 @@
         for (let i = 0; i < cart.length; i++) {
             const sum = Math.round(cart[i].price * cart[i].purchaseQty * 100) / 100;
             total += sum;
-            itemsText += `- ${cart[i].title}: ${cart[i].purchaseQty} ${/^(Арматура|Труба|Катанка)/i.test(cart[i].title) ? 'м' : 'шт.'} (${sum.toLocaleString('ru-RU')} ₽)\n`;
+            itemsText += `- ${cart[i].title}: ${cart[i].purchaseQty} ${cart[i].sbUnit} (${sum.toLocaleString('ru-RU')} ₽)\n`;
         }
 
       const invoiceTotals=sbCartTotals();
@@ -1753,8 +1809,9 @@
         try {
         const googleResponse = await fetch('https://script.google.com/macros/s/AKfycbwJYhnZdgVJFjzk2L7kFlD-GD90Sy7p03V0NKmxp-1KAJM_sPAI1_Agc9jQwyB0HgiEGA/exec', {method:'POST',mode:'no-cors',headers:{'Content-Type':'application/json'},body:JSON.stringify({type:'order',orderNum:num,name:name,phone:phone,address:addr,delivery:deliv,payment:pay,items:itemsText,total:total.toLocaleString('ru-RU')})});
         if (googleResponse.type !== 'opaque' && !googleResponse.ok) throw new Error('Google response error');
+        sbRequestSent(submitOrder, 'order-form');
       } catch (error) {
-        window.alert('Не удалось передать заявку в Google Таблицы. Корзина и данные сохранены. Повторите отправку.');
+        sbRequestFailed(submitOrder, 'order-form');
         return;
       }
 
@@ -1764,7 +1821,7 @@
         const waText = encodeURIComponent("Здравствуйте! Оформил заказ №СБ-" + num + " на блоки:\n" + itemsText + "Итого: " + total.toLocaleString('ru-RU') + " ₽\nИмя: " + name + ", Телефон: " + phone + ", Адрес: " + addr);
         document.getElementById('wa-btn-container').innerHTML = 
             '<a href="https://wa.me/79887328161?text=' + waText + '" target="_blank" style="display:block; background:#22c55e; color:#fff; padding:12px; border-radius:10px; text-decoration:none; font-weight:bold; font-size:14px;">' +
-            '💬 Продублировать заказ в WhatsApp базы' +
+            '💬 Связаться в WhatsApp' +
             '</a>';
 
         document.getElementById('order-success').style.display = 'block';
@@ -1781,9 +1838,11 @@
     // --- ОБРАТНЫЙ ЗВОНОК ---
     async function handleCallback(e) {
         e.preventDefault();
+        if (handleCallback.sbState === 'sending' || handleCallback.sbState === 'sent') return;
         const name = document.getElementById('cb-name').value.trim();
         const phone = document.getElementById('cb-phone').value.trim();
         if (!name || !phone) return;
+        if (!sbRequestStart(handleCallback, 'callbackForm')) return;
 
 
         const webAppUrl = "https://script.google.com/macros/s/AKfycbwJYhnZdgVJFjzk2L7kFlD-GD90Sy7p03V0NKmxp-1KAJM_sPAI1_Agc9jQwyB0HgiEGA/exec";
@@ -1795,8 +1854,9 @@
             body: JSON.stringify({ name: name, phone: phone, source: "fbs-shlakoblok" })
         });
         if (googleResponse.type !== 'opaque' && !googleResponse.ok) throw new Error('Google response error');
+        sbRequestSent(handleCallback, 'callbackForm');
       } catch (error) {
-        window.alert('Не удалось передать заявку в Google Таблицы. Корзина и данные сохранены. Повторите отправку.');
+        sbRequestFailed(handleCallback, 'callbackForm');
         return;
       }
         document.getElementById('callbackForm').style.display = 'none';
