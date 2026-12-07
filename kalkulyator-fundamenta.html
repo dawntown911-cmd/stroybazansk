@@ -30,122 +30,130 @@
 
   <!-- Schema.org Граф: WebApplication + HardwareStore + BreadcrumbList + FAQPage -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Главная",
-            "item": "https://stroybazansk.ru/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Онлайн-калькуляторы",
-            "item": "https://stroybazansk.ru/zadachi-stroyki.html"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Калькулятор арматуры фундамента",
-            "item": "https://stroybazansk.ru/kalkulyator-fundamenta.html"
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Главная",
+              "item": "https://stroybazansk.ru/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Онлайн-калькуляторы",
+              "item": "https://stroybazansk.ru/zadachi-stroyki.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Калькулятор арматуры фундамента",
+              "item": "https://stroybazansk.ru/kalkulyator-fundamenta.html"
+            }
+          ]
+        },
+        {
+          "@type": "WebApplication",
+          "@id": "https://stroybazansk.ru/kalkulyator-fundamenta.html#app",
+          "name": "Инженерный онлайн-калькулятор арматуры ленточного фундамента",
+          "url": "https://stroybazansk.ru/kalkulyator-fundamenta.html",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "All",
+          "browserRequirements": "Requires JavaScript. Requires HTML5.",
+          "description": "Профессиональный онлайн расчет арматурного каркаса ленточного фундамента: рабочей продольной арматуры (12 мм или 10 мм А500С), поперечных распределительных хомутов (6 мм или 8 мм) и вязальной проволоки с учетом нахлеста 50 диаметров и сейсмических норм Ставропольского края.",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "RUB",
+            "priceValidUntil": "2027-12-31"
           }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "@id": "https://stroybazansk.ru/kalkulyator-fundamenta.html#app",
-        "name": "Инженерный онлайн-калькулятор арматуры ленточного фундамента",
-        "url": "https://stroybazansk.ru/kalkulyator-fundamenta.html",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "All",
-        "browserRequirements": "Requires JavaScript. Requires HTML5.",
-        "description": "Профессиональный онлайн расчет арматурного каркаса ленточного фундамента: рабочей продольной арматуры (12 мм или 10 мм А500С), поперечных распределительных хомутов (6 мм или 8 мм) и вязальной проволоки с учетом нахлеста 50 диаметров и сейсмических норм Ставропольского края.",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "RUB"
+        },
+        {
+          "@type": "HardwareStore",
+          "@id": "https://stroybazansk.ru/#store",
+          "name": "Стройбаза на Монтажной",
+          "legalName": "ИП Кардава Тимур Кукуриевич",
+          "taxID": "263119933162",
+          "identifier": "326265100122423",
+          "description": "База металлопроката и стройматериалов в Невинномысске: сертифицированная арматура А500С ГОСТ 34028-2016, профильные трубы, цемент М500, блоки ФБС, кольца ЖБИ.",
+          "telephone": "+79887328161",
+          "email": "stroybazansk@mail.ru",
+          "url": "https://stroybazansk.ru",
+          "priceRange": "₽₽",
+          "image": "https://stroybazansk.ru/banner.jpg",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ул. Монтажная, д. 10",
+            "addressLocality": "Невинномысск",
+            "addressRegion": "Ставропольский край",
+            "postalCode": "357114",
+            "addressCountry": "RU"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 44.647964,
+            "longitude": 41.95701
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+              ],
+              "opens": "08:00",
+              "closes": "18:00"
+            }
+          ],
+          "sameAs": [
+            "https://yandex.ru/maps/org/stroybaza_na_montazhnoy/237893630120",
+            "https://2gis.ru/nevinnomyssk/inside/19000196618797894/firm/70000001114215365",
+            "https://vk.com/stroybazansk",
+            "https://t.me/stroybazansk",
+            "https://t.me/TimurSB",
+            "https://www.avito.ru/brands/7b5d69d7938d3eb5a9ac6751ed5a9697"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Почему для ленточного фундамента в Невинномысске рекомендуется арматура 12 мм, а не 10 мм?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Согласно СП 14.13330.2018 (Строительство в сейсмических районах) территория Невинномысска относится к зоне с сейсмичностью 7–8 баллов на просадочных лессовых грунтах. По нормам СП 63.13330.2018 для изгибаемых балок фундаментов длиной свыше 3 метров минимальный рабочий продольный диаметр стержня составляет не менее 12 мм. Арматура 10 мм допускается только для легких вспомогательных построек (гаражи, террасы, бани) либо для армопоясов."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Какой нахлест (перепуск) арматуры необходимо делать при вязке каркаса?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "По нормам СП 63.13330 для периодического профиля класса А500С без применения сварки длина перепуска должна составлять не менее 50 диаметров прутка. Для арматуры диаметром 12 мм нахлест составляет ровно 600 мм (12 мм × 50 = 600 мм), а для диаметра 10 мм — 500 мм. В калькуляторе уже заложен нормативный запас 15% на нахлесты и угловые усиления."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Зачем нужны пластиковые фиксаторы защитного слоя бетона?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Защитный слой бетона толщиной 40–50 мм защищает стальную арматуру от грунтовой влаги и кислородной коррозии. Использование битого кирпича или деревянных брусков категорически запрещено: они крошатся, впитывают влагу и вызывают локальное разрушение бетона. На нашем складе на Монтажной 10 представлены фиксаторы 'Стульчик' и 'Звездочка', обеспечивающие проектное положение каркаса."
+              }
+            }
+          ]
         }
-      },
-      {
-        "@type": "HardwareStore",
-        "@id": "https://stroybazansk.ru/#store",
-        "name": "Стройбаза на Монтажной",
-        "legalName": "ИП Кардава Тимур Кукуриевич",
-        "taxID": "263119933162",
-        "identifier": "326265100122423",
-        "description": "База металлопроката и стройматериалов в Невинномысске: сертифицированная арматура А500С ГОСТ 34028-2016, профильные трубы, цемент М500, блоки ФБС, кольца ЖБИ.",
-        "telephone": "+79887328161",
-        "email": "stroybazansk@mail.ru",
-        "url": "https://stroybazansk.ru",
-        "priceRange": "₽₽",
-        "image": "https://stroybazansk.ru/banner.jpg",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "ул. Монтажная, д. 10",
-          "addressLocality": "Невинномысск",
-          "addressRegion": "Ставропольский край",
-          "postalCode": "357114",
-          "addressCountry": "RU"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 44.647964,
-          "longitude": 41.957010
-        },
-        "openingHoursSpecification": [
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-            "opens": "08:00",
-            "closes": "18:00"
-          }
-        ],
-        "sameAs": [
-          "https://yandex.ru/maps/org/stroybaza_na_montazhnoy/237893630120",
-          "https://2gis.ru/nevinnomyssk/inside/19000196618797894/firm/70000001114215365",
-          "https://vk.com/stroybazansk",
-          "https://t.me/stroybazansk",
-          "https://t.me/TimurSB",
-          "https://www.avito.ru/brands/7b5d69d7938d3eb5a9ac6751ed5a9697"
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Почему для ленточного фундамента в Невинномысске рекомендуется арматура 12 мм, а не 10 мм?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Согласно СП 14.13330.2018 (Строительство в сейсмических районах) территория Невинномысска относится к зоне с сейсмичностью 7–8 баллов на просадочных лессовых грунтах. По нормам СП 63.13330.2018 для изгибаемых балок фундаментов длиной свыше 3 метров минимальный рабочий продольный диаметр стержня составляет не менее 12 мм. Арматура 10 мм допускается только для легких вспомогательных построек (гаражи, террасы, бани) либо для армопоясов."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Какой нахлест (перепуск) арматуры необходимо делать при вязке каркаса?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "По нормам СП 63.13330 для периодического профиля класса А500С без применения сварки длина перепуска должна составлять не менее 50 диаметров прутка. Для арматуры диаметром 12 мм нахлест составляет ровно 600 мм (12 мм × 50 = 600 мм), а для диаметра 10 мм — 500 мм. В калькуляторе уже заложен нормативный запас 15% на нахлесты и угловые усиления."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Зачем нужны пластиковые фиксаторы защитного слоя бетона?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Защитный слой бетона толщиной 40–50 мм защищает стальную арматуру от грунтовой влаги и кислородной коррозии. Использование битого кирпича или деревянных брусков категорически запрещено: они крошатся, впитывают влагу и вызывают локальное разрушение бетона. На нашем складе на Монтажной 10 представлены фиксаторы 'Стульчик' и 'Звездочка', обеспечивающие проектное положение каркаса."
-            }
-          }
-        ]
-      }
-    ]
-  }
-  </script>
+      ]
+    }
+    </script>
 
   <style>
     :root {

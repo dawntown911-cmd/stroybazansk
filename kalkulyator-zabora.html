@@ -30,122 +30,130 @@
 
   <!-- Schema.org Граф: WebApplication + HardwareStore + BreadcrumbList + FAQPage -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Главная",
-            "item": "https://stroybazansk.ru/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Онлайн-калькуляторы",
-            "item": "https://stroybazansk.ru/zadachi-stroyki.html"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Калькулятор забора из профнастила",
-            "item": "https://stroybazansk.ru/kalkulyator-zabora.html"
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Главная",
+              "item": "https://stroybazansk.ru/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Онлайн-калькуляторы",
+              "item": "https://stroybazansk.ru/zadachi-stroyki.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Калькулятор забора из профнастила",
+              "item": "https://stroybazansk.ru/kalkulyator-zabora.html"
+            }
+          ]
+        },
+        {
+          "@type": "WebApplication",
+          "@id": "https://stroybazansk.ru/kalkulyator-zabora.html#app",
+          "name": "Инженерный онлайн-калькулятор забора из профнастила",
+          "url": "https://stroybazansk.ru/kalkulyator-zabora.html",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "All",
+          "browserRequirements": "Requires JavaScript. Requires HTML5.",
+          "description": "Профессиональный онлайн расчет материалов для забора из профнастила: опорных столбов (60х40х3 или 40х40х2), продольных лаг (прожилин 40х20х2) с шагом 2.5 м и цемента Новороссийск М500 для бетонирования с актуальными ценами металлобазы в Невинномысске.",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "RUB",
+            "priceValidUntil": "2027-12-31"
           }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "@id": "https://stroybazansk.ru/kalkulyator-zabora.html#app",
-        "name": "Инженерный онлайн-калькулятор забора из профнастила",
-        "url": "https://stroybazansk.ru/kalkulyator-zabora.html",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "All",
-        "browserRequirements": "Requires JavaScript. Requires HTML5.",
-        "description": "Профессиональный онлайн расчет материалов для забора из профнастила: опорных столбов (60х40х3 или 40х40х2), продольных лаг (прожилин 40х20х2) с шагом 2.5 м и цемента Новороссийск М500 для бетонирования с актуальными ценами металлобазы в Невинномысске.",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "RUB"
+        },
+        {
+          "@type": "HardwareStore",
+          "@id": "https://stroybazansk.ru/#store",
+          "name": "Стройбаза на Монтажной",
+          "legalName": "ИП Кардава Тимур Кукуриевич",
+          "taxID": "263119933162",
+          "identifier": "326265100122423",
+          "description": "База металлопроката и стройматериалов в Невинномысске: сертифицированная профильная труба ГОСТ, арматура А500С, цемент М500, блоки ФБС, кольца ЖБИ.",
+          "telephone": "+79887328161",
+          "email": "stroybazansk@mail.ru",
+          "url": "https://stroybazansk.ru",
+          "priceRange": "₽₽",
+          "image": "https://stroybazansk.ru/banner.jpg",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ул. Монтажная, д. 10",
+            "addressLocality": "Невинномысск",
+            "addressRegion": "Ставропольский край",
+            "postalCode": "357114",
+            "addressCountry": "RU"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 44.647964,
+            "longitude": 41.95701
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+              ],
+              "opens": "08:00",
+              "closes": "18:00"
+            }
+          ],
+          "sameAs": [
+            "https://yandex.ru/maps/org/stroybaza_na_montazhnoy/237893630120",
+            "https://2gis.ru/nevinnomyssk/inside/19000196618797894/firm/70000001114215365",
+            "https://vk.com/stroybazansk",
+            "https://t.me/stroybazansk",
+            "https://t.me/TimurSB",
+            "https://www.avito.ru/brands/7b5d69d7938d3eb5a9ac6751ed5a9697"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Почему для забора высотой 2 метра в Невинномысске требуется 3 ряда лаг, а не 2?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "В Невинномысске действует Армавирский ветровой коридор со шквальными порывами ветра до 25–28 м/с. Сплошной лист профнастила С-8 или МП-20 высотой 2.0 м работает как парус с колоссальной нагрузкой. При двух рядах лаг расстояние между ними превышает 1.3–1.4 м: лист начинает вибрировать ('хлопать'), вырывает кровельные саморезы и деформирует каркас. Три ряда лаг обеспечивают жесткую фиксацию профлиста сверху, снизу и по центру."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Какое сечение столбов надежнее для забора — 60х40х3 мм или 40х40х2 мм?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Для капитального забора высотой от 1.8 до 2.2 м стандартом является труба 60х40х3 мм. Она монтируется широкой стороной 60 мм перпендикулярно плоскости забора, что создает максимальный момент сопротивления ветровому напору. Труба 40х40х2 мм применяется для невысоких заборов (до 1.5 м), внутренних межевых ограждений или заборов из сварной сетки/евроштакетника с минимальной парусностью."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Как правильно монтировать столбы в пучинистых суглинках Невинномысска?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Глубина промерзания в регионе составляет 0.7–0.8 м. Бурение лунок выполняется на глубину 0.9–1.0 м. Для предотвращения морозного выдавливания столба пучинистым суглинком на дно лунки отсыпается гравийная подушка 15 см, а пространство вокруг столба бетонируется жестким раствором на цементе Новороссийск М500 либо выполняется послойная забутовка щебнем фракции 20–40 с проливкой цементным молочком."
+              }
+            }
+          ]
         }
-      },
-      {
-        "@type": "HardwareStore",
-        "@id": "https://stroybazansk.ru/#store",
-        "name": "Стройбаза на Монтажной",
-        "legalName": "ИП Кардава Тимур Кукуриевич",
-        "taxID": "263119933162",
-        "identifier": "326265100122423",
-        "description": "База металлопроката и стройматериалов в Невинномысске: сертифицированная профильная труба ГОСТ, арматура А500С, цемент М500, блоки ФБС, кольца ЖБИ.",
-        "telephone": "+79887328161",
-        "email": "stroybazansk@mail.ru",
-        "url": "https://stroybazansk.ru",
-        "priceRange": "₽₽",
-        "image": "https://stroybazansk.ru/banner.jpg",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "ул. Монтажная, д. 10",
-          "addressLocality": "Невинномысск",
-          "addressRegion": "Ставропольский край",
-          "postalCode": "357114",
-          "addressCountry": "RU"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 44.647964,
-          "longitude": 41.957010
-        },
-        "openingHoursSpecification": [
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-            "opens": "08:00",
-            "closes": "18:00"
-          }
-        ],
-        "sameAs": [
-          "https://yandex.ru/maps/org/stroybaza_na_montazhnoy/237893630120",
-          "https://2gis.ru/nevinnomyssk/inside/19000196618797894/firm/70000001114215365",
-          "https://vk.com/stroybazansk",
-          "https://t.me/stroybazansk",
-          "https://t.me/TimurSB",
-          "https://www.avito.ru/brands/7b5d69d7938d3eb5a9ac6751ed5a9697"
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Почему для забора высотой 2 метра в Невинномысске требуется 3 ряда лаг, а не 2?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "В Невинномысске действует Армавирский ветровой коридор со шквальными порывами ветра до 25–28 м/с. Сплошной лист профнастила С-8 или МП-20 высотой 2.0 м работает как парус с колоссальной нагрузкой. При двух рядах лаг расстояние между ними превышает 1.3–1.4 м: лист начинает вибрировать ('хлопать'), вырывает кровельные саморезы и деформирует каркас. Три ряда лаг обеспечивают жесткую фиксацию профлиста сверху, снизу и по центру."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Какое сечение столбов надежнее для забора — 60х40х3 мм или 40х40х2 мм?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Для капитального забора высотой от 1.8 до 2.2 м стандартом является труба 60х40х3 мм. Она монтируется широкой стороной 60 мм перпендикулярно плоскости забора, что создает максимальный момент сопротивления ветровому напору. Труба 40х40х2 мм применяется для невысоких заборов (до 1.5 м), внутренних межевых ограждений или заборов из сварной сетки/евроштакетника с минимальной парусностью."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Как правильно монтировать столбы в пучинистых суглинках Невинномысска?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Глубина промерзания в регионе составляет 0.7–0.8 м. Бурение лунок выполняется на глубину 0.9–1.0 м. Для предотвращения морозного выдавливания столба пучинистым суглинком на дно лунки отсыпается гравийная подушка 15 см, а пространство вокруг столба бетонируется жестким раствором на цементе Новороссийск М500 либо выполняется послойная забутовка щебнем фракции 20–40 с проливкой цементным молочком."
-            }
-          }
-        ]
-      }
-    ]
-  }
-  </script>
+      ]
+    }
+    </script>
 
   <style>
     :root {

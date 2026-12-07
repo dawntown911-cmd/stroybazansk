@@ -30,122 +30,130 @@
 
   <!-- Schema.org Граф: WebApplication + HardwareStore + BreadcrumbList + FAQPage -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Главная",
-            "item": "https://stroybazansk.ru/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Онлайн-калькуляторы",
-            "item": "https://stroybazansk.ru/zadachi-stroyki.html"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Калькулятор навеса из профильной трубы",
-            "item": "https://stroybazansk.ru/kalkulyator-navesa.html"
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Главная",
+              "item": "https://stroybazansk.ru/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Онлайн-калькуляторы",
+              "item": "https://stroybazansk.ru/zadachi-stroyki.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Калькулятор навеса из профильной трубы",
+              "item": "https://stroybazansk.ru/kalkulyator-navesa.html"
+            }
+          ]
+        },
+        {
+          "@type": "WebApplication",
+          "@id": "https://stroybazansk.ru/kalkulyator-navesa.html#app",
+          "name": "Инженерный онлайн-калькулятор навеса из профильной трубы",
+          "url": "https://stroybazansk.ru/kalkulyator-navesa.html",
+          "applicationCategory": "BusinessApplication",
+          "operatingSystem": "All",
+          "browserRequirements": "Requires JavaScript. Requires HTML5.",
+          "description": "Профессиональный расчет количества и веса профильной трубы для навеса: опорные стойки (80х80 или 60х40), арочные и прямые фермы (60х40), обрешетка под поликарбонат или профнастил (40х20) с актуальными ценами металлобазы в Невинномысске.",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "RUB",
+            "priceValidUntil": "2027-12-31"
           }
-        ]
-      },
-      {
-        "@type": "WebApplication",
-        "@id": "https://stroybazansk.ru/kalkulyator-navesa.html#app",
-        "name": "Инженерный онлайн-калькулятор навеса из профильной трубы",
-        "url": "https://stroybazansk.ru/kalkulyator-navesa.html",
-        "applicationCategory": "BusinessApplication",
-        "operatingSystem": "All",
-        "browserRequirements": "Requires JavaScript. Requires HTML5.",
-        "description": "Профессиональный расчет количества и веса профильной трубы для навеса: опорные стойки (80х80 или 60х40), арочные и прямые фермы (60х40), обрешетка под поликарбонат или профнастил (40х20) с актуальными ценами металлобазы в Невинномысске.",
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "RUB"
+        },
+        {
+          "@type": "HardwareStore",
+          "@id": "https://stroybazansk.ru/#store",
+          "name": "Стройбаза на Монтажной",
+          "legalName": "ИП Кардава Тимур Кукуриевич",
+          "taxID": "263119933162",
+          "identifier": "326265100122423",
+          "description": "База металлопроката и стройматериалов в Невинномысске: сертифицированная профильная труба ГОСТ, арматура А500С, цемент М500, блоки ФБС, кольца ЖБИ.",
+          "telephone": "+79887328161",
+          "email": "stroybazansk@mail.ru",
+          "url": "https://stroybazansk.ru",
+          "priceRange": "₽₽",
+          "image": "https://stroybazansk.ru/banner.jpg",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ул. Монтажная, д. 10",
+            "addressLocality": "Невинномысск",
+            "addressRegion": "Ставропольский край",
+            "postalCode": "357114",
+            "addressCountry": "RU"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 44.647964,
+            "longitude": 41.95701
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+              ],
+              "opens": "08:00",
+              "closes": "18:00"
+            }
+          ],
+          "sameAs": [
+            "https://yandex.ru/maps/org/stroybaza_na_montazhnoy/237893630120",
+            "https://2gis.ru/nevinnomyssk/inside/19000196618797894/firm/70000001114215365",
+            "https://vk.com/stroybazansk",
+            "https://t.me/stroybazansk",
+            "https://t.me/TimurSB",
+            "https://www.avito.ru/brands/7b5d69d7938d3eb5a9ac6751ed5a9697"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Какое сечение столбов выбрать для навеса в Невинномысске — 60х40х3 или 80х80х3 мм?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Для легких навесов с пролетом до 3.5 метров и высотой до 2.2 м допускается столб 60х40х3 мм (с установкой широкой стороной по направлению преобладающего ветра). Для стандартных навесов под авто (пролет 4–6 метров) в условиях Армавирского ветрового коридора и порывов ветра до 28 м/с нормативным является столб 80х80х3 мм. Он исключает эффект скручивания и вибрацию кровельного покрытия."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Почему шаг обрешетки из трубы 40х20х2 мм под поликарбонат должен быть ровно 65 см?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Согласно СП 20.13330.2016, Невинномысск относится ко II снеговому району с нормативной нагрузкой 120 кг/м². При шаге обрешетки 65 см сотовый поликарбонат толщиной 8–10 мм и профнастил МП-20 не прогибаются под шапкой мокрого весеннего снега, исключая разгерметизацию стыков и срыв кровельных саморезов."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Какая глубина бетонирования стоек навеса требуется в лессовых грунтах Невинномысска?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Нормативная глубина промерзания в Невинномысске составляет 0.7–0.8 м. С учетом высокого ветрового опрокидывающего момента стойки бурятся на глубину 1.0–1.2 м с обустройством гравийной подушки 15–20 см и бетонированием смесью на гравии фракции 5–20 и цементе Новороссийск М500."
+              }
+            }
+          ]
         }
-      },
-      {
-        "@type": "HardwareStore",
-        "@id": "https://stroybazansk.ru/#store",
-        "name": "Стройбаза на Монтажной",
-        "legalName": "ИП Кардава Тимур Кукуриевич",
-        "taxID": "263119933162",
-        "identifier": "326265100122423",
-        "description": "База металлопроката и стройматериалов в Невинномысске: сертифицированная профильная труба ГОСТ, арматура А500С, цемент М500, блоки ФБС, кольца ЖБИ.",
-        "telephone": "+79887328161",
-        "email": "stroybazansk@mail.ru",
-        "url": "https://stroybazansk.ru",
-        "priceRange": "₽₽",
-        "image": "https://stroybazansk.ru/banner.jpg",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "ул. Монтажная, д. 10",
-          "addressLocality": "Невинномысск",
-          "addressRegion": "Ставропольский край",
-          "postalCode": "357114",
-          "addressCountry": "RU"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 44.647964,
-          "longitude": 41.957010
-        },
-        "openingHoursSpecification": [
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-            "opens": "08:00",
-            "closes": "18:00"
-          }
-        ],
-        "sameAs": [
-          "https://yandex.ru/maps/org/stroybaza_na_montazhnoy/237893630120",
-          "https://2gis.ru/nevinnomyssk/inside/19000196618797894/firm/70000001114215365",
-          "https://vk.com/stroybazansk",
-          "https://t.me/stroybazansk",
-          "https://t.me/TimurSB",
-          "https://www.avito.ru/brands/7b5d69d7938d3eb5a9ac6751ed5a9697"
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Какое сечение столбов выбрать для навеса в Невинномысске — 60х40х3 или 80х80х3 мм?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Для легких навесов с пролетом до 3.5 метров и высотой до 2.2 м допускается столб 60х40х3 мм (с установкой широкой стороной по направлению преобладающего ветра). Для стандартных навесов под авто (пролет 4–6 метров) в условиях Армавирского ветрового коридора и порывов ветра до 28 м/с нормативным является столб 80х80х3 мм. Он исключает эффект скручивания и вибрацию кровельного покрытия."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Почему шаг обрешетки из трубы 40х20х2 мм под поликарбонат должен быть ровно 65 см?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Согласно СП 20.13330.2016, Невинномысск относится ко II снеговому району с нормативной нагрузкой 120 кг/м². При шаге обрешетки 65 см сотовый поликарбонат толщиной 8–10 мм и профнастил МП-20 не прогибаются под шапкой мокрого весеннего снега, исключая разгерметизацию стыков и срыв кровельных саморезов."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Какая глубина бетонирования стоек навеса требуется в лессовых грунтах Невинномысска?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Нормативная глубина промерзания в Невинномысске составляет 0.7–0.8 м. С учетом высокого ветрового опрокидывающего момента стойки бурятся на глубину 1.0–1.2 м с обустройством гравийной подушки 15–20 см и бетонированием смесью на гравии фракции 5–20 и цементе Новороссийск М500."
-            }
-          }
-        ]
-      }
-    ]
-  }
-  </script>
+      ]
+    }
+    </script>
 
   <style>
     :root {
