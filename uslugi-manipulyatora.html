@@ -78,14 +78,23 @@
           "geo": {
             "@type": "GeoCoordinates",
             "latitude": 44.647964,
-            "longitude": 41.957010
+            "longitude": 41.95701
           },
-          "openingHoursSpecification": [{
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-            "opens": "08:00",
-            "closes": "18:00"
-          }]
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+              ],
+              "opens": "08:00",
+              "closes": "18:00"
+            }
+          ]
         },
         {
           "@type": "Service",
@@ -116,14 +125,16 @@
               "name": "Доставка удлиненной Газелью 6м",
               "price": "1000",
               "priceCurrency": "RUB",
-              "description": "Доставка металлопроката до 6 метров и цемента до 2 тонн по Невинномысску"
+              "description": "Доставка металлопроката до 6 метров и цемента до 2 тонн по Невинномысску",
+              "priceValidUntil": "2027-12-31"
             },
             {
               "@type": "Offer",
               "name": "Аренда манипулятора 15 тонн (стрела 5 тонн)",
               "price": "3000",
               "priceCurrency": "RUB",
-              "description": "Почасовая работа манипулятора по Невинномысску (минимальный общий рейс от 3000 ₽, по Невинномысску от 3500 ₽; работы согласуются отдельно)"
+              "description": "Почасовая работа манипулятора по Невинномысску (минимальный общий рейс от 3000 ₽, по Невинномысску от 3500 ₽; работы согласуются отдельно)",
+              "priceValidUntil": "2027-12-31"
             }
           ]
         },

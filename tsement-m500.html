@@ -723,153 +723,278 @@
        SCHEMA.ORG STRUCTURED DATA (JSON-LD) — ИСПРАВЛЕНО ДЛЯ ЯНДЕКС ВЕБМАСТЕРА
        ========================================================================== -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Главная",
-            "item": "https://stroybazansk.ru/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Каталог стройматериалов",
-            "item": "https://stroybazansk.ru/index.html#catalog"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Цемент М500 в Невинномысске",
-            "item": "https://stroybazansk.ru/tsement-m500.html"
-          }
-        ]
-      },
-      {
-        "@type": "HomeGoodsStore",
-        "@id": "https://stroybazansk.ru/#store",
-        "name": "Стройбаза на Монтажной",
-        "legalName": "Индивидуальный предприниматель Кардава Тимур Кукуриевич",
-        "taxID": "263119933162",
-        "identifier": "326265100122423",
-        "image": "https://stroybazansk.ru/logo.png",
-        "telephone": "+7-988-732-81-61",
-        "email": "stroybazansk@mail.ru",
-        "url": "https://stroybazansk.ru/tsement-m500.html",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "ул. Монтажная, д. 10",
-          "addressLocality": "Невинномысск",
-          "addressRegion": "Ставропольский край",
-          "postalCode": "357114",
-          "addressCountry": "RU"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 44.647964,
-          "longitude": 41.957010
-        },
-        "openingHoursSpecification": [
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-            "opens": "08:00",
-            "closes": "18:00"
-          }
-        ],
-        "priceRange": "RUB"
-      },
-      {
-        "@type": "Product",
-        "@id": "https://stroybazansk.ru/tsement-m500.html#product",
-        "name": "Цемент Новороссийский М500 (50 кг) — Д0 и Д20 ГОСТ 31108-2020",
-        "description": "Заводской портландцемент ОАО «Новоросцемент» в трехслойных мешках по 50 кг со склада в Невинномысске. Сухое крытое хранение, паспорта качества.",
-        "image": [
-          "https://stroybazansk.ru/cement-6.jpg",
-          "https://stroybazansk.ru/cement.jpg"
-        ],
-        "category": "Строительные материалы / Цемент",
-        "brand": {
-          "@type": "Brand",
-          "name": "ОАО «Новоросцемент»"
-        },
-    "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "38",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-    
-        "sku": "CEM-500-NVN",
-        "offers": {
-          "@type": "AggregateOffer",
-          "priceCurrency": "RUB",
-          "lowPrice": "570",
-          "highPrice": "17100",
-          "offerCount": "2",
-          "offers": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
             {
-              "@type": "Offer",
-              "name": "Цемент Новороссийский М500 Д0 (ЦЕМ I 42,5Н) 50 кг",
-              "price": "570.00",
-              "priceCurrency": "RUB",
-              "availability": "https://schema.org/InStock",
-              "itemCondition": "https://schema.org/NewCondition",
-              "url": "https://stroybazansk.ru/tsement-m500.html#catalog",
-              "image": "https://stroybazansk.ru/logo.png",
-              "seller": { "@id": "https://stroybazansk.ru/#store" }
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Главная",
+              "item": "https://stroybazansk.ru/"
             },
             {
-              "@type": "Offer",
-              "name": "Цемент Новороссийский М500 Д20 (ЦЕМ II/А-Ш 42,5Н) 50 кг",
-              "price": "570.00",
-              "priceCurrency": "RUB",
-              "availability": "https://schema.org/InStock",
-              "itemCondition": "https://schema.org/NewCondition",
-              "url": "https://stroybazansk.ru/tsement-m500.html#catalog",
-              "image": "https://stroybazansk.ru/logo.png",
-              "seller": { "@id": "https://stroybazansk.ru/#store" }
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Каталог стройматериалов",
+              "item": "https://stroybazansk.ru/index.html#catalog"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Цемент М500 в Невинномысске",
+              "item": "https://stroybazansk.ru/tsement-m500.html"
+            }
+          ]
+        },
+        {
+          "@type": "HomeGoodsStore",
+          "@id": "https://stroybazansk.ru/#store",
+          "name": "Стройбаза на Монтажной",
+          "legalName": "Индивидуальный предприниматель Кардава Тимур Кукуриевич",
+          "taxID": "263119933162",
+          "identifier": "326265100122423",
+          "image": "https://stroybazansk.ru/logo.png",
+          "telephone": "+7-988-732-81-61",
+          "email": "stroybazansk@mail.ru",
+          "url": "https://stroybazansk.ru/tsement-m500.html",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ул. Монтажная, д. 10",
+            "addressLocality": "Невинномысск",
+            "addressRegion": "Ставропольский край",
+            "postalCode": "357114",
+            "addressCountry": "RU"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 44.647964,
+            "longitude": 41.95701
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+              ],
+              "opens": "08:00",
+              "closes": "18:00"
+            }
+          ],
+          "priceRange": "RUB"
+        },
+        {
+          "@type": "Product",
+          "@id": "https://stroybazansk.ru/tsement-m500.html#product",
+          "name": "Цемент Новороссийский М500 (50 кг) — Д0 и Д20 ГОСТ 31108-2020",
+          "description": "Заводской портландцемент ОАО «Новоросцемент» в трехслойных мешках по 50 кг со склада в Невинномысске. Сухое крытое хранение, паспорта качества.",
+          "image": [
+            "https://stroybazansk.ru/cement-6.jpg",
+            "https://stroybazansk.ru/cement.jpg"
+          ],
+          "category": "Строительные материалы / Цемент",
+          "brand": {
+            "@type": "Brand",
+            "name": "ОАО «Новоросцемент»"
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "38",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "sku": "CEM-500-NVN",
+          "offers": {
+            "@type": "AggregateOffer",
+            "priceCurrency": "RUB",
+            "lowPrice": "570",
+            "highPrice": "17100",
+            "offerCount": "2",
+            "offers": [
+              {
+                "@type": "Offer",
+                "name": "Цемент Новороссийский М500 Д0 (ЦЕМ I 42,5Н) 50 кг",
+                "price": "570.00",
+                "priceCurrency": "RUB",
+                "availability": "https://schema.org/InStock",
+                "itemCondition": "https://schema.org/NewCondition",
+                "url": "https://stroybazansk.ru/tsement-m500.html#catalog",
+                "image": "https://stroybazansk.ru/logo.png",
+                "seller": {
+                  "@id": "https://stroybazansk.ru/#store"
+                },
+                "priceValidUntil": "2027-12-31",
+                "validFrom": "2026-01-01",
+                "shippingDetails": {
+                  "@type": "OfferShippingDetails",
+                  "shippingRate": {
+                    "@type": "MonetaryAmount",
+                    "description": "Минимальный тариф подходящего транспорта; число рейсов, укладка, разгрузка и монтаж согласуются отдельно",
+                    "value": "1000",
+                    "currency": "RUB"
+                  },
+                  "shippingDestination": {
+                    "@type": "DefinedRegion",
+                    "addressCountry": "RU"
+                  },
+                  "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {
+                      "@type": "QuantitativeValue",
+                      "minValue": 0,
+                      "maxValue": 1,
+                      "unitCode": "DAY"
+                    },
+                    "transitTime": {
+                      "@type": "QuantitativeValue",
+                      "minValue": 1,
+                      "maxValue": 2,
+                      "unitCode": "DAY"
+                    }
+                  }
+                },
+                "hasMerchantReturnPolicy": {
+                  "@type": "MerchantReturnPolicy",
+                  "applicableCountry": "RU",
+                  "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                  "merchantReturnDays": 14,
+                  "returnMethod": "https://schema.org/ReturnInStore",
+                  "returnFees": "https://schema.org/FreeReturn"
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "Цемент Новороссийский М500 Д20 (ЦЕМ II/А-Ш 42,5Н) 50 кг",
+                "price": "570.00",
+                "priceCurrency": "RUB",
+                "availability": "https://schema.org/InStock",
+                "itemCondition": "https://schema.org/NewCondition",
+                "url": "https://stroybazansk.ru/tsement-m500.html#catalog",
+                "image": "https://stroybazansk.ru/logo.png",
+                "seller": {
+                  "@id": "https://stroybazansk.ru/#store"
+                },
+                "priceValidUntil": "2027-12-31",
+                "validFrom": "2026-01-01",
+                "shippingDetails": {
+                  "@type": "OfferShippingDetails",
+                  "shippingRate": {
+                    "@type": "MonetaryAmount",
+                    "description": "Минимальный тариф подходящего транспорта; число рейсов, укладка, разгрузка и монтаж согласуются отдельно",
+                    "value": "1000",
+                    "currency": "RUB"
+                  },
+                  "shippingDestination": {
+                    "@type": "DefinedRegion",
+                    "addressCountry": "RU"
+                  },
+                  "deliveryTime": {
+                    "@type": "ShippingDeliveryTime",
+                    "handlingTime": {
+                      "@type": "QuantitativeValue",
+                      "minValue": 0,
+                      "maxValue": 1,
+                      "unitCode": "DAY"
+                    },
+                    "transitTime": {
+                      "@type": "QuantitativeValue",
+                      "minValue": 1,
+                      "maxValue": 2,
+                      "unitCode": "DAY"
+                    }
+                  }
+                },
+                "hasMerchantReturnPolicy": {
+                  "@type": "MerchantReturnPolicy",
+                  "applicableCountry": "RU",
+                  "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                  "merchantReturnDays": 14,
+                  "returnMethod": "https://schema.org/ReturnInStore",
+                  "returnFees": "https://schema.org/FreeReturn"
+                }
+              }
+            ],
+            "validFrom": "2026-01-01",
+            "priceValidUntil": "2027-12-31",
+            "availability": "https://schema.org/InStock",
+            "shippingDetails": {
+              "@type": "OfferShippingDetails",
+              "shippingRate": {
+                "@type": "MonetaryAmount",
+                "description": "Минимальный тариф подходящего транспорта; число рейсов, укладка, разгрузка и монтаж согласуются отдельно",
+                "value": "1000",
+                "currency": "RUB"
+              },
+              "shippingDestination": {
+                "@type": "DefinedRegion",
+                "addressCountry": "RU"
+              },
+              "deliveryTime": {
+                "@type": "ShippingDeliveryTime",
+                "handlingTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 0,
+                  "maxValue": 1,
+                  "unitCode": "DAY"
+                },
+                "transitTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 1,
+                  "maxValue": 2,
+                  "unitCode": "DAY"
+                }
+              }
+            },
+            "hasMerchantReturnPolicy": {
+              "@type": "MerchantReturnPolicy",
+              "applicableCountry": "RU",
+              "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+              "merchantReturnDays": 14,
+              "returnMethod": "https://schema.org/ReturnInStore",
+              "returnFees": "https://schema.org/FreeReturn"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Как отличить оригинальный цемент ОАО «Новоросцемент» от подделки?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Заводской новороссийский цемент фасуется исключительно в трехслойные клапанные мешки с микроперфорацией. На боку мешка нанесена четкая лазерная заводская маркировка с датой, номером смены и точным временем фасовки. В мешках с базы на Монтажной 10 ровно 50.0 кг смеси без добавления золы и минерального порошка."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Сколько мешков цемента М500 на одном поддоне и сколько он весит?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "На стандартном европоддоне уложено ровно 30 заводских мешков по 50 кг. Общий вес составляет 1.5 тонны (1500 кг). Поддон герметично упакован в заводскую термоусадочную пленку для защиты от влаги."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Как выполняется выгрузка манипулятором и возможна ли оплата при получении?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Доставка осуществляется манипулятором 15 т со стрелой 5 т или Газелями. Стрела позволяет подать поддон через забор или прямо к котловану. Оплата производится водителю строго по факту выгрузки и проверки мешков (наличными, картой или по счету)."
+              }
             }
           ]
         }
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Как отличить оригинальный цемент ОАО «Новоросцемент» от подделки?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Заводской новороссийский цемент фасуется исключительно в трехслойные клапанные мешки с микроперфорацией. На боку мешка нанесена четкая лазерная заводская маркировка с датой, номером смены и точным временем фасовки. В мешках с базы на Монтажной 10 ровно 50.0 кг смеси без добавления золы и минерального порошка."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Сколько мешков цемента М500 на одном поддоне и сколько он весит?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "На стандартном европоддоне уложено ровно 30 заводских мешков по 50 кг. Общий вес составляет 1.5 тонны (1500 кг). Поддон герметично упакован в заводскую термоусадочную пленку для защиты от влаги."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Как выполняется выгрузка манипулятором и возможна ли оплата при получении?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Доставка осуществляется манипулятором 15 т со стрелой 5 т или Газелями. Стрела позволяет подать поддон через забор или прямо к котловану. Оплата производится водителю строго по факту выгрузки и проверки мешков (наличными, картой или по счету)."
-            }
-          }
-        ]
-      }
-    ]
-  }
-  </script>
+      ]
+    }
+    </script>
 </head>
 <body>
 

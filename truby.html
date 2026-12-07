@@ -948,98 +948,136 @@
        SCHEMA.ORG STRUCTURED DATA (JSON-LD)
        ========================================================================== -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Главная",
-            "item": "https://stroybazansk.ru/"
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Главная",
+              "item": "https://stroybazansk.ru/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Профильные трубы в Невинномысске",
+              "item": "https://stroybazansk.ru/truby.html"
+            }
+          ]
+        },
+        {
+          "@type": "HardwareStore",
+          "@id": "https://stroybazansk.ru/#store",
+          "name": "Стройбаза на Монтажной",
+          "legalName": "Индивидуальный предприниматель Кардава Тимур Кукуриевич",
+          "taxID": "263119933162",
+          "identifier": "326265100122423",
+          "image": "https://stroybazansk.ru/logo.png",
+          "url": "https://stroybazansk.ru/",
+          "telephone": "+7-988-732-81-61",
+          "priceRange": "RUB",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ул. Монтажная, д. 10",
+            "addressLocality": "Невинномысск",
+            "addressRegion": "Ставропольский край",
+            "postalCode": "357114",
+            "addressCountry": "RU"
           },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Профильные трубы в Невинномысске",
-            "item": "https://stroybazansk.ru/truby.html"
-          }
-        ]
-      },
-      {
-        "@type": "HardwareStore",
-        "@id": "https://stroybazansk.ru/#store",
-        "name": "Стройбаза на Монтажной",
-        "legalName": "Индивидуальный предприниматель Кардава Тимур Кукуриевич",
-        "taxID": "263119933162",
-        "identifier": "326265100122423",
-        "image": "https://stroybazansk.ru/logo.png",
-        "url": "https://stroybazansk.ru/",
-        "telephone": "+7-988-732-81-61",
-        "priceRange": "RUB",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "ул. Монтажная, д. 10",
-          "addressLocality": "Невинномысск",
-          "addressRegion": "Ставропольский край",
-          "postalCode": "357114",
-          "addressCountry": "RU"
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 44.647964,
+            "longitude": 41.95701
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+              ],
+              "opens": "08:00",
+              "closes": "18:00"
+            }
+          ]
         },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 44.647964,
-          "longitude": 41.957010
-        },
-        "openingHoursSpecification": [
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": [
-              "Monday",
-              "Tuesday",
-              "Wednesday",
-              "Thursday",
-              "Friday",
-              "Saturday"
-            ],
-            "opens": "08:00",
-            "closes": "18:00"
-          }
-        ]
-      },
-      {
-        "@type": "Product",
-        "name": "Профильные стальные трубы в Невинномысске (ГОСТ 8645-68 / 8639-82)",
-        "description": "Прямоугольные и квадратные трубы от 20х20 до 80х80 мм со стенкой 1.5, 2.0 и 3.0 мм. Честный ГОСТ, контрольный замер штангенциркулем при клиенте, резка пополам, быстрая доставка Газелями и манипулятором по Невинномысску и Ставропольскому краю.",
-        "image": "https://stroybazansk.ru/logo.png",
-        "category": "Металлопрокат / Профильные трубы",
-        "brand": {
-          "@type": "Brand",
-          "name": "Стройбаза на Монтажной"
-        },
-    "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "42",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "offers": {
-          "@type": "AggregateOffer",
-          "lowPrice": "68",
-          "highPrice": "460",
-          "priceCurrency": "RUB",
-          "offerCount": "6",
-          "availability": "https://schema.org/InStock",
-          "seller": {
-            "@id": "https://stroybazansk.ru/#store"
+        {
+          "@type": "Product",
+          "name": "Профильные стальные трубы в Невинномысске (ГОСТ 8645-68 / 8639-82)",
+          "description": "Прямоугольные и квадратные трубы от 20х20 до 80х80 мм со стенкой 1.5, 2.0 и 3.0 мм. Честный ГОСТ, контрольный замер штангенциркулем при клиенте, резка пополам, быстрая доставка Газелями и манипулятором по Невинномысску и Ставропольскому краю.",
+          "image": "https://stroybazansk.ru/logo.png",
+          "category": "Металлопрокат / Профильные трубы",
+          "brand": {
+            "@type": "Brand",
+            "name": "Стройбаза на Монтажной"
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "42",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "offers": {
+            "@type": "AggregateOffer",
+            "lowPrice": "68",
+            "highPrice": "460",
+            "priceCurrency": "RUB",
+            "offerCount": "6",
+            "availability": "https://schema.org/InStock",
+            "seller": {
+              "@id": "https://stroybazansk.ru/#store"
+            },
+            "validFrom": "2026-01-01",
+            "priceValidUntil": "2027-12-31",
+            "shippingDetails": {
+              "@type": "OfferShippingDetails",
+              "shippingRate": {
+                "@type": "MonetaryAmount",
+                "description": "Минимальный тариф подходящего транспорта; число рейсов, укладка, разгрузка и монтаж согласуются отдельно",
+                "value": "1000",
+                "currency": "RUB"
+              },
+              "shippingDestination": {
+                "@type": "DefinedRegion",
+                "addressCountry": "RU"
+              },
+              "deliveryTime": {
+                "@type": "ShippingDeliveryTime",
+                "handlingTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 0,
+                  "maxValue": 1,
+                  "unitCode": "DAY"
+                },
+                "transitTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 1,
+                  "maxValue": 2,
+                  "unitCode": "DAY"
+                }
+              }
+            },
+            "hasMerchantReturnPolicy": {
+              "@type": "MerchantReturnPolicy",
+              "applicableCountry": "RU",
+              "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+              "merchantReturnDays": 14,
+              "returnMethod": "https://schema.org/ReturnInStore",
+              "returnFees": "https://schema.org/FreeReturn"
+            }
           }
         }
-      }
-    ]
-  }
-  </script>
+      ]
+    }
+    </script>
 </head>
 <body>
 

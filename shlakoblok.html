@@ -30,175 +30,189 @@
 
   <!-- Schema.org Граф: 100% валидация Google Rich Snippets & Merchant Listings -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Главная",
-            "item": "https://stroybazansk.ru/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Блоки стеновые и ФБС",
-            "item": "https://stroybazansk.ru/fbs-shlakoblok.html"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Шлакоблок 390х190х190 мм М75",
-            "item": "https://stroybazansk.ru/shlakoblok.html"
-          }
-        ]
-      },
-      {
-        "@type": "HardwareStore",
-        "@id": "https://stroybazansk.ru/#store",
-        "name": "Стройбаза на Монтажной",
-        "legalName": "ИП Кардава Тимур Кукуриевич",
-        "taxID": "263119933162",
-        "identifier": "326265100122423",
-        "description": "База стройматериалов и металлопроката в Невинномысске: шлакоблок М75 пропаренный, блоки ФБС ГОСТ, цемент М500, арматура А500С, трубы профильные.",
-        "telephone": "+79887328161",
-        "email": "stroybazansk@mail.ru",
-        "url": "https://stroybazansk.ru",
-        "priceRange": "₽₽",
-        "image": "https://stroybazansk.ru/banner.jpg",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "ул. Монтажная, д. 10",
-          "addressLocality": "Невинномысск",
-          "addressRegion": "Ставропольский край",
-          "postalCode": "357114",
-          "addressCountry": "RU"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 44.647964,
-          "longitude": 41.957010
-        },
-        "openingHoursSpecification": [
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-            "opens": "08:00",
-            "closes": "18:00"
-          }
-        ],
-        "sameAs": [
-          "https://yandex.ru/maps/org/stroybaza_na_montazhnoy/237893630120",
-          "https://2gis.ru/nevinnomyssk/inside/19000196618797894/firm/70000001114215365",
-          "https://vk.com/stroybazansk",
-          "https://t.me/stroybazansk",
-          "https://t.me/TimurSB",
-          "https://www.avito.ru/brands/7b5d69d7938d3eb5a9ac6751ed5a9697"
-        ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://stroybazansk.ru/shlakoblok.html#product",
-        "name": "Шлакоблок стеновой 390х190х190 мм М75 ГОСТ 6133-2019",
-        "image": "https://stroybazansk.ru/banner.jpg",
-        "description": "Стеновой вибропрессованный пропаренный шлакоблок 390х190х190 мм марки М75 по ГОСТ 6133-2019 со склада в Невинномысске на ул. Монтажная, 10. Вес 18 кг, 71.0 шт/м³. Идеальная геометрия для гаражей и стен. Доставка манипулятором в ориентировочный срок 1.5 часа (по согласованию), оплата при выгрузке.",
-        "sku": "SHLAK-390-190-M75",
-        "mpn": "ГОСТ-6133-2019-390",
-        "brand": {
-          "@type": "Brand",
-          "name": "Стройбаза на Монтажной"
-        },
-        "category": "Строительные материалы > Стеновые блоки > Шлакоблок",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "38",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "offers": {
-          "@type": "Offer",
-          "url": "https://stroybazansk.ru/shlakoblok.html",
-          "priceCurrency": "RUB",
-          "price": "48.00",
-          "itemCondition": "https://schema.org/NewCondition",
-          "availability": "https://schema.org/InStock",
-          "seller": {
-            "@id": "https://stroybazansk.ru/#store"
-          },
-          "hasMerchantReturnPolicy": {
-            "@type": "MerchantReturnPolicy",
-            "applicableCountry": "RU",
-            "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
-            "merchantReturnDays": 14,
-            "returnMethod": "https://schema.org/ReturnInStore",
-            "returnFees": "https://schema.org/FreeReturn"
-          },
-          "shippingDetails": {
-            "@type": "OfferShippingDetails",
-            "shippingRate": {
-              "@type": "MonetaryAmount",
-                  "description": "Минимальный тариф подходящего транспорта; число рейсов, укладка, разгрузка и монтаж согласуются отдельно",
-              "value": "1000",
-              "currency": "RUB"
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Главная",
+              "item": "https://stroybazansk.ru/"
             },
-            "shippingDestination": {
-              "@type": "DefinedRegion",
-              "addressCountry": "RU"
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Блоки стеновые и ФБС",
+              "item": "https://stroybazansk.ru/fbs-shlakoblok.html"
             },
-            "deliveryTime": {
-              "@type": "ShippingDeliveryTime",
-              "handlingTime": {
-                "@type": "QuantitativeValue",
-                "minValue": 0,
-                "maxValue": 1,
-                "unitCode": "d"
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Шлакоблок 390х190х190 мм М75",
+              "item": "https://stroybazansk.ru/shlakoblok.html"
+            }
+          ]
+        },
+        {
+          "@type": "HardwareStore",
+          "@id": "https://stroybazansk.ru/#store",
+          "name": "Стройбаза на Монтажной",
+          "legalName": "ИП Кардава Тимур Кукуриевич",
+          "taxID": "263119933162",
+          "identifier": "326265100122423",
+          "description": "База стройматериалов и металлопроката в Невинномысске: шлакоблок М75 пропаренный, блоки ФБС ГОСТ, цемент М500, арматура А500С, трубы профильные.",
+          "telephone": "+79887328161",
+          "email": "stroybazansk@mail.ru",
+          "url": "https://stroybazansk.ru",
+          "priceRange": "₽₽",
+          "image": "https://stroybazansk.ru/banner.jpg",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ул. Монтажная, д. 10",
+            "addressLocality": "Невинномысск",
+            "addressRegion": "Ставропольский край",
+            "postalCode": "357114",
+            "addressCountry": "RU"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 44.647964,
+            "longitude": 41.95701
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+              ],
+              "opens": "08:00",
+              "closes": "18:00"
+            }
+          ],
+          "sameAs": [
+            "https://yandex.ru/maps/org/stroybaza_na_montazhnoy/237893630120",
+            "https://2gis.ru/nevinnomyssk/inside/19000196618797894/firm/70000001114215365",
+            "https://vk.com/stroybazansk",
+            "https://t.me/stroybazansk",
+            "https://t.me/TimurSB",
+            "https://www.avito.ru/brands/7b5d69d7938d3eb5a9ac6751ed5a9697"
+          ]
+        },
+        {
+          "@type": "Product",
+          "@id": "https://stroybazansk.ru/shlakoblok.html#product",
+          "name": "Шлакоблок стеновой 390х190х190 мм М75 ГОСТ 6133-2019",
+          "image": "https://stroybazansk.ru/banner.jpg",
+          "description": "Стеновой вибропрессованный пропаренный шлакоблок 390х190х190 мм марки М75 по ГОСТ 6133-2019 со склада в Невинномысске на ул. Монтажная, 10. Вес 18 кг, 71.0 шт/м³. Идеальная геометрия для гаражей и стен. Доставка манипулятором в ориентировочный срок 1.5 часа (по согласованию), оплата при выгрузке.",
+          "sku": "SHLAK-390-190-M75",
+          "mpn": "ГОСТ-6133-2019-390",
+          "brand": {
+            "@type": "Brand",
+            "name": "Стройбаза на Монтажной"
+          },
+          "category": {
+            "@type": "CategoryCode",
+            "inCodeSet": "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+            "codeValue": "115",
+            "name": "Hardware > Building Materials"
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "38",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "offers": {
+            "@type": "Offer",
+            "url": "https://stroybazansk.ru/shlakoblok.html",
+            "priceCurrency": "RUB",
+            "price": "48.00",
+            "itemCondition": "https://schema.org/NewCondition",
+            "availability": "https://schema.org/InStock",
+            "seller": {
+              "@id": "https://stroybazansk.ru/#store"
+            },
+            "hasMerchantReturnPolicy": {
+              "@type": "MerchantReturnPolicy",
+              "applicableCountry": "RU",
+              "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+              "merchantReturnDays": 14,
+              "returnMethod": "https://schema.org/ReturnInStore",
+              "returnFees": "https://schema.org/FreeReturn"
+            },
+            "shippingDetails": {
+              "@type": "OfferShippingDetails",
+              "shippingRate": {
+                "@type": "MonetaryAmount",
+                "description": "Минимальный тариф подходящего транспорта; число рейсов, укладка, разгрузка и монтаж согласуются отдельно",
+                "value": "1000",
+                "currency": "RUB"
               },
-              "transitTime": {
-                "@type": "QuantitativeValue",
-                "minValue": 1,
-                "maxValue": 2,
-                "unitCode": "d"
+              "shippingDestination": {
+                "@type": "DefinedRegion",
+                "addressCountry": "RU"
+              },
+              "deliveryTime": {
+                "@type": "ShippingDeliveryTime",
+                "handlingTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 0,
+                  "maxValue": 1,
+                  "unitCode": "d"
+                },
+                "transitTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 1,
+                  "maxValue": 2,
+                  "unitCode": "d"
+                }
+              }
+            },
+            "priceValidUntil": "2027-12-31",
+            "validFrom": "2026-01-01"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Сколько шлакоблоков 390х190х190 в 1 м² и в 1 м³ кладки?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "При толщине стены в полблока (190 мм) с учетом растворных швов 10 мм в 1 м² стены укладывается ровно 12.5 блоков. При толщине стены в целый блок (390 мм) — 25 блоков на 1 м². В одном кубическом метре (1 м³) кладки содержится примерно 62.5 блока с учетом швов (или примерно 71.0 блока без учета растворных швов)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Каким раствором и цементом класть шлакоблок в Невинномысске?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Для кладки шлакоблока рекомендуется использовать пластифицированный цемент М500 Д20 (ЦЕМ II/А-Ш 42,5Н) Новороссийского завода. За счет добавки до 20% шлака раствор получается эластичным, медленно отдает воду пористому блоку и не трескается при сухом ветре «армавирце». Пропорция смеси: 1 часть цемента на 4 части мытого песка (раствор марки М100)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Как армировать стены из шлакоблока по нормам сейсмостойкости 7–8 баллов в Невинномысске?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "По требованиям СП 14.13330.2018 кладка из шлакоблока обязательно армируется в горизонтальных швах стальной кладочной сеткой или 2 стержнями катанки 6 мм через каждые 2–3 ряда блоков. По верху стен перед монтажом перекрытий или крыши обязательно заливается неразрывный монолитный сейсмопояс сечением 200х200 мм с рабочим каркасом из 4 стержней арматуры 10 мм или 12 мм А500С."
               }
             }
-          }
+          ]
         }
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Сколько шлакоблоков 390х190х190 в 1 м² и в 1 м³ кладки?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "При толщине стены в полблока (190 мм) с учетом растворных швов 10 мм в 1 м² стены укладывается ровно 12.5 блоков. При толщине стены в целый блок (390 мм) — 25 блоков на 1 м². В одном кубическом метре (1 м³) кладки содержится примерно 62.5 блока с учетом швов (или примерно 71.0 блока без учета растворных швов)."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Каким раствором и цементом класть шлакоблок в Невинномысске?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Для кладки шлакоблока рекомендуется использовать пластифицированный цемент М500 Д20 (ЦЕМ II/А-Ш 42,5Н) Новороссийского завода. За счет добавки до 20% шлака раствор получается эластичным, медленно отдает воду пористому блоку и не трескается при сухом ветре «армавирце». Пропорция смеси: 1 часть цемента на 4 части мытого песка (раствор марки М100)."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Как армировать стены из шлакоблока по нормам сейсмостойкости 7–8 баллов в Невинномысске?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "По требованиям СП 14.13330.2018 кладка из шлакоблока обязательно армируется в горизонтальных швах стальной кладочной сеткой или 2 стержнями катанки 6 мм через каждые 2–3 ряда блоков. По верху стен перед монтажом перекрытий или крыши обязательно заливается неразрывный монолитный сейсмопояс сечением 200х200 мм с рабочим каркасом из 4 стержней арматуры 10 мм или 12 мм А500С."
-            }
-          }
-        ]
-      }
-    ]
-  }
-  </script>
+      ]
+    }
+    </script>
 
   <style>
     :root {

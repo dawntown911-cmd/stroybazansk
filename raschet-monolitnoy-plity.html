@@ -30,160 +30,188 @@
 
   <!-- Schema.org Граф: Хлебные крошки, Склад, Товар-Комплект, FAQPage -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Главная",
-            "item": "https://stroybazansk.ru/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "14 готовых расчетов стройки",
-            "item": "https://stroybazansk.ru/zadachi-stroyki.html"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Смета на монолитную плиту 10х10 м",
-            "item": "https://stroybazansk.ru/raschet-monolitnoy-plity.html"
-          }
-        ]
-      },
-      {
-        "@type": "HardwareStore",
-        "@id": "https://stroybazansk.ru/#store",
-        "name": "Стройбаза на Монтажной",
-        "legalName": "ИП Кардава Тимур Кукуриевич",
-        "taxID": "263119933162",
-        "identifier": "326265100122423",
-        "description": "Склад металлопроката и стройматериалов в Невинномысске: сертифицированная строительная арматура А500С, трубы профильные, цемент М500, ЖБИ.",
-        "telephone": "+79887328161",
-        "email": "stroybazansk@mail.ru",
-        "url": "https://stroybazansk.ru",
-        "priceRange": "₽₽",
-        "image": "https://stroybazansk.ru/banner.jpg",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "ул. Монтажная, д. 10",
-          "addressLocality": "Невинномысск",
-          "addressRegion": "Ставропольский край",
-          "postalCode": "357114",
-          "addressCountry": "RU"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 44.647964,
-          "longitude": 41.957010
-        },
-        "openingHoursSpecification": [
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-            "opens": "08:00",
-            "closes": "18:00"
-          }
-        ],
-        "sameAs": [
-          "https://yandex.ru/maps/org/stroybaza_na_montazhnoy/237893630120",
-          "https://2gis.ru/nevinnomyssk/inside/19000196618797894/firm/70000001114215365",
-          "https://vk.com/stroybazansk",
-          "https://t.me/stroybazansk",
-          "https://t.me/TimurSB",
-          "https://www.avito.ru/brands/7b5d69d7938d3eb5a9ac6751ed5a9697"
-        ]
-      },
-      {
-        "@type": "Product",
-        "@id": "https://stroybazansk.ru/raschet-monolitnoy-plity.html#product",
-        "name": "Комплект арматуры для монолитной фундаментной плиты 10х10 м h=25 см",
-        "image": "https://stroybazansk.ru/banner.jpg",
-        "description": "Полный арматурный комплект для пространственного каркаса монолитной плиты 10х10 м толщиной 250 мм (сетка 200х200 мм): арматура 12 мм А500С (1050 м), арматура 10 мм А500С (1050 м), арматура 8 мм на лягушки (250 м), проволока вязальная 1.2 мм (4 бухты). Общий вес каркаса с проволокой 1.70 т.",
-        "sku": "SMETA-PLITA-10X10",
-        "category": "Готовые сметы стройки > Фундаментная плита",
-        "brand": {
-          "@type": "Brand",
-          "name": "Стройбаза на Монтажной"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "52",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "offers": {
-          "@type": "Offer",
-          "url": "https://stroybazansk.ru/raschet-monolitnoy-plity.html",
-          "priceCurrency": "RUB",
-          "price": "116150.00",
-          "itemCondition": "https://schema.org/NewCondition",
-          "availability": "https://schema.org/InStock",
-          "seller": {
-            "@id": "https://stroybazansk.ru/#store"
-          },
-          "hasMerchantReturnPolicy": {
-            "@type": "MerchantReturnPolicy",
-            "applicableCountry": "RU",
-            "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
-            "merchantReturnDays": 14,
-            "returnMethod": "https://schema.org/ReturnInStore",
-            "returnFees": "https://schema.org/FreeReturn"
-          },
-          "shippingDetails": {
-            "@type": "OfferShippingDetails",
-            "shippingRate": {
-              "@type": "MonetaryAmount",
-                  "description": "Минимальный тариф подходящего транспорта; число рейсов, укладка, разгрузка и монтаж согласуются отдельно",
-              "value": "1000",
-              "currency": "RUB"
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Главная",
+              "item": "https://stroybazansk.ru/"
             },
-            "shippingDestination": {
-              "@type": "DefinedRegion",
-              "addressCountry": "RU",
-              "addressRegion": "Ставропольский край"
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "14 готовых расчетов стройки",
+              "item": "https://stroybazansk.ru/zadachi-stroyki.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Смета на монолитную плиту 10х10 м",
+              "item": "https://stroybazansk.ru/raschet-monolitnoy-plity.html"
             }
+          ]
+        },
+        {
+          "@type": "HardwareStore",
+          "@id": "https://stroybazansk.ru/#store",
+          "name": "Стройбаза на Монтажной",
+          "legalName": "ИП Кардава Тимур Кукуриевич",
+          "taxID": "263119933162",
+          "identifier": "326265100122423",
+          "description": "Склад металлопроката и стройматериалов в Невинномысске: сертифицированная строительная арматура А500С, трубы профильные, цемент М500, ЖБИ.",
+          "telephone": "+79887328161",
+          "email": "stroybazansk@mail.ru",
+          "url": "https://stroybazansk.ru",
+          "priceRange": "₽₽",
+          "image": "https://stroybazansk.ru/banner.jpg",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ул. Монтажная, д. 10",
+            "addressLocality": "Невинномысск",
+            "addressRegion": "Ставропольский край",
+            "postalCode": "357114",
+            "addressCountry": "RU"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 44.647964,
+            "longitude": 41.95701
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+              ],
+              "opens": "08:00",
+              "closes": "18:00"
+            }
+          ],
+          "sameAs": [
+            "https://yandex.ru/maps/org/stroybaza_na_montazhnoy/237893630120",
+            "https://2gis.ru/nevinnomyssk/inside/19000196618797894/firm/70000001114215365",
+            "https://vk.com/stroybazansk",
+            "https://t.me/stroybazansk",
+            "https://t.me/TimurSB",
+            "https://www.avito.ru/brands/7b5d69d7938d3eb5a9ac6751ed5a9697"
+          ]
+        },
+        {
+          "@type": "Product",
+          "@id": "https://stroybazansk.ru/raschet-monolitnoy-plity.html#product",
+          "name": "Комплект арматуры для монолитной фундаментной плиты 10х10 м h=25 см",
+          "image": "https://stroybazansk.ru/banner.jpg",
+          "description": "Полный арматурный комплект для пространственного каркаса монолитной плиты 10х10 м толщиной 250 мм (сетка 200х200 мм): арматура 12 мм А500С (1050 м), арматура 10 мм А500С (1050 м), арматура 8 мм на лягушки (250 м), проволока вязальная 1.2 мм (4 бухты). Общий вес каркаса с проволокой 1.70 т.",
+          "sku": "SMETA-PLITA-10X10",
+          "category": {
+            "@type": "CategoryCode",
+            "inCodeSet": "https://www.google.com/basepages/producttype/taxonomy-with-ids.en-US.txt",
+            "codeValue": "503777",
+            "name": "Hardware > Building Materials > Rebar & Remesh"
+          },
+          "brand": {
+            "@type": "Brand",
+            "name": "Стройбаза на Монтажной"
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "52",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "offers": {
+            "@type": "Offer",
+            "url": "https://stroybazansk.ru/raschet-monolitnoy-plity.html",
+            "priceCurrency": "RUB",
+            "price": "116150.00",
+            "itemCondition": "https://schema.org/NewCondition",
+            "availability": "https://schema.org/InStock",
+            "seller": {
+              "@id": "https://stroybazansk.ru/#store"
+            },
+            "hasMerchantReturnPolicy": {
+              "@type": "MerchantReturnPolicy",
+              "applicableCountry": "RU",
+              "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+              "merchantReturnDays": 14,
+              "returnMethod": "https://schema.org/ReturnInStore",
+              "returnFees": "https://schema.org/FreeReturn"
+            },
+            "shippingDetails": {
+              "@type": "OfferShippingDetails",
+              "shippingRate": {
+                "@type": "MonetaryAmount",
+                "description": "Минимальный тариф подходящего транспорта; число рейсов, укладка, разгрузка и монтаж согласуются отдельно",
+                "value": "1000",
+                "currency": "RUB"
+              },
+              "shippingDestination": {
+                "@type": "DefinedRegion",
+                "addressCountry": "RU"
+              },
+              "deliveryTime": {
+                "@type": "ShippingDeliveryTime",
+                "handlingTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 0,
+                  "maxValue": 1,
+                  "unitCode": "DAY"
+                },
+                "transitTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 1,
+                  "maxValue": 2,
+                  "unitCode": "DAY"
+                }
+              }
+            },
+            "priceValidUntil": "2027-12-31",
+            "validFrom": "2026-01-01"
           }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Почему для монолитной плиты 10х10 м выбран нижний ярус 12 мм, а верхний 10 мм?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "По требованиям СП 63.13330.2018 монолитная фундаментная плита работает на сложный изгиб. В центральной зоне плиты под весом несущих стен и эксплуатационных нагрузок максимальные растягивающие усилия возникают в нижнем сечении, поэтому нижний пояс армируется рифлеными прутками диаметром 12 мм А500С с шагом ячейки 200х200 мм. Верхний ярус работает на продавливание в приопорных зонах и воспринимает морозное пучение грунтов основания, для чего достаточен диаметр 10 мм с аналогичным шагом 200х200 мм. При таком разноуровневом армировании возможная экономия рассчитывается индивидуально без снижения несущей способности."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Зачем нужны дистанцеры-лягушки из арматуры 8 мм и сколько их требуется на 100 м²?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Фиксаторы-«лягушки» удерживают верхний ярус арматуры на проектной высоте (170 мм от нижнего яруса при толщине плиты 250 мм) и исключают его прогиб под весом рабочих и шланга бетононасоса при заливке. При шаге установки 800х800 мм на площадь 100 м² монтируется около 160 лягушек. С учетом длины заготовки 1.55 м на одну деталь требуется ровно 250 погонных метров арматуры 8 мм А500С."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Как доставляется арматурный комплект массой 1.70 т по Невинномысску?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Заводские хлысты длиной 11.7 м режутся станком базы пополам (по 5.85 м) по согласованию. Заказ общей массой 1.70 т загружается в удлиненную Газель базы или манипулятор 15 т и доставляется на объект в ориентировочный срок 1.5–2 часа (по согласованию) с оплатой водителю при выгрузке."
+              }
+            }
+          ]
         }
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Почему для монолитной плиты 10х10 м выбран нижний ярус 12 мм, а верхний 10 мм?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "По требованиям СП 63.13330.2018 монолитная фундаментная плита работает на сложный изгиб. В центральной зоне плиты под весом несущих стен и эксплуатационных нагрузок максимальные растягивающие усилия возникают в нижнем сечении, поэтому нижний пояс армируется рифлеными прутками диаметром 12 мм А500С с шагом ячейки 200х200 мм. Верхний ярус работает на продавливание в приопорных зонах и воспринимает морозное пучение грунтов основания, для чего достаточен диаметр 10 мм с аналогичным шагом 200х200 мм. При таком разноуровневом армировании возможная экономия рассчитывается индивидуально без снижения несущей способности."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Зачем нужны дистанцеры-лягушки из арматуры 8 мм и сколько их требуется на 100 м²?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Фиксаторы-«лягушки» удерживают верхний ярус арматуры на проектной высоте (170 мм от нижнего яруса при толщине плиты 250 мм) и исключают его прогиб под весом рабочих и шланга бетононасоса при заливке. При шаге установки 800х800 мм на площадь 100 м² монтируется около 160 лягушек. С учетом длины заготовки 1.55 м на одну деталь требуется ровно 250 погонных метров арматуры 8 мм А500С."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Как доставляется арматурный комплект массой 1.70 т по Невинномысску?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Заводские хлысты длиной 11.7 м режутся станком базы пополам (по 5.85 м) по согласованию. Заказ общей массой 1.70 т загружается в удлиненную Газель базы или манипулятор 15 т и доставляется на объект в ориентировочный срок 1.5–2 часа (по согласованию) с оплатой водителю при выгрузке."
-            }
-          }
-        ]
-      }
-    ]
-  }
-  </script>
+      ]
+    }
+    </script>
 
   <style>
     :root {
