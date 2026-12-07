@@ -64,7 +64,7 @@
             "@type": "Brand",
             "name": "Стройбаза на Монтажной"
           },
-        "aggregateRating": {
+          "aggregateRating": {
             "@type": "AggregateRating",
             "ratingValue": "4.9",
             "reviewCount": "35",
@@ -97,7 +97,7 @@
               "geo": {
                 "@type": "GeoCoordinates",
                 "latitude": 44.647964,
-                "longitude": 41.957010
+                "longitude": 41.95701
               }
             },
             "hasMerchantReturnPolicy": {
@@ -107,6 +107,36 @@
               "merchantReturnDays": 14,
               "returnMethod": "https://schema.org/ReturnInStore",
               "returnFees": "https://schema.org/FreeReturn"
+            },
+            "validFrom": "2026-01-01",
+            "priceValidUntil": "2027-12-31",
+            "shippingDetails": {
+              "@type": "OfferShippingDetails",
+              "shippingRate": {
+                "@type": "MonetaryAmount",
+                "description": "Минимальный тариф подходящего транспорта; число рейсов, укладка, разгрузка и монтаж согласуются отдельно",
+                "value": "3500",
+                "currency": "RUB"
+              },
+              "shippingDestination": {
+                "@type": "DefinedRegion",
+                "addressCountry": "RU"
+              },
+              "deliveryTime": {
+                "@type": "ShippingDeliveryTime",
+                "handlingTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 0,
+                  "maxValue": 1,
+                  "unitCode": "DAY"
+                },
+                "transitTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 1,
+                  "maxValue": 2,
+                  "unitCode": "DAY"
+                }
+              }
             }
           }
         }

@@ -1007,133 +1007,178 @@
        SCHEMA.ORG STRUCTURED DATA (JSON-LD: 100% СИНХРОНИЗИРОВАНО С INDEX.HTML)
        ========================================================================== -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Главная",
-            "item": "https://stroybazansk.ru/"
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Главная",
+              "item": "https://stroybazansk.ru/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Кольца ЖБИ для септиков в Невинномысске",
+              "item": "https://stroybazansk.ru/koltsa-zhbi.html"
+            }
+          ]
+        },
+        {
+          "@type": "WholesaleStore",
+          "@id": "https://stroybazansk.ru/#store",
+          "name": "Стройбаза на Монтажной",
+          "legalName": "ИП Кардава Тимур Кукуриевич",
+          "description": "Склад ЖБИ колец для септиков, металлопроката и стройматериалов в Невинномысске. Сертифицированные кольца КС 10, КС 15, КС 20 по ГОСТ 8020-90 с монтажом манипулятором в яму.",
+          "url": "https://stroybazansk.ru",
+          "telephone": "+79887328161",
+          "email": "stroybazansk@mail.ru",
+          "priceRange": "₽₽",
+          "image": "https://stroybazansk.ru/banner.jpg",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "48"
           },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Кольца ЖБИ для септиков в Невинномысске",
-            "item": "https://stroybazansk.ru/koltsa-zhbi.html"
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ул. Монтажная, д. 10",
+            "addressLocality": "Невинномысск",
+            "addressRegion": "Ставропольский край",
+            "postalCode": "357114",
+            "addressCountry": "RU"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 44.647964,
+            "longitude": 41.95701
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday"
+              ],
+              "opens": "08:00",
+              "closes": "18:00"
+            }
+          ],
+          "sameAs": [
+            "https://yandex.ru/maps/org/stroybaza_na_montazhnoy/237893630120",
+            "https://2gis.ru/nevinnomyssk/inside/19000196618797894/firm/70000001114215365",
+            "https://vk.com/stroybazansk",
+            "https://t.me/stroybazansk",
+            "https://t.me/TimurSB",
+            "https://www.avito.ru/brands/7b5d69d7938d3eb5a9ac6751ed5a9697"
+          ]
+        },
+        {
+          "@type": "Product",
+          "name": "Кольца ЖБИ для септиков и канализации ГОСТ 8020-90",
+          "image": "https://stroybazansk.ru/kolca-2.jpg",
+          "description": "Заводские колодезные кольца КС 10.9 (1.0м), КС 15.9 (1.5м), КС 20.9 (2.0м), плиты перекрытия ПП и днища ПН. Пропаренный вибробетон М200-М300 с монтажом стрелой 5т прямо в котлован.",
+          "brand": {
+            "@type": "Brand",
+            "name": "Стройбаза на Монтажной 10"
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "32",
+            "bestRating": "5",
+            "worstRating": "1"
+          },
+          "offers": {
+            "@type": "AggregateOffer",
+            "priceCurrency": "RUB",
+            "lowPrice": "1350",
+            "highPrice": "6500",
+            "offerCount": "6",
+            "itemCondition": "https://schema.org/NewCondition",
+            "availability": "https://schema.org/InStock",
+            "seller": {
+              "@id": "https://stroybazansk.ru/#store"
+            },
+            "validFrom": "2026-01-01",
+            "priceValidUntil": "2027-12-31",
+            "shippingDetails": {
+              "@type": "OfferShippingDetails",
+              "shippingRate": {
+                "@type": "MonetaryAmount",
+                "description": "Минимальный тариф подходящего транспорта; число рейсов, укладка, разгрузка и монтаж согласуются отдельно",
+                "value": "3500",
+                "currency": "RUB"
+              },
+              "shippingDestination": {
+                "@type": "DefinedRegion",
+                "addressCountry": "RU"
+              },
+              "deliveryTime": {
+                "@type": "ShippingDeliveryTime",
+                "handlingTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 0,
+                  "maxValue": 1,
+                  "unitCode": "DAY"
+                },
+                "transitTime": {
+                  "@type": "QuantitativeValue",
+                  "minValue": 1,
+                  "maxValue": 2,
+                  "unitCode": "DAY"
+                }
+              }
+            },
+            "hasMerchantReturnPolicy": {
+              "@type": "MerchantReturnPolicy",
+              "applicableCountry": "RU",
+              "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+              "merchantReturnDays": 14,
+              "returnMethod": "https://schema.org/ReturnInStore",
+              "returnFees": "https://schema.org/FreeReturn"
+            }
           }
-        ]
-      },
-      {
-        "@type": "WholesaleStore",
-        "@id": "https://stroybazansk.ru/#store",
-        "name": "Стройбаза на Монтажной",
-        "legalName": "ИП Кардава Тимур Кукуриевич",
-        "description": "Склад ЖБИ колец для септиков, металлопроката и стройматериалов в Невинномысске. Сертифицированные кольца КС 10, КС 15, КС 20 по ГОСТ 8020-90 с монтажом манипулятором в яму.",
-        "url": "https://stroybazansk.ru",
-        "telephone": "+79887328161",
-        "email": "stroybazansk@mail.ru",
-        "priceRange": "₽₽",
-        "image": "https://stroybazansk.ru/banner.jpg",
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "48"
         },
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "ул. Монтажная, д. 10",
-          "addressLocality": "Невинномысск",
-          "addressRegion": "Ставропольский край",
-          "postalCode": "357114",
-          "addressCountry": "RU"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 44.647964,
-          "longitude": 41.957010
-        },
-        "openingHoursSpecification": [
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-            "opens": "08:00",
-            "closes": "18:00"
-          }
-        ],
-        "sameAs": [
-          "https://yandex.ru/maps/org/stroybaza_na_montazhnoy/237893630120",
-          "https://2gis.ru/nevinnomyssk/inside/19000196618797894/firm/70000001114215365",
-          "https://vk.com/stroybazansk",
-          "https://t.me/stroybazansk",
-          "https://t.me/TimurSB",
-          "https://www.avito.ru/brands/7b5d69d7938d3eb5a9ac6751ed5a9697"
-        ]
-      },
-      {
-        "@type": "Product",
-        "name": "Кольца ЖБИ для септиков и канализации ГОСТ 8020-90",
-        "image": "https://stroybazansk.ru/kolca-2.jpg",
-        "description": "Заводские колодезные кольца КС 10.9 (1.0м), КС 15.9 (1.5м), КС 20.9 (2.0м), плиты перекрытия ПП и днища ПН. Пропаренный вибробетон М200-М300 с монтажом стрелой 5т прямо в котлован.",
-        "brand": {
-          "@type": "Brand",
-          "name": "Стройбаза на Монтажной 10"
-        },
-    "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "32",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "offers": {
-          "@type": "AggregateOffer",
-          "priceCurrency": "RUB",
-          "lowPrice": "1350",
-          "highPrice": "6500",
-          "offerCount": "6",
-          "itemCondition": "https://schema.org/NewCondition",
-          "availability": "https://schema.org/InStock",
-          "seller": {
-            "@id": "https://stroybazansk.ru/#store"
-          }
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Как манипулятор осуществляет монтаж колец ЖБИ прямо в котлован?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Тяжелый манипулятор базы 15 тонн со стрелой 5 тонн опускает днища, кольца и плиты перекрытия прямо в выкопанную яму по уровню за 1-1.5 часа. Возможная экономия на отдельном заказе автокрана рассчитывается индивидуально."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Какой объем септика необходим для семьи из 3–5 человек в Невинномысске?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "По СП 32.13330.2018 норма сброса составляет 200 л/сутки на человека с запасом объема на 3 суток. Золотой стандарт — двухкамерный септик на базе колец КС 15.9 (внутренний диаметр 1.5 м, ориентировочный геометрический объем 1.59 м³ на кольцо) с герметичным дном ПН 15."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Как оплачиваются кольца ЖБИ и доставка?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Оплата производится водителю строго по факту доставки и опускания всех изделий в котлован (наличными или переводом). Для организаций доступен безналичный расчет по счету от ИП Кардава Т.К."
+              }
+            }
+          ]
         }
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Как манипулятор осуществляет монтаж колец ЖБИ прямо в котлован?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Тяжелый манипулятор базы 15 тонн со стрелой 5 тонн опускает днища, кольца и плиты перекрытия прямо в выкопанную яму по уровню за 1-1.5 часа. Возможная экономия на отдельном заказе автокрана рассчитывается индивидуально."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Какой объем септика необходим для семьи из 3–5 человек в Невинномысске?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "По СП 32.13330.2018 норма сброса составляет 200 л/сутки на человека с запасом объема на 3 суток. Золотой стандарт — двухкамерный септик на базе колец КС 15.9 (внутренний диаметр 1.5 м, ориентировочный геометрический объем 1.59 м³ на кольцо) с герметичным дном ПН 15."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Как оплачиваются кольца ЖБИ и доставка?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Оплата производится водителю строго по факту доставки и опускания всех изделий в котлован (наличными или переводом). Для организаций доступен безналичный расчет по счету от ИП Кардава Т.К."
-            }
-          }
-        ]
-      }
-    ]
-  }
-  </script>
+      ]
+    }
+    </script>
 </head>
 <body>
 
