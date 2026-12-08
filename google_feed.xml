@@ -5,7 +5,7 @@
     <link>https://stroybazansk.ru</link>
     <description>Металлопрокат ГОСТ, цемент Новороссийский М500, блоки ФБС и шлакоблок со склада в г. Невинномысск, ул. Монтажная, 10</description>
 
-    <!-- 1. АРМАТУРА 12 ММ (5 фото) -->
+    <!-- 1. АРМАТУРА 12 ММ (6 фото) -->
     <item>
       <g:id>armatura-12mm</g:id>
       <g:title>Арматура 12 мм рифленая А500С, цена за метр</g:title>
@@ -15,6 +15,7 @@
       <g:additional_image_link>https://stroybazansk.ru/armatura-12.jpg</g:additional_image_link>
       <g:additional_image_link>https://stroybazansk.ru/armatura-3.jpg</g:additional_image_link>
       <g:additional_image_link>https://stroybazansk.ru/armatura-5.jpg</g:additional_image_link>
+      <g:additional_image_link>https://stroybazansk.ru/armatura-1.jpg</g:additional_image_link>
       <g:additional_image_link>https://stroybazansk.ru/armatura.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>56.00 RUB</g:price>
@@ -25,13 +26,14 @@
       <g:product_type>Металлопрокат &gt; Арматура строительная</g:product_type>
     </item>
 
-    <!-- 2. АРМАТУРА 10 ММ (5 фото) -->
+    <!-- 2. АРМАТУРА 10 ММ (6 фото) -->
     <item>
       <g:id>armatura-10mm</g:id>
       <g:title>Арматура 10 мм рифленая А500С, цена за метр</g:title>
       <g:description>Вес 0.617 кг/м, заводская длина 6 и 11.7 м. Цена 45 ₽/м; тоннажный тариф 51500 ₽/т от 1 т отдельно этой позиции. Целые 11.7 м перевозятся длинномером; условия резки согласуются. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</g:description>
       <g:link>https://stroybazansk.ru/armatura-10mm.html</g:link>
       <g:image_link>https://stroybazansk.ru/armatura-4.jpg</g:image_link>
+      <g:additional_image_link>https://stroybazansk.ru/armatura-10.jpg</g:additional_image_link>
       <g:additional_image_link>https://stroybazansk.ru/armatura-3.jpg</g:additional_image_link>
       <g:additional_image_link>https://stroybazansk.ru/armatura-5.jpg</g:additional_image_link>
       <g:additional_image_link>https://stroybazansk.ru/armatura-1.jpg</g:additional_image_link>
@@ -72,10 +74,10 @@
       <g:description>Вес 0.222 кг/м, заводская длина 6 м. Цена 21 ₽/м; тоннажный тариф 59000 ₽/т от 1 т отдельно этой позиции. Условия резки согласуются. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</g:description>
       <g:link>https://stroybazansk.ru/armatura-6mm.html</g:link>
       <g:image_link>https://stroybazansk.ru/armatura.jpg</g:image_link>
+      <g:additional_image_link>https://stroybazansk.ru/armatura-6.jpg</g:additional_image_link>
       <g:additional_image_link>https://stroybazansk.ru/armatura-1.jpg</g:additional_image_link>
       <g:additional_image_link>https://stroybazansk.ru/armatura-3.jpg</g:additional_image_link>
       <g:additional_image_link>https://stroybazansk.ru/armatura-5.jpg</g:additional_image_link>
-      <g:additional_image_link>https://stroybazansk.ru/armatura-6.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>21.00 RUB</g:price>
       <g:condition>new</g:condition>
@@ -85,7 +87,7 @@
       <g:product_type>Металлопрокат &gt; Арматура строительная</g:product_type>
     </item>
 
-    <!-- 5. ТРУБА 40х20х2 (5 фото) -->
+    <!-- 5. ТРУБА 40х20х2 (6 фото) -->
     <item>
       <g:id>truba-40x20x2</g:id>
       <g:title>Труба профильная 40×20×2 мм, целый хлыст 6 м</g:title>
@@ -96,6 +98,7 @@
       <g:additional_image_link>https://stroybazansk.ru/truba-2.jpg</g:additional_image_link>
       <g:additional_image_link>https://stroybazansk.ru/truba-3.jpg</g:additional_image_link>
       <g:additional_image_link>https://stroybazansk.ru/truba-4.jpg</g:additional_image_link>
+      <g:additional_image_link>https://stroybazansk.ru/truba-5.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>690.00 RUB</g:price>
       <g:condition>new</g:condition>
@@ -105,7 +108,7 @@
       <g:product_type>Металлопрокат &gt; Трубы профильные</g:product_type>
     </item>
 
-    <!-- 6. ТРУБА 40х40х2 (5 фото) -->
+    <!-- 6. ТРУБА 40х40х2 (6 фото) -->
     <item>
       <g:id>truba-40x40x2</g:id>
       <g:title>Труба профильная 40×40×2 мм, целый хлыст 6 м</g:title>
@@ -116,6 +119,7 @@
       <g:additional_image_link>https://stroybazansk.ru/truba-2.jpg</g:additional_image_link>
       <g:additional_image_link>https://stroybazansk.ru/truba-3.jpg</g:additional_image_link>
       <g:additional_image_link>https://stroybazansk.ru/truba-4.jpg</g:additional_image_link>
+      <g:additional_image_link>https://stroybazansk.ru/truba-5.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>960.00 RUB</g:price>
       <g:condition>new</g:condition>
@@ -125,7 +129,7 @@
       <g:product_type>Металлопрокат &gt; Трубы профильные</g:product_type>
     </item>
 
-    <!-- 7. ТРУБА 60х40х3 (5 фото) -->
+    <!-- 7. ТРУБА 60х40х3 (6 фото) -->
     <item>
       <g:id>truba-60x40x3</g:id>
       <g:title>Труба профильная 60×40×3 мм, целый хлыст 6 м</g:title>
@@ -136,6 +140,7 @@
       <g:additional_image_link>https://stroybazansk.ru/truba-1.jpg</g:additional_image_link>
       <g:additional_image_link>https://stroybazansk.ru/truba-3.jpg</g:additional_image_link>
       <g:additional_image_link>https://stroybazansk.ru/truba-4.jpg</g:additional_image_link>
+      <g:additional_image_link>https://stroybazansk.ru/truba-5.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>1560.00 RUB</g:price>
       <g:condition>new</g:condition>
@@ -145,7 +150,7 @@
       <g:product_type>Металлопрокат &gt; Трубы профильные</g:product_type>
     </item>
 
-    <!-- 8. ТРУБА 80х80х3 (5 фото) -->
+    <!-- 8. ТРУБА 80х80х3 (6 фото) -->
     <item>
       <g:id>truba-80x80x3</g:id>
       <g:title>Труба профильная 80×80×3 мм, целый хлыст 6 м</g:title>
@@ -156,6 +161,7 @@
       <g:additional_image_link>https://stroybazansk.ru/truba-1.jpg</g:additional_image_link>
       <g:additional_image_link>https://stroybazansk.ru/truba-2.jpg</g:additional_image_link>
       <g:additional_image_link>https://stroybazansk.ru/truba-3.jpg</g:additional_image_link>
+      <g:additional_image_link>https://stroybazansk.ru/truba-5.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>2760.00 RUB</g:price>
       <g:condition>new</g:condition>
@@ -165,7 +171,7 @@
       <g:product_type>Металлопрокат &gt; Трубы профильные</g:product_type>
     </item>
 
-    <!-- 9. ЦЕМЕНТ М500 Д0 (5 фото) -->
+    <!-- 9. ЦЕМЕНТ М500 Д0 (6 фото) -->
     <item>
       <g:id>tsement-m500-d0</g:id>
       <g:title>Цемент М500 Д0, мешок 50 кг</g:title>
@@ -176,6 +182,7 @@
       <g:additional_image_link>https://stroybazansk.ru/cement-2.jpg</g:additional_image_link>
       <g:additional_image_link>https://stroybazansk.ru/cement-3.jpg</g:additional_image_link>
       <g:additional_image_link>https://stroybazansk.ru/cement-11.jpg</g:additional_image_link>
+      <g:additional_image_link>https://stroybazansk.ru/cement-4.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>570.00 RUB</g:price>
       <g:condition>new</g:condition>
@@ -185,7 +192,7 @@
       <g:product_type>Стройматериалы &gt; Цемент М500</g:product_type>
     </item>
 
-    <!-- 10. ЦЕМЕНТ М500 Д20 (5 фото) -->
+    <!-- 10. ЦЕМЕНТ М500 Д20 (6 фото) -->
     <item>
       <g:id>tsement-m500-d20</g:id>
       <g:title>Цемент М500 Д20, мешок 50 кг</g:title>
@@ -196,6 +203,7 @@
       <g:additional_image_link>https://stroybazansk.ru/cement-2.jpg</g:additional_image_link>
       <g:additional_image_link>https://stroybazansk.ru/cement-3.jpg</g:additional_image_link>
       <g:additional_image_link>https://stroybazansk.ru/cement-11.jpg</g:additional_image_link>
+      <g:additional_image_link>https://stroybazansk.ru/cement-4.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>570.00 RUB</g:price>
       <g:condition>new</g:condition>
@@ -205,7 +213,7 @@
       <g:product_type>Стройматериалы &gt; Цемент М500</g:product_type>
     </item>
 
-    <!-- 11. БЛОК ФБС 24.4.6 (2 фото) -->
+    <!-- 11. БЛОК ФБС 24.4.6 (6 фото) -->
     <item>
       <g:id>bloki-fbs-24-4-6</g:id>
       <g:title>Блок ФБС 24.4.6</g:title>
@@ -213,6 +221,10 @@
       <g:link>https://stroybazansk.ru/bloki-fbs-24-4-6.html</g:link>
       <g:image_link>https://stroybazansk.ru/fbs-1.jpg</g:image_link>
       <g:additional_image_link>https://stroybazansk.ru/fbs.jpg</g:additional_image_link>
+      <g:additional_image_link>https://stroybazansk.ru/fbs-2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://stroybazansk.ru/fbs-3.jpg</g:additional_image_link>
+      <g:additional_image_link>https://stroybazansk.ru/fbs-4.jpg</g:additional_image_link>
+      <g:additional_image_link>https://stroybazansk.ru/fbs-5.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>2800.00 RUB</g:price>
       <g:condition>new</g:condition>
@@ -222,7 +234,7 @@
       <g:product_type>ЖБИ &gt; Блоки ФБС</g:product_type>
     </item>
 
-    <!-- 12. БЛОК ФБС 24.3.6 (2 фото) -->
+    <!-- 12. БЛОК ФБС 24.3.6 (6 фото) -->
     <item>
       <g:id>bloki-fbs-24-3-6</g:id>
       <g:title>Блок ФБС 24.3.6</g:title>
@@ -230,6 +242,10 @@
       <g:link>https://stroybazansk.ru/bloki-fbs-24-3-6.html</g:link>
       <g:image_link>https://stroybazansk.ru/fbs.jpg</g:image_link>
       <g:additional_image_link>https://stroybazansk.ru/fbs-1.jpg</g:additional_image_link>
+      <g:additional_image_link>https://stroybazansk.ru/fbs-2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://stroybazansk.ru/fbs-3.jpg</g:additional_image_link>
+      <g:additional_image_link>https://stroybazansk.ru/fbs-4.jpg</g:additional_image_link>
+      <g:additional_image_link>https://stroybazansk.ru/fbs-5.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>2600.00 RUB</g:price>
       <g:condition>new</g:condition>
@@ -239,13 +255,17 @@
       <g:product_type>ЖБИ &gt; Блоки ФБС</g:product_type>
     </item>
 
-    <!-- 13. ШЛАКОБЛОК -->
+    <!-- 13. ШЛАКОБЛОК (5 фото) -->
     <item>
       <g:id>shlakoblok-390x190x190</g:id>
       <g:title>Шлакоблок М75, 390×190×190 мм</g:title>
       <g:description>Марка М75, масса около 18 кг/шт. Поддон 60 шт — 2880 ₽, около 1080 кг без поддона. Остаток уточняйте; расход раствора зависит от шва и состава. Цены товаров для наличных или перевода; по счету на расчетный счет +7%, без НДС. Доставка, разгрузка и монтаж по согласованию, сроки ориентировочные.</g:description>
       <g:link>https://stroybazansk.ru/shlakoblok.html</g:link>
       <g:image_link>https://stroybazansk.ru/shlakoblok.jpg</g:image_link>
+      <g:additional_image_link>https://stroybazansk.ru/shlakoblok-1.jpg</g:additional_image_link>
+      <g:additional_image_link>https://stroybazansk.ru/shlakoblok-2.jpg</g:additional_image_link>
+      <g:additional_image_link>https://stroybazansk.ru/shlakoblok-3.jpg</g:additional_image_link>
+      <g:additional_image_link>https://stroybazansk.ru/shlakoblok-4.jpg</g:additional_image_link>
       <g:availability>in_stock</g:availability>
       <g:price>48.00 RUB</g:price>
       <g:condition>new</g:condition>
