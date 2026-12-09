@@ -153,84 +153,79 @@
       box-shadow: 0 4px 16px rgba(214, 189, 122, 0.4);
     }
 
-    /* TOPBAR & HEADER */
-    .topbar {
-      background: rgba(11, 13, 20, 0.95);
-      border-bottom: 1px solid var(--border-subtle);
-      font-size: 0.82rem;
-      color: var(--text-muted);
-      padding: 8px 0;
-    }
-
-    .topbar-container {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .topbar-info {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    .topbar-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .topbar-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      background: var(--accent-green-bg);
-      color: var(--accent-green);
-      padding: 2px 8px;
-      border-radius: 20px;
-      font-weight: 600;
-      font-size: 0.75rem;
-    }
-
+    /* HEADER (ADVERTRONIC-STYLE SINGLE-LINE PILL BAR) */
     .header {
       position: sticky;
       top: 0;
       z-index: 99;
-      background: rgba(7, 8, 12, 0.88);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border-bottom: 1px solid var(--border-subtle);
+      background: rgba(11, 13, 18, 0.88);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      min-height: 74px;
     }
 
     .header-container {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 14px 20px;
+      min-height: 74px;
+      padding: 12px 20px;
       gap: 16px;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-shrink: 0;
+      min-width: 0;
+    }
+
+    .sb-catalog-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(214, 189, 122, 0.1);
+      border: 1px solid var(--border-gold);
+      color: var(--gold);
+      padding: 8px 14px;
+      border-radius: 9999px;
+      font-weight: 600;
+      font-size: 0.84rem;
+      cursor: pointer;
+      transition: var(--transition);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .sb-catalog-toggle:hover {
+      background: var(--gold);
+      color: #07080c;
+      box-shadow: var(--shadow-gold);
     }
 
     .logo {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
+      min-width: 0;
     }
 
-    .logo-text {
-      display: flex;
-      flex-direction: column;
+    .logo .site-logo-img {
+      height: 34px;
+      width: 34px;
+      flex-shrink: 0;
     }
 
     .logo-title {
       font-family: var(--font-heading);
-      font-size: 1.15rem;
+      font-size: 1rem;
       font-weight: 800;
       letter-spacing: -0.02em;
-      color: var(--text-main);
-      line-height: 1.2;
+      color: #f4f4f5;
+      line-height: 1.15;
+      white-space: nowrap;
     }
 
     .logo-title span {
@@ -239,101 +234,78 @@
       -webkit-text-fill-color: transparent;
     }
 
-    .logo-subtitle {
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-    }
-
     .header-nav {
       display: flex;
       align-items: center;
-      gap: 20px;
+      gap: 2px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 9999px;
+      padding: 4px;
+      flex-shrink: 0;
     }
 
     .nav-link {
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      font-weight: 500;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .nav-link:hover { color: var(--gold); }
-
-    .catalog-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(214, 189, 122, 0.12);
-      border: 1px solid var(--border-gold);
-      color: var(--gold);
-      padding: 9px 18px;
-      border-radius: var(--radius-sm);
+      font-size: 0.84rem;
+      color: #a1a1aa;
       font-weight: 600;
-      font-size: 0.9rem;
-      cursor: pointer;
+      padding: 7px 14px;
+      border-radius: 9999px;
+      line-height: 1.15;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
       transition: var(--transition);
     }
 
-    .catalog-btn:hover {
-      background: var(--gold);
+    .nav-link:hover {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .nav-link.active {
+      background: #f4f4f5;
       color: #07080c;
-      box-shadow: var(--shadow-gold);
     }
 
     .header-actions {
       display: flex;
       align-items: center;
-      gap: 14px;
-      flex-shrink: 0 !important;
-    }
-
-    .phone-block {
-      text-align: right;
+      gap: 12px;
+      flex-shrink: 0;
     }
 
     .phone-number {
       font-family: var(--font-heading);
       font-weight: 700;
-      font-size: 1.05rem;
-      color: var(--text-main);
-      display: block;
+      font-size: 0.92rem;
+      color: #f4f4f5;
+      display: inline-flex;
+      align-items: center;
       white-space: nowrap;
     }
 
     .phone-number:hover { color: var(--gold); }
 
-    .phone-hint {
-      font-size: 0.7rem;
-      color: var(--accent-green);
-      display: block;
-      white-space: nowrap;
-    }
-
-    /* ФИКС КНОПКИ WHATSAPP (НЕ СПЛЮЩИВАЕТСЯ) */
     .btn-wa-header {
       background: #25d366;
       color: #07080c;
-      padding: 0 16px;
-      height: 38px;
-      border-radius: var(--radius-sm);
-      font-size: 0.85rem;
+      padding: 8px 16px;
+      border-radius: 9999px;
+      font-size: 0.84rem;
       font-weight: 700;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 7px;
-      white-space: nowrap !important;
-      flex-shrink: 0 !important;
+      gap: 6px;
+      white-space: nowrap;
+      flex-shrink: 0;
       text-decoration: none;
       transition: var(--transition);
     }
 
     .btn-wa-header:hover {
-      filter: brightness(1.1);
+      filter: brightness(1.08);
       transform: translateY(-1px);
     }
 
@@ -343,13 +315,6 @@
       flex-shrink: 0;
       fill: currentColor;
       display: block;
-    }
-
-    @media (min-width: 993px) {
-      .logo { order: 1; }
-      .sb-catalog-toggle { order: 2; }
-      .header-nav { order: 3; }
-      .header-actions { order: 4; }
     }
 
     /* DRAWER MENU */
@@ -424,19 +389,176 @@
     .sb-drawer-phone { font-weight: 700; font-size: 1.05rem; }
     .sb-drawer-btn-wa { background: #25d366; color: #07080c; font-weight: 700; padding: 10px; border-radius: var(--radius-sm); text-align: center; }
 
-    /* BREADCRUMBS */
-    .breadcrumbs-bar { padding: 16px 0 6px; }
-    .breadcrumbs { display: flex; align-items: center; gap: 8px; font-size: 0.82rem; color: var(--text-dark); list-style: none; }
-    .breadcrumbs a:hover { color: var(--gold); }
-    .breadcrumbs-current { color: var(--gold); font-weight: 500; }
+    /* BREADCRUMBS & HERO SECTION (ADVERTRONIC-INSPIRED 2-COLUMN + GLASS CARDS) */
+    .hero-section {
+      position: relative;
+      overflow: hidden;
+      background: #090a0f;
+      padding: 20px 0 42px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
 
-    /* HERO & TRUST BADGES */
-    .hero-section { padding: 24px 0 32px; }
-    .hero-badge-wrap { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
-    .hero-tag { font-size: 0.78rem; font-weight: 600; text-transform: uppercase; padding: 4px 12px; border-radius: 4px; background: rgba(214, 189, 122, 0.12); border: 1px solid var(--border-gold); color: var(--gold); }
-    .hero-title { font-family: var(--font-heading); font-size: clamp(1.85rem, 4vw, 2.85rem); font-weight: 800; line-height: 1.15; margin-bottom: 16px; color: #fff; }
-    .hero-title span { background: var(--gold-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-    .hero-desc { font-size: 1.05rem; color: var(--text-muted); max-width: 860px; line-height: 1.65; margin-bottom: 24px; }
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      left: -8%;
+      right: -8%;
+      bottom: -90px;
+      height: 320px;
+      background:
+        radial-gradient(ellipse 46% 70% at 24% 62%, rgba(214, 189, 122, 0.15) 0%, transparent 72%),
+        radial-gradient(ellipse 48% 70% at 76% 58%, rgba(16, 185, 129, 0.13) 0%, transparent 72%);
+      filter: blur(56px);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .hero-section > .container { position: relative; z-index: 1; }
+
+    .breadcrumbs-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      margin-bottom: 20px;
+    }
+
+    .breadcrumbs {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      color: #71717a;
+      flex-wrap: wrap;
+      list-style: none;
+    }
+
+    .breadcrumbs li { display: inline-flex; align-items: center; gap: 8px; }
+    .breadcrumbs a { color: #71717a; }
+    .breadcrumbs a:hover { color: var(--gold); }
+    .breadcrumbs-separator { color: #52525b; font-size: 0.72rem; }
+    .breadcrumbs-current { color: #a1a1aa; font-weight: 500; }
+    .hero-updated { font-size: 0.78rem; color: #71717a; white-space: nowrap; }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .hero-main { min-width: 0; }
+    .hero-title {
+      font-family: var(--font-heading);
+      font-size: clamp(2rem, 4vw, 3.25rem);
+      font-weight: 800;
+      line-height: 1.07;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+      color: #ffffff;
+    }
+    .hero-title-muted { display: block; color: #8b8d98; }
+    .hero-desc {
+      font-size: 0.98rem;
+      color: #a1a1aa;
+      max-width: 590px;
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+    .hero-cta-row { display: flex; align-items: center; flex-wrap: wrap; gap: 18px; }
+    .hero-btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: #f4f4f5;
+      color: #07080c;
+      border-radius: 9999px;
+      height: 48px;
+      padding: 0 28px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      transition: var(--transition);
+    }
+    .hero-btn-primary:hover {
+      background: #ffffff;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 24px rgba(255, 255, 255, 0.14);
+    }
+    .hero-link-secondary {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--gold-light);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .hero-link-secondary:hover { color: #ffffff; }
+
+    .hero-metrics { display: flex; flex-direction: column; gap: 22px; }
+    .hero-metric-val {
+      font-family: var(--font-heading);
+      font-size: clamp(1.5rem, 2.6vw, 2.25rem);
+      font-weight: 800;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+    .hero-metric-label { font-size: 0.84rem; color: #a1a1aa; line-height: 1.4; }
+
+    .hero-glass-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 36px;
+    }
+    .hero-glass-card {
+      background: rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 20px;
+      padding: 22px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 142px;
+      transition: var(--transition);
+    }
+    .hero-glass-card:hover {
+      border-color: rgba(214, 189, 122, 0.35);
+      background: rgba(255, 255, 255, 0.065);
+      transform: translateY(-2px);
+    }
+    .hero-glass-title {
+      font-family: var(--font-heading);
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 8px;
+      line-height: 1.25;
+    }
+    .hero-glass-desc { font-size: 0.84rem; color: #a1a1aa; line-height: 1.45; }
+    .hero-glass-arrow {
+      width: 34px;
+      height: 34px;
+      border-radius: 9999px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #f4f4f5;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+      margin-top: 14px;
+      align-self: flex-end;
+      transition: var(--transition);
+    }
+    .hero-glass-card:hover .hero-glass-arrow {
+      background: #f4f4f5;
+      color: #07080c;
+      border-color: #f4f4f5;
+    }
 
     .trust-grid-top { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin: 22px 0 30px; }
     .trust-chip { background: rgba(18, 21, 32, 0.85); border: 1px solid rgba(214, 189, 122, 0.25); border-radius: 12px; padding: 12px 14px; display: flex; align-items: flex-start; gap: 10px; }
@@ -446,10 +568,10 @@
     .trust-chip-desc { font-size: 0.76rem; color: #9ca3af; line-height: 1.4; }
 
     /* CHIPS FILTER */
-    .chips-section { margin-bottom: 32px; }
-    .chips-label { font-size: 0.8rem; text-transform: uppercase; color: var(--text-dark); margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
-    .chips-scroll-wrap { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 10px; }
-    .chip-btn { white-space: nowrap; background: rgba(18, 21, 32, 0.7); border: 1px solid var(--border-subtle); color: var(--text-muted); padding: 9px 18px; border-radius: 30px; font-size: 0.86rem; font-weight: 500; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; }
+    .chips-section { padding: 24px 0 8px; margin-bottom: 8px; }
+    .chips-label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dark); margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+    .chips-scroll-wrap { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip-btn { white-space: nowrap; background: rgba(18, 21, 32, 0.7); border: 1px solid var(--border-subtle); color: var(--text-muted); padding: 7px 14px; border-radius: 9999px; font-size: 0.82rem; font-weight: 500; cursor: pointer; display: inline-flex; align-items: center; gap: 7px; transition: var(--transition); }
     .chip-btn:hover { border-color: var(--border-gold); color: #fff; background: rgba(26, 31, 46, 0.9); }
     .chip-btn.active { background: rgba(214, 189, 122, 0.16); border-color: var(--gold); color: var(--gold-light); font-weight: 600; }
     .chip-counter { background: rgba(255, 255, 255, 0.1); font-size: 0.72rem; padding: 2px 7px; border-radius: 10px; color: var(--text-main); }
@@ -646,76 +768,57 @@
     .cart-input { width: 100%; height: 42px; background: rgba(0, 0, 0, 0.5); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 8px; color: #fff; font-size: 14px; padding: 0 12px; margin-bottom: 8px; outline: none; }
     .cart-submit-btn { width: 100%; height: 46px; background: linear-gradient(135deg, #f0e4be 0%, #d6bd7a 100%); color: #07080c; border: none; border-radius: 10px; font-weight: 800; font-size: 15px; cursor: pointer; }
 
-    /* МОБИЛЬНАЯ АДАПТАЦИЯ ШАПКИ */
+    /* МОБИЛЬНАЯ АДАПТАЦИЯ ШАПКИ И HERO */
+    @media (max-width: 1160px) and (min-width: 993px) {
+      .sb-catalog-toggle { width: 38px; height: 38px; padding: 0; justify-content: center; }
+      .sb-catalog-btn-text { display: none; }
+      .nav-link { padding: 7px 11px; font-size: 0.8rem; }
+      .header-container { gap: 12px; }
+    }
+
     @media (max-width: 992px) {
+      .header { min-height: 56px; }
       .header-nav { display: none !important; }
-      .header-container {
-        display: flex !important;
-        justify-content: space-between !important;
-        align-items: center !important;
-        padding: 8px 12px !important;
-        width: 100% !important;
-        gap: 8px !important;
+      .header-container { min-height: 56px; padding: 8px 12px !important; gap: 8px !important; }
+      .sb-catalog-toggle { width: 38px; height: 38px; padding: 0; justify-content: center; border-radius: 9999px; }
+      .sb-catalog-btn-text { display: none; }
+      .phone-number { font-size: 0.85rem !important; }
+      .btn-wa-header span { display: none; }
+      .btn-wa-header { width: 38px !important; height: 38px !important; padding: 0 !important; justify-content: center !important; border-radius: 9999px !important; }
+      .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+      .hero-glass-grid { grid-template-columns: 1fr; gap: 12px; margin-top: 26px; }
+    }
+
+    @media (max-width: 640px) {
+      .header-container { padding: 8px 12px !important; gap: 8px !important; }
+      .header-left { flex: 1 1 auto !important; min-width: 0 !important; gap: 8px !important; }
+      .logo { gap: 6px !important; min-width: 0 !important; overflow: hidden !important; }
+      .site-logo-img { height: 26px !important; width: 26px !important; }
+      .logo-title { font-size: 0.73rem !important; letter-spacing: -0.03em !important; line-height: 1.15 !important; white-space: nowrap !important; overflow: hidden !important; text-overflow: ellipsis !important; }
+      .logo-title span { display: inline !important; }
+      .header-actions { gap: 6px !important; flex-shrink: 0 !important; }
+      .phone-number {
+        width: 38px !important; height: 38px !important; min-width: 38px !important; max-width: 38px !important;
+        padding: 0 !important; margin: 0 !important; border-radius: 9999px !important;
+        background: rgba(214, 189, 122, 0.15) !important; border: 1px solid var(--border-gold) !important;
+        display: block !important; position: relative !important; overflow: hidden !important;
+        text-indent: -9999px !important; font-size: 0 !important; line-height: 0 !important;
       }
-      .sb-catalog-toggle {
-        order: 1 !important;
-        width: 36px !important;
-        height: 36px !important;
-        min-width: 36px !important;
-        padding: 0 !important;
-        border-radius: 8px !important;
-        justify-content: center !important;
-        flex-shrink: 0 !important;
+      .phone-number::before {
+        content: '' !important; position: absolute !important; top: 50% !important; left: 50% !important;
+        transform: translate(-50%, -50%) !important; width: 18px !important; height: 18px !important;
+        background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f3e5b8' stroke-width='2.2'%3E%3Cpath d='M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z'/%3E%3C/svg%3E") no-repeat center !important;
+        background-size: contain !important; display: block !important;
       }
-      .sb-catalog-btn-text { display: none !important; }
-      .logo {
-        order: 2 !important;
-        display: flex !important;
-        align-items: center !important;
-        gap: 8px !important;
-        flex: 1 1 auto !important;
-        min-width: 0 !important;
-        margin: 0 !important;
-      }
-      .site-logo-img { height: 28px !important; }
-      .logo-title {
-        font-size: 0.80rem !important;
-        line-height: 1.15 !important;
-        display: flex !important;
-        flex-direction: column !important;
-        white-space: nowrap !important;
-      }
-      .logo-title span { display: block !important; }
-      .logo-subtitle, .phone-hint { display: none !important; }
-      .header-actions {
-        order: 3 !important;
-        display: flex !important;
-        align-items: center !important;
-        gap: 8px !important;
-        flex-shrink: 0 !important;
-      }
-      .header-actions .btn-wa-header {
-        width: 36px !important;
-        height: 36px !important;
-        min-width: 36px !important;
-        padding: 0 !important;
-        border-radius: 8px !important;
-        display: inline-flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-      }
-      .header-actions .btn-wa-header span {
-        display: none !important;
-      }
-      .header-actions .btn-wa-header svg {
-        width: 19px !important;
-        height: 19px !important;
-      }
-      .header-actions .phone-number {
-        font-size: 0.80rem !important;
-        font-weight: 700 !important;
-        white-space: nowrap !important;
-      }
+      .btn-wa-header { width: 38px !important; height: 38px !important; padding: 0 !important; justify-content: center !important; border-radius: 9999px !important; }
+      .hero-section { padding: 16px 0 32px; }
+      .breadcrumbs-bar { margin-bottom: 14px; }
+      .hero-title { font-size: 1.75rem; }
+      .hero-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+      .hero-metric-val { font-size: 1.15rem; }
+      .hero-metric-label { font-size: 0.72rem; line-height: 1.3; }
+      .hero-glass-card { min-height: auto; padding: 18px; }
+      #cart-float { bottom: 12px; right: 12px; padding: 9px 14px; font-size: 13px; }
     }
   </style>
 
@@ -999,59 +1102,31 @@
 <body>
 
   <!-- ==========================================================================
-       TOP INFORMATIONAL BAR
-       ========================================================================== -->
-  <div class="topbar">
-    <div class="container topbar-container">
-      <div class="topbar-info">
-        <div class="topbar-item">
-          <span>📍 г. Невинномысск, ул. Монтажная, 10</span>
-        </div>
-        <div class="topbar-item">
-          <span>🕒 Пн–Сб: 08:00 – 18:00, Вс: выходной</span>
-        </div>
-        <div class="topbar-item">
-          <span class="topbar-badge">Склад открыт • Погрузка погрузчиком 0 ₽</span>
-        </div>
-      </div>
-      <div class="topbar-info">
-        <div class="topbar-item">
-          <span>🚚 Срочная доставка от 1.5 ч манипулятором 15 т и Газелями</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ==========================================================================
        MAIN HEADER
        ========================================================================== -->
   <header class="header">
     <div class="container header-container">
-      <button type="button" class="catalog-btn sb-catalog-toggle" id="drawerOpenBtn" aria-label="Открыть каталог стройматериалов">
-        <span>☰</span>
-        <span class="sb-catalog-btn-text">Каталог</span>
-      </button>
+      <div class="header-left">
+        <button type="button" class="catalog-btn sb-catalog-toggle" id="drawerOpenBtn" aria-label="Открыть каталог стройматериалов">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <span class="sb-catalog-btn-text">Каталог</span>
+        </button>
 
-      <a href="https://stroybazansk.ru/" class="logo" title="Стройбаза на Монтажной">
-        <img src="logo.png" alt="Стройбаза на Монтажной" class="site-logo-img" onerror="if(!this.tried){this.tried=true; this.src='logo.PNG';}">
-        <div class="logo-text">
+        <a href="https://stroybazansk.ru/" class="logo" title="Стройбаза на Монтажной">
+          <img src="logo.png" alt="Стройбаза на Монтажной" width="34" height="34" style="aspect-ratio: 1/1;" class="site-logo-img" onerror="if(!this.tried){this.tried=true; this.src='logo.PNG';}">
           <span class="logo-title">СТРОЙБАЗА <span>НА МОНТАЖНОЙ</span></span>
-          <span class="logo-subtitle">Невинномысск • Цемент М500</span>
-        </div>
-      </a>
+        </a>
+      </div>
 
-      <nav class="header-nav">
-        <a href="#calculator" class="nav-link">Калькулятор бетона</a>
-        <a href="#gost-table" class="nav-link">Таблица ГОСТ</a>
-        <a href="#expert-advice" class="nav-link">Пропорции замеса</a>
-        <a href="contacts.html" class="nav-link">Контакты склада</a>
+      <nav class="header-nav" aria-label="Навигация по странице">
+        <a href="#calculator" class="nav-link active">Калькулятор</a>
+        <a href="#gost-table" class="nav-link">ГОСТ</a>
+        <a href="#expert-advice" class="nav-link">Пропорции</a>
+        <a href="contacts.html" class="nav-link">Контакты</a>
       </nav>
 
       <div class="header-actions">
-        <div class="phone-block">
-          <a href="tel:+79887328161" class="phone-number">+7 (988) 732-81-61</a>
-          <span class="phone-hint">Оплата строго при выгрузке</span>
-        </div>
+        <a href="tel:+79887328161" class="phone-number">+7 (988) 732-81-61</a>
         <a href="https://wa.me/79887328161?text=Здравствуйте!%20Интересует%20цемент%20М500%20со%20склада%20в%20Невинномысске" target="_blank" rel="noopener" class="btn-wa-header" title="Написать в WhatsApp">
           <svg viewBox="0 0 24 24">
             <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm.01 1.67c2.2 0 4.26.86 5.82 2.42a8.23 8.23 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.42 0-2.82-.37-4.06-1.08l-.29-.17-3.12.82.83-3.04-.19-.3a8.13 8.13 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24z"/>
@@ -1062,110 +1137,102 @@
     </div>
   </header>
 
-  <!-- ==========================================================================
-       BREADCRUMBS
-       ========================================================================== -->
-  <div class="breadcrumbs-bar">
-    <div class="container">
-      <ul class="breadcrumbs">
-        <li><a href="https://stroybazansk.ru/">Главная</a></li>
-        <li class="breadcrumbs-separator">/</li>
-        <li><a href="index.html#catalog">Каталог стройматериалов</a></li>
-        <li class="breadcrumbs-separator">/</li>
-        <li class="breadcrumbs-current">Цемент М500 в Невинномысске</li>
-      </ul>
-    </div>
-  </div>
-
   <main>
     <!-- ==========================================================================
-         HERO SECTION (H1 & 6 TRUST BADGES)
+         HERO SECTION (ADVERTRONIC-INSPIRED)
          ========================================================================== -->
     <section class="hero-section">
       <div class="container">
-        <div class="hero-badge-wrap">
-          <span class="hero-tag">Прямой договор • ОАО «Новоросцемент»</span>
-          <span class="badge" style="margin-left: 6px;"><time datetime="2026-12-01">Прайс обновлен: 1 декабря 2026 г.</time></span>
-          <span class="hero-tag" style="border-color: rgba(16, 185, 129, 0.4); color: var(--accent-green);">ГОСТ 31108-2020 / ГОСТ 10178-85</span>
+        <div class="breadcrumbs-bar">
+          <ul class="breadcrumbs">
+            <li><a href="https://stroybazansk.ru/">Главная</a></li>
+            <li class="breadcrumbs-separator">/</li>
+            <li><a href="index.html#catalog">Каталог стройматериалов</a></li>
+            <li class="breadcrumbs-separator">/</li>
+            <li class="breadcrumbs-current">Цемент М500 в Невинномысске</li>
+          </ul>
+          <span class="hero-updated"><time datetime="2026-12-01">Прайс от 1 декабря 2026</time></span>
         </div>
 
-        <h1 class="hero-title">
-          Цемент Новороссийский М500 в Невинномысске <span>(мешки 50 кг, ГОСТ 31108-2020)</span>
-        </h1>
+        <div class="hero-grid">
+          <div class="hero-main">
+            <h1 class="hero-title">
+              Цемент Новороссийский М500
+              <span class="hero-title-muted">в Невинномысске (мешки 50 кг, ГОСТ 31108-2020)</span>
+            </h1>
 
-        <p class="hero-desc">
-          Прямые поставки заводского портландцемента <strong>М500 Д0 (ЦЕМ I 42,5Н)</strong> и <strong>М500 Д20 (ЦЕМ II/А-Ш 42,5Н)</strong> в трехслойных мешках по 50 кг со склада в Невинномысске. Свежие заводские партии без слеживания, хранение в сухом крытом складе на Монтажной 10, точный вес 50.0 кг и паспорта качества завода.
-         В наличии на складе; актуальный остаток уточняйте.</p>
+            <p class="hero-desc">
+              Прямые поставки заводского портландцемента М500 Д0 (ЦЕМ I) и М500 Д20 (ЦЕМ II) со склада на ул. Монтажная, 10. Сухой крытый склад, точный вес 50.0 кг и паспорта качества ОАО «Новоросцемент».
+            </p>
 
-        <!-- 6 БЕЙДЖЕЙ ДОВЕРИЯ СУХОГО СКЛАДА И СЕРВИСА -->
-        <div class="trust-grid-top">
-          <div class="trust-chip">
-            <span class="trust-chip-badge">✓</span>
-            <div>
-              <div class="trust-chip-title">100% заводской ОАО «Новоросцемент»</div>
-              <div class="trust-chip-desc">Паспорта качества ГОСТ 31108-2020 выдаются на каждую отгружаемую партию.</div>
+            <div class="hero-cta-row">
+              <a href="#catalog" class="hero-btn-primary">Выбрать марку ↓</a>
+              <a href="#calculator" class="hero-link-secondary">Калькулятор бетона →</a>
             </div>
           </div>
 
-          <div class="trust-chip">
-            <span class="trust-chip-badge">✓</span>
-            <div>
-              <div class="trust-chip-title">Сухой крытый склад на ул. Монтажная, 10</div>
-              <div class="trust-chip-desc">Гарантия свежести: цемент рассыпчатый, без сырости, комков и слеживания.</div>
+          <div class="hero-metrics">
+            <div class="hero-metric">
+              <div class="hero-metric-val">570 ₽/меш</div>
+              <div class="hero-metric-label">М500 Д0 и Д20 • 50 кг, 17 100 ₽/поддон</div>
             </div>
-          </div>
-
-          <div class="trust-chip">
-            <span class="trust-chip-badge">✓</span>
-            <div>
-              <div class="trust-chip-title">В наличии на складе; актуальный остаток уточняйте</div>
-              <div class="trust-chip-desc">Европоддоны по 30 мешков (1.5 т) в плотной заводской термоусадочной пленке.</div>
+            <div class="hero-metric">
+              <div class="hero-metric-val">30 меш / 1.5 т</div>
+              <div class="hero-metric-label">Европоддон в заводской термоусадке</div>
             </div>
-          </div>
-
-          <div class="trust-chip">
-            <span class="trust-chip-badge">✓</span>
-            <div>
-              <div class="trust-chip-title">Бесплатная погрузка автопогрузчиком</div>
-              <div class="trust-chip-desc">Вилочный погрузчик базы загрузит поддоны в ваш транспорт в согласованный срок без доплат.</div>
-            </div>
-          </div>
-
-          <div class="trust-chip">
-            <span class="trust-chip-badge">✓</span>
-            <div>
-              <div class="trust-chip-title">Срочная доставка манипулятором 15 т и Газелью</div>
-              <div class="trust-chip-desc">Выгрузка поддонов стрелой 5 т прямо в котлован или к бетономешалке в ориентировочный срок 1.5–2 часа (по согласованию).</div>
-            </div>
-          </div>
-
-          <div class="trust-chip">
-            <span class="trust-chip-badge">✓</span>
-            <div>
-              <div class="trust-chip-title">Оплата водителю строго при выгрузке</div>
-              <div class="trust-chip-desc">Оплата наличными, переводом или по счету на объекте после осмотра целостности мешков.</div>
+            <div class="hero-metric">
+              <div class="hero-metric-val">0 ₽ погрузка</div>
+              <div class="hero-metric-label">Автопогрузчик на базе, оплата при выгрузке</div>
             </div>
           </div>
         </div>
 
-        <!-- FILTER CHIPS -->
-        <div class="chips-section">
-          <div class="chips-label">
-            <span>⚡</span> Быстрый выбор по марке и назначению:
-          </div>
-          <div class="chips-scroll-wrap" id="chipsNav">
-            <button class="chip-btn active" data-filter="all">Все позиции <span class="chip-counter">2</span></button>
-            <button type="button" class="chip-btn" data-filter="d0">⚡ М500 Д0 без добавок (ЦЕМ I)</button>
-            <button type="button" class="chip-btn" data-filter="d20">М500 Д20 пластичный (ЦЕМ II)</button>
-            <a href="armatura.html" class="chip-btn">Арматура на фундамент дома</a>
-            <a href="fbs-shlakoblok.html" class="chip-btn">Блоки ФБС и шлакоблок</a>
-            <a href="koltsa-zhbi.html" class="chip-btn">Кольца ЖБИ для септиков</a>
-            <a href="#calculator" class="chip-btn" style="border-color: rgba(214,189,122,0.5); color: var(--gold-light);">🧮 Калькулятор бетона</a>
-            <a href="#gost-table" class="chip-btn" style="border-color: rgba(56,189,248,0.4); color: var(--accent-blue);">📋 Таблица ГОСТ</a>
-          </div>
+        <div class="hero-glass-grid">
+          <a href="#catalog" class="hero-glass-card">
+            <div>
+              <div class="hero-glass-title">Оплата строго при выгрузке</div>
+              <div class="hero-glass-desc">Наличные, перевод или счёт после осмотра целостности мешков на объекте.</div>
+            </div>
+            <span class="hero-glass-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="#gost-table" class="hero-glass-card">
+            <div>
+              <div class="hero-glass-title">Сухой крытый склад</div>
+              <div class="hero-glass-desc">Рассыпчатый заводской цемент без комков и слеживания, паспорта ГОСТ 31108-2020.</div>
+            </div>
+            <span class="hero-glass-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="#calculator" class="hero-glass-card">
+            <div>
+              <div class="hero-glass-title">Доставка манипулятором 15 т</div>
+              <div class="hero-glass-desc">Выгрузка поддонов стрелой 5 т за 1.5–2 часа по согласованию и погрузка 0 ₽.</div>
+            </div>
+            <span class="hero-glass-arrow" aria-hidden="true">→</span>
+          </a>
         </div>
       </div>
     </section>
+
+    <!-- FILTER CHIPS -->
+    <div class="container">
+      <div class="chips-section">
+        <div class="chips-label">
+          <span>⚡</span> Быстрый выбор по марке и назначению:
+        </div>
+        <div class="chips-scroll-wrap" id="chipsNav">
+          <button class="chip-btn active" data-filter="all">Все позиции <span class="chip-counter">2</span></button>
+          <button type="button" class="chip-btn" data-filter="d0">⚡ М500 Д0 без добавок (ЦЕМ I)</button>
+          <button type="button" class="chip-btn" data-filter="d20">М500 Д20 пластичный (ЦЕМ II)</button>
+          <a href="armatura.html" class="chip-btn">Арматура на фундамент дома</a>
+          <a href="fbs-shlakoblok.html" class="chip-btn">Блоки ФБС и шлакоблок</a>
+          <a href="koltsa-zhbi.html" class="chip-btn">Кольца ЖБИ для септиков</a>
+          <a href="#calculator" class="chip-btn" style="border-color: rgba(214,189,122,0.5); color: var(--gold-light);">🧮 Калькулятор бетона</a>
+          <a href="#gost-table" class="chip-btn" style="border-color: rgba(56,189,248,0.4); color: var(--accent-blue);">📋 Таблица ГОСТ</a>
+        </div>
+      </div>
+    </div>
 
     <!-- ==========================================================================
          PRODUCT CARDS CATALOG
@@ -1175,7 +1242,7 @@
         <div class="section-header">
           <div>
             <h2 class="section-title">Каталог заводского цемента М500 <span>в наличии</span></h2>
-            <p class="section-subtitle">Цены актуальны на сегодня со склада ул. Монтажная, 10. Погрузка погрузчиком — 0 ₽.</p>
+            <p class="section-subtitle">Цены актуальны на сегодня со склада ул. Монтажная, 10. Погрузка погрузчиком — 0 ₽. В наличии на складе; актуальный остаток уточняйте.</p>
           </div>
           <div style="font-size: 0.85rem; color: var(--text-muted);">
             Фасовка: <strong>50 кг</strong> | В поддоне: <strong>30 мешков (1.5 т)</strong>
@@ -2167,7 +2234,59 @@
       }
       </script>
     </section>
-    
+
+    <!-- 6 БЕЙДЖЕЙ ДОВЕРИЯ СУХОГО СКЛАДА И СЕРВИСА -->
+    <div class="container">
+      <div class="trust-grid-top">
+        <div class="trust-chip">
+          <span class="trust-chip-badge">✓</span>
+          <div>
+            <div class="trust-chip-title">100% заводской ОАО «Новоросцемент»</div>
+            <div class="trust-chip-desc">Паспорта качества ГОСТ 31108-2020 выдаются на каждую отгружаемую партию.</div>
+          </div>
+        </div>
+
+        <div class="trust-chip">
+          <span class="trust-chip-badge">✓</span>
+          <div>
+            <div class="trust-chip-title">Сухой крытый склад на ул. Монтажная, 10</div>
+            <div class="trust-chip-desc">Гарантия свежести: цемент рассыпчатый, без сырости, комков и слеживания.</div>
+          </div>
+        </div>
+
+        <div class="trust-chip">
+          <span class="trust-chip-badge">✓</span>
+          <div>
+            <div class="trust-chip-title">В наличии на складе; актуальный остаток уточняйте</div>
+            <div class="trust-chip-desc">Европоддоны по 30 мешков (1.5 т) в плотной заводской термоусадочной пленке.</div>
+          </div>
+        </div>
+
+        <div class="trust-chip">
+          <span class="trust-chip-badge">✓</span>
+          <div>
+            <div class="trust-chip-title">Бесплатная погрузка автопогрузчиком</div>
+            <div class="trust-chip-desc">Вилочный погрузчик базы загрузит поддоны в ваш транспорт в согласованный срок без доплат.</div>
+          </div>
+        </div>
+
+        <div class="trust-chip">
+          <span class="trust-chip-badge">✓</span>
+          <div>
+            <div class="trust-chip-title">Срочная доставка манипулятором 15 т и Газелью</div>
+            <div class="trust-chip-desc">Выгрузка поддонов стрелой 5 т прямо в котлован или к бетономешалке в ориентировочный срок 1.5–2 часа (по согласованию).</div>
+          </div>
+        </div>
+
+        <div class="trust-chip">
+          <span class="trust-chip-badge">✓</span>
+          <div>
+            <div class="trust-chip-title">Оплата водителю строго при выгрузке</div>
+            <div class="trust-chip-desc">Оплата наличными, переводом или по счету на объекте после осмотра целостности мешков.</div>
+          </div>
+        </div>
+      </div>
+    </div>
   </main>
 
   <!-- ==========================================================================

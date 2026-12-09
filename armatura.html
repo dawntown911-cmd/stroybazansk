@@ -311,103 +311,50 @@
     }
 
     /* ==========================================================================
-       TOP BAR & HEADER
+       HEADER (ADVERTRONIC-STYLE SINGLE-LINE PILL BAR)
        ========================================================================== */
-    .topbar {
-      background: rgba(11, 13, 20, 0.95);
-      border-bottom: 1px solid var(--border-subtle);
-      font-size: 0.82rem;
-      color: var(--text-muted);
-      padding: 8px 0;
-    }
-
-    .topbar-container {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .topbar-info {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    .topbar-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .topbar-item svg {
-      width: 14px;
-      height: 14px;
-      color: var(--gold);
-      flex-shrink: 0;
-    }
-
-    .topbar-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      background: var(--accent-green-bg);
-      color: var(--accent-green);
-      padding: 2px 8px;
-      border-radius: 20px;
-      font-weight: 600;
-      font-size: 0.75rem;
-    }
-
-    .topbar-badge::before {
-      content: '';
-      width: 6px;
-      height: 6px;
-      background: var(--accent-green);
-      border-radius: 50%;
-      display: inline-block;
-      animation: pulse 2s infinite;
-    }
-
-    @keyframes pulse {
-      0% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.4; transform: scale(0.85); }
-      100% { opacity: 1; transform: scale(1); }
-    }
-
     .header {
       position: sticky;
       top: 0;
       z-index: 99;
-      background: rgba(7, 8, 12, 0.88);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border-bottom: 1px solid var(--border-subtle);
+      background: rgba(11, 13, 18, 0.88);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      min-height: 74px;
     }
 
     .header-container {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 14px 20px;
+      min-height: 74px;
+      padding: 12px 20px;
       gap: 16px;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-shrink: 0;
+      min-width: 0;
     }
 
     .sb-catalog-toggle {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      background: rgba(214, 189, 122, 0.12);
+      gap: 7px;
+      background: rgba(214, 189, 122, 0.1);
       border: 1px solid var(--border-gold);
       color: var(--gold);
-      padding: 9px 16px;
-      border-radius: var(--radius-sm);
+      padding: 8px 14px;
+      border-radius: 9999px;
       font-weight: 600;
-      font-size: 0.88rem;
+      font-size: 0.84rem;
       cursor: pointer;
       transition: var(--transition);
+      white-space: nowrap;
       flex-shrink: 0;
     }
 
@@ -420,21 +367,24 @@
     .logo {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
+      min-width: 0;
     }
 
-    .logo-text {
-      display: flex;
-      flex-direction: column;
+    .logo .site-logo-img {
+      height: 34px;
+      width: 34px;
+      flex-shrink: 0;
     }
 
     .logo-title {
       font-family: var(--font-heading);
-      font-size: 1.15rem;
+      font-size: 1rem;
       font-weight: 800;
       letter-spacing: -0.02em;
-      color: var(--text-main);
-      line-height: 1.2;
+      color: #f4f4f5;
+      line-height: 1.15;
+      white-space: nowrap;
     }
 
     .logo-title span {
@@ -443,48 +393,54 @@
       -webkit-text-fill-color: transparent;
     }
 
-    .logo-subtitle {
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-    }
-
     .header-nav {
       display: flex;
       align-items: center;
-      gap: 20px;
+      gap: 2px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 9999px;
+      padding: 4px;
+      flex-shrink: 0;
     }
 
     .nav-link {
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      font-weight: 500;
+      font-size: 0.84rem;
+      color: #a1a1aa;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 9999px;
+      line-height: 1.15;
+      white-space: nowrap;
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      transition: var(--transition);
     }
 
-    .nav-link:hover, .nav-link.active {
-      color: var(--gold);
+    .nav-link:hover {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .nav-link.active {
+      background: #f4f4f5;
+      color: #07080c;
     }
 
     .header-actions {
       display: flex;
       align-items: center;
-      gap: 14px;
-    }
-
-    .phone-block {
-      text-align: right;
+      gap: 12px;
+      flex-shrink: 0;
     }
 
     .phone-number {
       font-family: var(--font-heading);
       font-weight: 700;
-      font-size: 1.05rem;
-      color: var(--text-main);
-      display: block;
+      font-size: 0.92rem;
+      color: #f4f4f5;
+      display: inline-flex;
+      align-items: center;
       white-space: nowrap;
     }
 
@@ -492,43 +448,90 @@
       color: var(--gold);
     }
 
-    .phone-hint {
-      font-size: 0.7rem;
-      color: var(--accent-green);
-      display: block;
-    }
-
     .btn-wa-header {
       background: #25d366;
-      color: #fff;
-      padding: 9px 15px;
-      border-radius: var(--radius-sm);
-      font-size: 0.85rem;
-      font-weight: 600;
+      color: #07080c;
+      padding: 8px 16px;
+      border-radius: 9999px;
+      font-size: 0.84rem;
+      font-weight: 700;
       display: inline-flex;
       align-items: center;
       gap: 6px;
+      white-space: nowrap;
       transition: var(--transition);
     }
 
     .btn-wa-header:hover {
-      filter: brightness(1.1);
+      filter: brightness(1.08);
       transform: translateY(-1px);
     }
 
+    @media (max-width: 1160px) and (min-width: 993px) {
+      .sb-catalog-toggle {
+        width: 38px;
+        height: 38px;
+        padding: 0;
+        justify-content: center;
+      }
+      .sb-catalog-btn-text {
+        display: none;
+      }
+      .nav-link {
+        padding: 7px 11px;
+        font-size: 0.8rem;
+      }
+      .header-container {
+        gap: 12px;
+      }
+    }
+
     /* ==========================================================================
-       BREADCRUMBS
+       BREADCRUMBS & HERO SECTION (ADVERTRONIC-INSPIRED 2-COLUMN + GLASS CARDS)
        ========================================================================== */
+    .hero-section {
+      position: relative;
+      overflow: hidden;
+      background: #090a0f;
+      padding: 20px 0 42px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      left: -8%;
+      right: -8%;
+      bottom: -90px;
+      height: 320px;
+      background:
+        radial-gradient(ellipse 46% 70% at 24% 62%, rgba(214, 189, 122, 0.15) 0%, transparent 72%),
+        radial-gradient(ellipse 48% 70% at 76% 58%, rgba(16, 185, 129, 0.13) 0%, transparent 72%);
+      filter: blur(56px);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .hero-section > .container {
+      position: relative;
+      z-index: 1;
+    }
+
     .breadcrumbs-bar {
-      padding: 16px 0 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      margin-bottom: 20px;
     }
 
     .breadcrumbs {
       display: flex;
       align-items: center;
       gap: 8px;
-      font-size: 0.82rem;
-      color: var(--text-dark);
+      font-size: 0.78rem;
+      color: #71717a;
       flex-wrap: wrap;
       list-style: none;
     }
@@ -540,7 +543,7 @@
     }
 
     .breadcrumbs a {
-      color: var(--text-muted);
+      color: #71717a;
     }
 
     .breadcrumbs a:hover {
@@ -548,113 +551,179 @@
     }
 
     .breadcrumbs-separator {
-      color: var(--text-dark);
-      font-size: 0.75rem;
+      color: #52525b;
+      font-size: 0.72rem;
     }
 
     .breadcrumbs-current {
-      color: var(--gold);
+      color: #a1a1aa;
       font-weight: 500;
     }
 
-    /* ==========================================================================
-       HERO & USP SECTION
-       ========================================================================== */
-    .hero-section {
-      padding: 24px 0 32px;
-    }
-
-    .hero-badge-wrap {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 14px;
-      flex-wrap: wrap;
-    }
-
-    .hero-tag {
+    .hero-updated {
       font-size: 0.78rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      padding: 4px 12px;
-      border-radius: 4px;
-      background: rgba(214, 189, 122, 0.12);
-      border: 1px solid var(--border-gold);
-      color: var(--gold);
+      color: #71717a;
+      white-space: nowrap;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-main {
+      min-width: 0;
     }
 
     .hero-title {
       font-family: var(--font-heading);
-      font-size: clamp(1.85rem, 4vw, 2.85rem);
+      font-size: clamp(2rem, 4vw, 3.25rem);
       font-weight: 800;
-      line-height: 1.15;
-      letter-spacing: -0.02em;
+      line-height: 1.07;
+      letter-spacing: -0.03em;
       margin-bottom: 16px;
-      color: #fff;
+      color: #ffffff;
     }
 
-    .hero-title span {
-      background: var(--gold-gradient);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+    .hero-title-muted {
+      display: block;
+      color: #8b8d98;
     }
 
     .hero-desc {
-      font-size: 1.05rem;
-      color: var(--text-muted);
-      max-width: 860px;
-      line-height: 1.65;
+      font-size: 0.98rem;
+      color: #a1a1aa;
+      max-width: 590px;
+      line-height: 1.6;
       margin-bottom: 24px;
     }
 
-    .hero-advantages {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 14px;
-      margin-bottom: 26px;
+    .hero-cta-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
     }
 
-    .adv-pill {
-      background: var(--bg-surface);
-      backdrop-filter: blur(12px);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
-      padding: 14px 18px;
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
+    .hero-btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: #f4f4f5;
+      color: #07080c;
+      border-radius: 9999px;
+      height: 48px;
+      padding: 0 28px;
+      font-weight: 700;
+      font-size: 0.94rem;
       transition: var(--transition);
     }
 
-    .adv-pill:hover {
-      border-color: var(--border-gold);
+    .hero-btn-primary:hover {
+      background: #ffffff;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 24px rgba(255, 255, 255, 0.14);
+    }
+
+    .hero-link-secondary {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--gold-light);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-link-secondary:hover {
+      color: #ffffff;
+    }
+
+    .hero-metrics {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .hero-metric-val {
+      font-family: var(--font-heading);
+      font-size: clamp(1.5rem, 2.6vw, 2.25rem);
+      font-weight: 800;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+
+    .hero-metric-label {
+      font-size: 0.84rem;
+      color: #a1a1aa;
+      line-height: 1.4;
+    }
+
+    .hero-glass-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 36px;
+    }
+
+    .hero-glass-card {
+      background: rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 20px;
+      padding: 22px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 142px;
+      transition: var(--transition);
+    }
+
+    .hero-glass-card:hover {
+      border-color: rgba(214, 189, 122, 0.35);
+      background: rgba(255, 255, 255, 0.065);
       transform: translateY(-2px);
     }
 
-    .adv-pill-icon {
-      width: 36px;
-      height: 36px;
-      border-radius: 8px;
-      background: rgba(214, 189, 122, 0.1);
-      color: var(--gold);
-      display: flex;
+    .hero-glass-title {
+      font-family: var(--font-heading);
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 8px;
+      line-height: 1.25;
+    }
+
+    .hero-glass-desc {
+      font-size: 0.84rem;
+      color: #a1a1aa;
+      line-height: 1.45;
+    }
+
+    .hero-glass-arrow {
+      width: 34px;
+      height: 34px;
+      border-radius: 9999px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #f4f4f5;
+      display: inline-flex;
       align-items: center;
       justify-content: center;
-      flex-shrink: 0;
+      font-size: 0.95rem;
+      margin-top: 14px;
+      align-self: flex-end;
+      transition: var(--transition);
     }
 
-    .adv-pill-title {
-      font-size: 0.88rem;
-      font-weight: 700;
-      color: var(--text-main);
-      margin-bottom: 2px;
-    }
-
-    .adv-pill-sub {
-      font-size: 0.78rem;
-      color: var(--text-muted);
-      line-height: 1.35;
+    .hero-glass-card:hover .hero-glass-arrow {
+      background: #f4f4f5;
+      color: #07080c;
+      border-color: #f4f4f5;
     }
 
     /* Блок доверия базы */
@@ -721,15 +790,16 @@
        FILTER CHIPS
        ========================================================================== */
     .chips-section {
-      margin-bottom: 32px;
+      padding: 24px 0 8px;
+      margin-bottom: 8px;
     }
 
     .chips-label {
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: var(--text-dark);
-      margin-bottom: 12px;
+      margin-bottom: 10px;
       display: flex;
       align-items: center;
       gap: 8px;
@@ -737,12 +807,8 @@
 
     .chips-scroll-wrap {
       display: flex;
-      gap: 10px;
-      overflow-x: auto;
-      padding-bottom: 10px;
-      scrollbar-width: thin;
-      scrollbar-color: var(--border-gold) transparent;
-      -webkit-overflow-scrolling: touch;
+      flex-wrap: wrap;
+      gap: 8px;
     }
 
     .chip-btn {
@@ -750,9 +816,9 @@
       background: rgba(18, 21, 32, 0.7);
       border: 1px solid var(--border-subtle);
       color: var(--text-muted);
-      padding: 9px 18px;
-      border-radius: 30px;
-      font-size: 0.86rem;
+      padding: 7px 14px;
+      border-radius: 9999px;
+      font-size: 0.82rem;
       font-weight: 500;
       cursor: pointer;
       transition: var(--transition);
@@ -1107,14 +1173,16 @@
     }
 
     @media (max-width: 992px) {
+      .header { min-height: 56px; }
       .header-nav { display: none !important; }
-      .header-container { padding: 8px 12px !important; }
-      .sb-catalog-toggle { width: 36px; height: 36px; padding: 0; justify-content: center; }
+      .header-container { min-height: 56px; padding: 8px 12px !important; gap: 8px !important; }
+      .sb-catalog-toggle { width: 38px; height: 38px; padding: 0; justify-content: center; border-radius: 9999px; }
       .sb-catalog-btn-text { display: none; }
-      .logo-subtitle, .phone-hint { display: none !important; }
       .phone-number { font-size: 0.85rem !important; }
       .btn-wa-header span { display: none; }
-      .btn-wa-header { padding: 6px 10px !important; height: 36px; }
+      .btn-wa-header { width: 38px !important; height: 38px !important; padding: 0 !important; justify-content: center !important; border-radius: 9999px !important; }
+      .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+      .hero-glass-grid { grid-template-columns: 1fr; gap: 12px; margin-top: 28px; }
     }
   /* ==========================================================================
        СТИЛИ КАЛЬКУЛЯТОРА
@@ -1247,9 +1315,9 @@
     .sb-drawer.active { transform: translateX(0); visibility: visible; }
     
     /* Защита от сдвига верстки (CLS = 0) */
-    .header { min-height: 60px; }
-    @media (max-width: 768px) {
-      .topbar { display: none !important; } /* На смартфонах длинная полоса не будет прыгать и ломаться на 4 строки */
+    .header { min-height: 74px; }
+    @media (max-width: 992px) {
+      .header { min-height: 56px; }
     }
     .sb-drawer-header { display: flex; align-items: center; justify-content: space-between; padding: 16px 18px; border-bottom: 1px solid var(--border-subtle); background: rgba(15, 17, 26, 0.95); }
     .sb-drawer-title { font-family: var(--font-heading); font-size: 0.95rem; font-weight: 800; color: #fff; }
@@ -1342,19 +1410,27 @@
         padding: 8px 12px !important;
         gap: 8px !important;
       }
-      .logo {
-        gap: 8px !important;
+      .header-left {
         flex: 1 1 auto !important;
         min-width: 0 !important;
+        gap: 8px !important;
+      }
+      .logo {
+        gap: 6px !important;
+        min-width: 0 !important;
+        overflow: hidden !important;
       }
       .site-logo-img {
-        height: 28px !important;
-        width: auto !important;
+        height: 26px !important;
+        width: 26px !important;
       }
       .logo-title {
-        font-size: 0.8rem !important;
+        font-size: 0.73rem !important;
+        letter-spacing: -0.03em !important;
         line-height: 1.15 !important;
         white-space: nowrap !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
       }
       .logo-title span {
         display: inline !important;
@@ -1363,44 +1439,7 @@
         gap: 6px !important;
         flex-shrink: 0 !important;
       }
-      /* На телефоне длинный номер превращается в стильную золотую кнопку звонка */
-      .phone-number {
-        width: 38px !important;
-        height: 38px !important;
-        padding: 0 !important;
-        border-radius: 8px !important;
-        background: rgba(214, 189, 122, 0.15) !important;
-        border: 1px solid var(--border-gold) !important;
-        display: inline-flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-        font-size: 0 !important;
-      }
-      .phone-number::before {
-        content: '';
-        width: 17px;
-        height: 17px;
-        background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f3e5b8' stroke-width='2'%3E%3Cpath d='M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z'/%3E%3C/svg%3E") no-repeat center;
-        background-size: contain;
-        display: block;
-      }
-      .btn-wa-header {
-        width: 38px !important;
-        height: 38px !important;
-        padding: 0 !important;
-        justify-content: center !important;
-        border-radius: 8px !important;
-      }
-    }
-  /* Точная центровка и фиксация квадратной кнопки звонка на телефоне */
-    @media (max-width: 640px) {
-      .phone-block {
-        display: flex !important;
-        align-items: center !important;
-        justify-content: center !important;
-        margin: 0 !important;
-        padding: 0 !important;
-      }
+      /* На телефоне длинный номер превращается в круглую золотую кнопку звонка */
       .phone-number {
         width: 38px !important;
         height: 38px !important;
@@ -1408,13 +1447,13 @@
         max-width: 38px !important;
         padding: 0 !important;
         margin: 0 !important;
-        border-radius: 8px !important;
+        border-radius: 9999px !important;
         background: rgba(214, 189, 122, 0.15) !important;
         border: 1px solid var(--border-gold) !important;
         display: block !important;
         position: relative !important;
         overflow: hidden !important;
-        text-indent: -9999px !important; /* Убирает пустое место от скрытых цифр */
+        text-indent: -9999px !important;
         font-size: 0 !important;
         line-height: 0 !important;
       }
@@ -1423,12 +1462,50 @@
         position: absolute !important;
         top: 50% !important;
         left: 50% !important;
-        transform: translate(-50%, -50%) !important; /* Идеальный центр */
+        transform: translate(-50%, -50%) !important;
         width: 18px !important;
         height: 18px !important;
         background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f3e5b8' stroke-width='2.2'%3E%3Cpath d='M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z'/%3E%3C/svg%3E") no-repeat center !important;
         background-size: contain !important;
         display: block !important;
+      }
+      .btn-wa-header {
+        width: 38px !important;
+        height: 38px !important;
+        padding: 0 !important;
+        justify-content: center !important;
+        border-radius: 9999px !important;
+      }
+      .hero-section {
+        padding: 16px 0 32px;
+      }
+      .breadcrumbs-bar {
+        margin-bottom: 14px;
+      }
+      .hero-title {
+        font-size: 1.75rem;
+      }
+      .hero-metrics {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+      }
+      .hero-metric-val {
+        font-size: 1.15rem;
+      }
+      .hero-metric-label {
+        font-size: 0.72rem;
+        line-height: 1.3;
+      }
+      .hero-glass-card {
+        min-height: auto;
+        padding: 18px;
+      }
+      #cart-float {
+        bottom: 12px;
+        right: 12px;
+        padding: 9px 14px;
+        font-size: 13px;
       }
     }
   </style>
@@ -1436,63 +1513,32 @@
 <body>
 
   <!-- ==========================================================================
-       ВЕРХНЯЯ ИНФОРМАЦИОННАЯ ПАНЕЛЬ (СИНХРОНИЗИРОВАНА С INDEX.HTML)
-       ========================================================================== -->
-  <div class="topbar">
-    <div class="container topbar-container">
-      <div class="topbar-info">
-        <div class="topbar-item">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
-          <span>г. Невинномысск, ул. Монтажная, 10</span>
-        </div>
-        <div class="topbar-item">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-          <span>Пн–Сб: 08:00 – 18:00 (Вс: выходной)</span>
-        </div>
-        <div class="topbar-item">
-          <span class="topbar-badge">Склад открыт • Отгрузка от 1 метра</span>
-        </div>
-      </div>
-      <div class="topbar-info">
-        <div class="topbar-item">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
-          <span>Доставка за 1.5–2 ч манипулятором и Газелями</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ==========================================================================
        ШАПКА САЙТА (HEADER)
        ========================================================================== -->
   <header class="header">
     <div class="container header-container">
-      <button type="button" class="sb-catalog-toggle" id="sbCatalogOpenBtn" aria-label="Открыть каталог стройматериалов">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
-        <span class="sb-catalog-btn-text">Каталог</span>
-      </button>
+      <div class="header-left">
+        <button type="button" class="sb-catalog-toggle" id="sbCatalogOpenBtn" aria-label="Открыть каталог стройматериалов">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <span class="sb-catalog-btn-text">Каталог</span>
+        </button>
 
-      <a href="index.html" class="logo" title="Стройбаза на Монтажной">
-        <img src="logo.png" alt="Стройбаза на Монтажной" width="40" height="40" style="aspect-ratio: 1/1;" class="site-logo-img" onerror="if(!this.tried){this.tried=true; this.src='logo.PNG';}">
-        <div class="logo-text">
+        <a href="index.html" class="logo" title="Стройбаза на Монтажной">
+          <img src="logo.png" alt="Стройбаза на Монтажной" width="34" height="34" style="aspect-ratio: 1/1;" class="site-logo-img" onerror="if(!this.tried){this.tried=true; this.src='logo.PNG';}">
           <span class="logo-title">СТРОЙБАЗА <span>НА МОНТАЖНОЙ</span></span>
-          <span class="logo-subtitle">Невинномысск • Металлопрокат</span>
-        </div>
-      </a>
+        </a>
+      </div>
 
-      <nav class="header-nav">
-        <a href="#catalog" class="nav-link active">Прайс склада</a>
-        <a href="#calculator" class="nav-link">Калькулятор веса</a>
-        <a href="#gost-table" class="nav-link">Таблица ГОСТ</a>
-        <a href="#expert-advice" class="nav-link">Сейсмопояс и грунты</a>
-        <a href="index.html#contacts" class="nav-link">Контакты базы</a>
+      <nav class="header-nav" aria-label="Навигация по странице">
+        <a href="#catalog" class="nav-link active">Прайс</a>
+        <a href="#calculator" class="nav-link">Калькулятор</a>
+        <a href="#gost-table" class="nav-link">ГОСТ</a>
+        <a href="#expert-advice" class="nav-link">Сейсмопояс</a>
+        <a href="index.html#contacts" class="nav-link">Контакты</a>
       </nav>
 
       <div class="header-actions">
-        <div class="phone-block">
-          <a href="tel:+79887328161" class="phone-number">+7 (988) 732-81-61</a>
-          <span class="phone-hint">Оплата строго при выгрузке</span>
-        </div>
+        <a href="tel:+79887328161" class="phone-number">+7 (988) 732-81-61</a>
         <a href="https://wa.me/79887328161?text=Здравствуйте!%20Интересует%20арматура%20со%20склада%20в%20Невинномысске" target="_blank" rel="noopener" class="btn-wa-header" title="Написать в WhatsApp">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67Z"/></svg>
           <span>WhatsApp</span>
@@ -1501,165 +1547,102 @@
     </div>
   </header>
 
-  <!-- ==========================================================================
-       ХЛЕБНЫЕ КРОШКИ (BREADCRUMBS)
-       ========================================================================== -->
-  <div class="breadcrumbs-bar">
-    <div class="container">
-      <ul class="breadcrumbs">
-        <li><a href="index.html">Главная</a></li>
-        <li class="breadcrumbs-separator">/</li>
-        <li class="breadcrumbs-current">Арматура строительная в Невинномысске</li>
-      </ul>
-    </div>
-  </div>
-
   <main>
     <!-- ==========================================================================
-         HERO SECTION С СИНХРОНИЗИРОВАННЫМИ ДАННЫМИ И УТП
+         HERO SECTION (ADVERTRONIC-INSPIRED)
          ========================================================================== -->
     <section class="hero-section">
       <div class="container">
-        <div class="hero-badge-wrap">
-          <span class="hero-tag">Честная металлобаза ГОСТ в Невинномысске в Невинномысске</span>
-          <span class="badge" style="margin-left: 6px;"><time datetime="2026-12-01">Прайс обновлен: 1 декабря 2026 г.</time></span>
-          <span class="hero-tag" style="border-color: rgba(16, 185, 129, 0.4); color: var(--accent-green);">Сертифицировано ГОСТ 34028-2016</span>
+        <div class="breadcrumbs-bar">
+          <ul class="breadcrumbs">
+            <li><a href="index.html">Главная</a></li>
+            <li class="breadcrumbs-separator">/</li>
+            <li class="breadcrumbs-current">Арматура строительная в Невинномысске</li>
+          </ul>
+          <span class="hero-updated"><time datetime="2026-12-01">Прайс от 1 декабря 2026</time></span>
         </div>
 
-        <h1 class="hero-title">
-          Купить строительную арматуру в Невинномысске <span>со склада на Монтажной, 10</span>
-        </h1>
+        <div class="hero-grid">
+          <div class="hero-main">
+            <h1 class="hero-title">
+              Купить строительную арматуру
+              <span class="hero-title-muted">в Невинномысске со склада на Монтажной, 10</span>
+            </h1>
 
-        <p class="hero-desc">
-          Прямые поставки стальной рифленой арматуры <strong>А500С</strong> и гладкой <strong>А240</strong> диаметром от 6 до 20 мм. Сертифицированный прокат крупнейших металлургических комбинатов РФ (Северсталь, НЛМК) со строгим соблюдением номинального сечения без минусового допуска ТУ.
-         Ассортимент: 6 мм — только гладкая, 6 м; 8 мм — гладкая и рифленая, 6 м; 10–20 мм — 6 и 11.7 м. Условия резки согласуются. В наличии на складе; актуальный остаток уточняйте.</p>
+            <p class="hero-desc">
+              Прямые поставки сертифицированной арматуры А500С и А240 диаметром 6–20 мм (Северсталь, НЛМК). Строго по ГОСТ 34028-2016 без минусового допуска ТУ.
+            </p>
 
-        <!-- 4 USP карточки -->
-        <div class="hero-advantages">
-          <div class="adv-pill">
-            <div class="adv-pill-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
-            </div>
-            <div>
-              <div class="adv-pill-title">Оплата строго при выгрузке</div>
-              <div class="adv-pill-sub">Никаких предоплат: наличные, перевод или расчетный счет с документами прямо на объекте.</div>
+            <div class="hero-cta-row">
+              <a href="#catalog" class="hero-btn-primary">Выбрать диаметр ↓</a>
+              <a href="#calculator" class="hero-link-secondary">Рассчитать вес →</a>
             </div>
           </div>
 
-          <div class="adv-pill">
-            <div class="adv-pill-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
+          <div class="hero-metrics">
+            <div class="hero-metric">
+              <div class="hero-metric-val">от 21 ₽/м</div>
+              <div class="hero-metric-label">Арматура А240 и А500С, 6–20 мм в наличии</div>
             </div>
-            <div>
-              <div class="adv-pill-title">Резка по согласованию пополам</div>
-              <div class="adv-pill-sub">Хлысты 11.7 м режем по 5.85 м по согласованию для перевозки в 6-метровой Газели базы без переплат.</div>
+            <div class="hero-metric">
+              <div class="hero-metric-val">100% ГОСТ</div>
+              <div class="hero-metric-label">Контрольный замер штангенциркулем при вас</div>
             </div>
-          </div>
-
-          <div class="adv-pill">
-            <div class="adv-pill-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
-            </div>
-            <div>
-              <div class="adv-pill-title">Доставка от 1.5 часов</div>
-              <div class="adv-pill-sub">Газели 6м (от 1000 ₽) и манипулятор 15т по Невинномысску, Кочубеевскому и Ставропольскому краю.</div>
-            </div>
-          </div>
-
-          <div class="adv-pill">
-            <div class="adv-pill-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
-            </div>
-            <div>
-              <div class="adv-pill-title">100% честный ГОСТ вес</div>
-              <div class="adv-pill-sub">Контрольные весы и поверенный штангенциркуль на складе для замера тела прутка перед погрузкой.</div>
+            <div class="hero-metric">
+              <div class="hero-metric-val">1.5 часа</div>
+              <div class="hero-metric-label">Доставка по городу, оплата при выгрузке</div>
             </div>
           </div>
         </div>
 
-        <!-- Коммерческий блок доверия E-E-A-T (синхронизирован с index.html) -->
-        <div class="trust-markers-panel">
-          <div class="trust-markers-title">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            <div class="trust-title-text">
-              <strong>Гарантии склада на Монтажной, 10</strong>
-              <span>ИП Кардава Т.К. • ИНН 263119933162</span>
+        <div class="hero-glass-grid">
+          <a href="#catalog" class="hero-glass-card">
+            <div>
+              <div class="hero-glass-title">Оплата строго при выгрузке</div>
+              <div class="hero-glass-desc">Никаких предоплат: наличные, перевод или счёт прямо на объекте.</div>
             </div>
-          </div>
+            <span class="hero-glass-arrow" aria-hidden="true">→</span>
+          </a>
 
-          <div class="trust-markers-grid">
-            <div class="trust-marker-item">
-              <div class="trust-marker-icon">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
-              </div>
-              <div class="trust-marker-body">
-                <strong>В наличии; остаток уточняйте</strong>
-                <span>Крытый накопитель на Монтажной, 10</span>
-              </div>
+          <a href="#calculator" class="hero-glass-card">
+            <div>
+              <div class="hero-glass-title">Резка пополам по согласованию</div>
+              <div class="hero-glass-desc">Хлысты 11.7 м режем по 5.85 м под 6-метровую Газель без переплат.</div>
             </div>
+            <span class="hero-glass-arrow" aria-hidden="true">→</span>
+          </a>
 
-            <div class="trust-marker-item">
-              <div class="trust-marker-icon">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
-              </div>
-              <div class="trust-marker-body">
-                <strong>100% ГОСТ 34028-2016</strong>
-                <span>Замер штангенциркулем при вас</span>
-              </div>
+          <a href="#gost-table" class="hero-glass-card">
+            <div>
+              <div class="hero-glass-title">Честный ГОСТ без недовеса</div>
+              <div class="hero-glass-desc">Заводские паспорта Северсталь и НЛМК, контрольные весы на базе.</div>
             </div>
-
-            <div class="trust-marker-item">
-              <div class="trust-marker-icon">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-              </div>
-              <div class="trust-marker-body">
-                <strong>Паспорта комбинатов РФ</strong>
-                <span>Северсталь, НЛМК (с номером плавки)</span>
-              </div>
-            </div>
-
-            <div class="trust-marker-item">
-              <div class="trust-marker-icon">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
-              </div>
-              <div class="trust-marker-body">
-                <strong>Оплата при выгрузке</strong>
-                <span>Наличные, перевод, безналичный расчет</span>
-              </div>
-            </div>
-
-            <div class="trust-marker-item">
-              <div class="trust-marker-icon">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/></svg>
-              </div>
-              <div class="trust-marker-body">
-                <strong style="color: #4ade80;">Резка пополам — по согласованию</strong>
-                <span>Хлысты 11.7 м режем по 5.85 м по согласованию</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Фильтр-чипсы быстрого выбора -->
-        <div class="chips-section">
-          <div class="chips-label">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
-            Быстрый выбор по назначению и диаметрам:
-          </div>
-          <div class="chips-scroll-wrap" id="chipsNav">
-            <button class="chip-btn active" data-filter="all">Все позиции <span class="chip-counter">7</span></button>
-            <button class="chip-btn" data-filter="12mm">⚡ 12 мм для фундамента</button>
-            <button class="chip-btn" data-filter="10mm">10 мм для армопояса</button>
-            <button class="chip-btn" data-filter="8mm">8 мм для стяжки</button>
-            <button class="chip-btn" data-filter="6mm">Катанка 6 мм</button>
-            <button class="chip-btn" data-filter="a240">Гладкая А240</button>
-            <button class="chip-btn" data-filter="a500c">Рифленая А500С</button>
-            <a href="#calculator" class="chip-btn" style="border-color: rgba(214,189,122,0.5); color: var(--gold-light);">🧮 Калькулятор веса</a>
-            <a href="#gost-table" class="chip-btn" style="border-color: rgba(56,189,248,0.4); color: var(--accent-blue);">📋 Таблица ГОСТ</a>
-          </div>
+            <span class="hero-glass-arrow" aria-hidden="true">→</span>
+          </a>
         </div>
       </div>
     </section>
+
+    <!-- Фильтр-чипсы быстрого выбора -->
+    <div class="container">
+      <div class="chips-section">
+        <div class="chips-label">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+          Быстрый выбор по назначению и диаметрам:
+        </div>
+        <div class="chips-scroll-wrap" id="chipsNav">
+          <button class="chip-btn active" data-filter="all">Все позиции <span class="chip-counter">7</span></button>
+          <button class="chip-btn" data-filter="12mm">⚡ 12 мм для фундамента</button>
+          <button class="chip-btn" data-filter="10mm">10 мм для армопояса</button>
+          <button class="chip-btn" data-filter="8mm">8 мм для стяжки</button>
+          <button class="chip-btn" data-filter="6mm">Катанка 6 мм</button>
+          <button class="chip-btn" data-filter="a240">Гладкая А240</button>
+          <button class="chip-btn" data-filter="a500c">Рифленая А500С</button>
+          <a href="#calculator" class="chip-btn" style="border-color: rgba(214,189,122,0.5); color: var(--gold-light);">🧮 Калькулятор веса</a>
+          <a href="#gost-table" class="chip-btn" style="border-color: rgba(56,189,248,0.4); color: var(--accent-blue);">📋 Таблица ГОСТ</a>
+        </div>
+      </div>
+    </div>
 
     <!-- ==========================================================================
          КАТАЛОГ СТРОИТЕЛЬНОЙ АРМАТУРЫ (КАРТОЧКИ ТОВАРОВ)
@@ -1669,7 +1652,7 @@
         <div class="section-header">
           <div>
             <h2 class="section-title">Каталог строительной арматуры <span>в наличии</span></h2>
-            <p class="section-subtitle">Цены актуальны на сегодня при отгрузке со склада ул. Монтажная, 10</p>
+            <p class="section-subtitle">Цены актуальны на сегодня при отгрузке со склада ул. Монтажная, 10. Ассортимент: 6 мм — только гладкая, 6 м; 8 мм — гладкая и рифленая, 6 м; 10–20 мм — 6 и 11.7 м. Условия резки согласуются. В наличии на складе; актуальный остаток уточняйте.</p>
           </div>
           <div style="font-size: 0.85rem; color: var(--text-muted);">
             Заводские длины: <strong>6 м (6/8 мм); 6 и 11.7 м (10–20 мм)</strong> (резка пополам <strong>по согласованию</strong>)
@@ -3025,6 +3008,71 @@
           <a href="kp-truba-armatura-nevinnomyssk.pdf" download class="sb-metal-download-btn">
             📥 Скачать прайс-лист (PDF)
           </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Коммерческий блок доверия E-E-A-T (синхронизирован с index.html) -->
+    <div class="container">
+      <div class="trust-markers-panel">
+        <div class="trust-markers-title">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <div class="trust-title-text">
+            <strong>Гарантии склада на Монтажной, 10</strong>
+            <span>ИП Кардава Т.К. • ИНН 263119933162</span>
+          </div>
+        </div>
+
+        <div class="trust-markers-grid">
+          <div class="trust-marker-item">
+            <div class="trust-marker-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+            </div>
+            <div class="trust-marker-body">
+              <strong>В наличии; остаток уточняйте</strong>
+              <span>Крытый накопитель на Монтажной, 10</span>
+            </div>
+          </div>
+
+          <div class="trust-marker-item">
+            <div class="trust-marker-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
+            </div>
+            <div class="trust-marker-body">
+              <strong>100% ГОСТ 34028-2016</strong>
+              <span>Замер штангенциркулем при вас</span>
+            </div>
+          </div>
+
+          <div class="trust-marker-item">
+            <div class="trust-marker-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            </div>
+            <div class="trust-marker-body">
+              <strong>Паспорта комбинатов РФ</strong>
+              <span>Северсталь, НЛМК (с номером плавки)</span>
+            </div>
+          </div>
+
+          <div class="trust-marker-item">
+            <div class="trust-marker-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+            </div>
+            <div class="trust-marker-body">
+              <strong>Оплата при выгрузке</strong>
+              <span>Наличные, перевод, безналичный расчет</span>
+            </div>
+          </div>
+
+          <div class="trust-marker-item">
+            <div class="trust-marker-icon">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/></svg>
+            </div>
+            <div class="trust-marker-body">
+              <strong style="color: #4ade80;">Резка пополам — по согласованию</strong>
+              <span>Хлысты 11.7 м режем по 5.85 м по согласованию</span>
+            </div>
+          </div>
         </div>
       </div>
     </div>

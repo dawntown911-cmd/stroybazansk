@@ -123,100 +123,81 @@
       padding: 0 20px;
     }
 
-    /* TOP BAR & HEADER */
-    .topbar {
-      background: rgba(11, 13, 20, 0.95);
-      border-bottom: 1px solid var(--border-subtle);
-      font-size: 0.82rem;
-      color: var(--text-muted);
-      padding: 8px 0;
-    }
-
-    .topbar-container {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .topbar-info {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    .topbar-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .topbar-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      background: var(--accent-green-bg);
-      color: var(--accent-green);
-      padding: 2px 8px;
-      border-radius: 20px;
-      font-weight: 600;
-      font-size: 0.75rem;
-    }
-
-    .topbar-badge::before {
-      content: '';
-      width: 6px;
-      height: 6px;
-      background: var(--accent-green);
-      border-radius: 50%;
-      display: inline-block;
-      animation: pulse 2s infinite;
-    }
-
-    @keyframes pulse {
-      0% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.4; transform: scale(0.85); }
-      100% { opacity: 1; transform: scale(1); }
-    }
-
+    /* ==========================================================================
+       HEADER (ADVERTRONIC-STYLE SINGLE-LINE PILL BAR)
+       ========================================================================== */
     .header {
       position: sticky;
       top: 0;
       z-index: 99;
-      background: rgba(7, 8, 12, 0.88);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border-bottom: 1px solid var(--border-subtle);
+      background: rgba(11, 13, 18, 0.88);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      min-height: 74px;
     }
 
     .header-container {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 14px 20px;
+      min-height: 74px;
+      padding: 12px 20px;
       gap: 16px;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-shrink: 0;
+      min-width: 0;
+    }
+
+    .sb-catalog-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(214, 189, 122, 0.1);
+      border: 1px solid var(--border-gold);
+      color: var(--gold);
+      padding: 8px 14px;
+      border-radius: 9999px;
+      font-weight: 600;
+      font-size: 0.84rem;
+      cursor: pointer;
+      transition: var(--transition);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .sb-catalog-toggle:hover {
+      background: var(--gold);
+      color: #07080c;
+      box-shadow: var(--shadow-gold);
     }
 
     .logo {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
+      min-width: 0;
     }
 
-    .logo-text {
-      display: flex;
-      flex-direction: column;
+    .logo .site-logo-img {
+      height: 34px;
+      width: 34px;
+      flex-shrink: 0;
     }
 
     .logo-title {
       font-family: var(--font-heading);
-      font-size: 1.15rem;
+      font-size: 1rem;
       font-weight: 800;
       letter-spacing: -0.02em;
-      color: var(--text-main);
-      line-height: 1.2;
+      color: #f4f4f5;
+      line-height: 1.15;
+      white-space: nowrap;
     }
 
     .logo-title span {
@@ -225,69 +206,54 @@
       -webkit-text-fill-color: transparent;
     }
 
-    .logo-subtitle {
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-    }
-
     .header-nav {
       display: flex;
       align-items: center;
-      gap: 20px;
+      gap: 2px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 9999px;
+      padding: 4px;
+      flex-shrink: 0;
     }
 
     .nav-link {
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      font-weight: 500;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .nav-link:hover, .nav-link.active {
-      color: var(--gold);
-    }
-
-    .catalog-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(214, 189, 122, 0.12);
-      border: 1px solid var(--border-gold);
-      color: var(--gold);
-      padding: 9px 18px;
-      border-radius: var(--radius-sm);
+      font-size: 0.84rem;
+      color: #a1a1aa;
       font-weight: 600;
-      font-size: 0.9rem;
-      cursor: pointer;
+      padding: 7px 14px;
+      border-radius: 9999px;
+      line-height: 1.15;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
       transition: var(--transition);
     }
 
-    .catalog-btn:hover {
-      background: var(--gold);
+    .nav-link:hover {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .nav-link.active {
+      background: #f4f4f5;
       color: #07080c;
-      box-shadow: var(--shadow-gold);
     }
 
     .header-actions {
       display: flex;
       align-items: center;
-      gap: 14px;
-    }
-
-    .phone-block {
-      text-align: right;
+      gap: 12px;
+      flex-shrink: 0;
     }
 
     .phone-number {
       font-family: var(--font-heading);
       font-weight: 700;
-      font-size: 1.05rem;
-      color: var(--text-main);
-      display: block;
+      font-size: 0.92rem;
+      color: #f4f4f5;
+      display: inline-flex;
+      align-items: center;
       white-space: nowrap;
     }
 
@@ -295,107 +261,71 @@
       color: var(--gold);
     }
 
-    .phone-hint {
-      font-size: 0.7rem;
-      color: var(--accent-green);
-      display: block;
-    }
-
-    /* ИСПРАВЛЕННАЯ КНОПКА WHATSAPP */
     .btn-wa-header {
       background: #25d366;
-      color: #fff;
-      padding: 8px 14px;
-      border-radius: var(--radius-sm);
-      font-size: 0.85rem;
-      font-weight: 600;
+      color: #07080c;
+      padding: 8px 16px;
+      border-radius: 9999px;
+      font-size: 0.84rem;
+      font-weight: 700;
       display: inline-flex;
       align-items: center;
-      gap: 7px;
-      text-decoration: none;
-      flex-shrink: 0;
+      gap: 6px;
       white-space: nowrap;
       transition: var(--transition);
     }
 
-    .btn-wa-header svg {
-      width: 17px;
-      height: 17px;
-      fill: currentColor;
-      flex-shrink: 0;
-      display: block;
-    }
-
     .btn-wa-header:hover {
-      filter: brightness(1.1);
+      filter: brightness(1.08);
       transform: translateY(-1px);
     }
 
-    @media (min-width: 993px) {
-      .logo { order: 1; }
-      .sb-catalog-toggle { order: 2; margin-left: 10px; margin-right: 14px; }
-      .header-nav { order: 3; margin-right: auto; }
-      .header-actions { order: 4; }
+    /* ==========================================================================
+       BREADCRUMBS & HERO SECTION (ADVERTRONIC-INSPIRED 2-COLUMN + GLASS CARDS)
+       ========================================================================== */
+    .hero-section {
+      position: relative;
+      overflow: hidden;
+      background: #090a0f;
+      padding: 20px 0 42px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
     }
 
-    @media (max-width: 992px) {
-      .header-nav { display: none !important; }
-      .header-container {
-        padding: 8px 12px !important;
-        gap: 8px !important;
-      }
-      .sb-catalog-toggle {
-        order: 1 !important;
-        width: 36px !important;
-        height: 36px !important;
-        min-width: 36px !important;
-        padding: 0 !important;
-        justify-content: center !important;
-      }
-      .sb-catalog-btn-text { display: none !important; }
-      .logo {
-        order: 2 !important;
-        gap: 8px !important;
-        flex: 1 1 auto !important;
-      }
-      .site-logo-img { height: 28px !important; }
-      .logo-title { font-size: 0.80rem !important; }
-      .logo-subtitle, .phone-hint { display: none !important; }
-      .header-actions {
-        order: 3 !important;
-        gap: 6px !important;
-      }
-      /* ИСПРАВЛЕНИЕ: скрываем только текст, кнопка остается аккуратным квадратом 36х36 с иконкой по центру */
-      .header-actions .btn-wa-header {
-        width: 36px !important;
-        height: 36px !important;
-        padding: 0 !important;
-        justify-content: center !important;
-        border-radius: 8px !important;
-      }
-      .header-actions .btn-wa-header .btn-wa-text {
-        display: none !important;
-      }
-      .header-actions .btn-wa-header svg {
-        width: 18px !important;
-        height: 18px !important;
-      }
-      .header-actions .phone-number {
-        font-size: 0.80rem !important;
-      }
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      left: -8%;
+      right: -8%;
+      bottom: -90px;
+      height: 320px;
+      background:
+        radial-gradient(ellipse 46% 70% at 24% 62%, rgba(214, 189, 122, 0.15) 0%, transparent 72%),
+        radial-gradient(ellipse 48% 70% at 76% 58%, rgba(16, 185, 129, 0.13) 0%, transparent 72%);
+      filter: blur(56px);
+      pointer-events: none;
+      z-index: 0;
     }
 
-    /* BREADCRUMBS */
+    .hero-section > .container {
+      position: relative;
+      z-index: 1;
+    }
+
     .breadcrumbs-bar {
-      padding: 16px 0 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      margin-bottom: 20px;
     }
 
     .breadcrumbs {
       display: flex;
       align-items: center;
       gap: 8px;
-      font-size: 0.82rem;
-      color: var(--text-dark);
+      font-size: 0.78rem;
+      color: #71717a;
       flex-wrap: wrap;
       list-style: none;
     }
@@ -407,7 +337,7 @@
     }
 
     .breadcrumbs a {
-      color: var(--text-muted);
+      color: #71717a;
     }
 
     .breadcrumbs a:hover {
@@ -415,62 +345,179 @@
     }
 
     .breadcrumbs-separator {
-      color: var(--text-dark);
-      font-size: 0.75rem;
+      color: #52525b;
+      font-size: 0.72rem;
     }
 
     .breadcrumbs-current {
-      color: var(--gold);
+      color: #a1a1aa;
       font-weight: 500;
     }
 
-    /* HERO SECTION & TRUST BADGES */
-    .hero-section {
-      padding: 24px 0 28px;
-    }
-
-    .hero-badge-wrap {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 14px;
-      flex-wrap: wrap;
-    }
-
-    .hero-tag {
+    .hero-updated {
       font-size: 0.78rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      padding: 4px 12px;
-      border-radius: 4px;
-      background: rgba(214, 189, 122, 0.12);
-      border: 1px solid var(--border-gold);
-      color: var(--gold);
+      color: #71717a;
+      white-space: nowrap;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-main {
+      min-width: 0;
     }
 
     .hero-title {
       font-family: var(--font-heading);
-      font-size: clamp(1.85rem, 3.8vw, 2.75rem);
+      font-size: clamp(2rem, 4vw, 3.25rem);
       font-weight: 800;
-      line-height: 1.18;
-      letter-spacing: -0.02em;
+      line-height: 1.07;
+      letter-spacing: -0.03em;
       margin-bottom: 16px;
-      color: #fff;
+      color: #ffffff;
     }
 
-    .hero-title span {
-      background: var(--gold-gradient);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+    .hero-title-muted {
+      display: block;
+      color: #8b8d98;
     }
 
     .hero-desc {
-      font-size: 1.05rem;
-      color: var(--text-muted);
-      max-width: 880px;
-      line-height: 1.65;
-      margin-bottom: 22px;
+      font-size: 0.98rem;
+      color: #a1a1aa;
+      max-width: 590px;
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .hero-btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: #f4f4f5;
+      color: #07080c;
+      border-radius: 9999px;
+      height: 48px;
+      padding: 0 28px;
+      font-weight: 700;
+      font-size: 0.94rem;
+      transition: var(--transition);
+    }
+
+    .hero-btn-primary:hover {
+      background: #ffffff;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 24px rgba(255, 255, 255, 0.14);
+    }
+
+    .hero-link-secondary {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--gold-light);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-link-secondary:hover {
+      color: #ffffff;
+    }
+
+    .hero-metrics {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .hero-metric-val {
+      font-family: var(--font-heading);
+      font-size: clamp(1.5rem, 2.6vw, 2.25rem);
+      font-weight: 800;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+
+    .hero-metric-label {
+      font-size: 0.84rem;
+      color: #a1a1aa;
+      line-height: 1.4;
+    }
+
+    .hero-glass-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 36px;
+    }
+
+    .hero-glass-card {
+      background: rgba(255, 255, 255, 0.04);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 20px;
+      padding: 22px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 142px;
+      transition: var(--transition);
+    }
+
+    .hero-glass-card:hover {
+      border-color: rgba(214, 189, 122, 0.35);
+      background: rgba(255, 255, 255, 0.065);
+      transform: translateY(-2px);
+    }
+
+    .hero-glass-title {
+      font-family: var(--font-heading);
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 8px;
+      line-height: 1.25;
+    }
+
+    .hero-glass-desc {
+      font-size: 0.84rem;
+      color: #a1a1aa;
+      line-height: 1.45;
+    }
+
+    .hero-glass-arrow {
+      width: 34px;
+      height: 34px;
+      border-radius: 9999px;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #f4f4f5;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+      margin-top: 14px;
+      align-self: flex-end;
+      transition: var(--transition);
+    }
+
+    .hero-glass-card:hover .hero-glass-arrow {
+      background: #f4f4f5;
+      color: #07080c;
+      border-color: #f4f4f5;
     }
 
     /* COMMERCIAL TRUST BADGES BAR */
@@ -478,8 +525,8 @@
       background: rgba(18, 21, 32, 0.75);
       border: 1px solid rgba(214, 189, 122, 0.35);
       border-radius: var(--radius-md);
-      padding: 16px 20px;
-      margin-bottom: 24px;
+      padding: 18px 22px;
+      margin: 24px 0 32px;
       box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
     }
 
@@ -526,67 +573,18 @@
       flex-shrink: 0;
     }
 
-    .hero-advantages {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 14px;
-      margin-bottom: 26px;
-    }
-
-    .adv-pill {
-      background: var(--bg-surface);
-      backdrop-filter: blur(12px);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
-      padding: 14px 18px;
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-      transition: var(--transition);
-    }
-
-    .adv-pill:hover {
-      border-color: var(--border-gold);
-      transform: translateY(-2px);
-    }
-
-    .adv-pill-icon {
-      width: 36px;
-      height: 36px;
-      border-radius: 8px;
-      background: rgba(214, 189, 122, 0.1);
-      color: var(--gold);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      font-size: 1.1rem;
-    }
-
-    .adv-pill-title {
-      font-size: 0.88rem;
-      font-weight: 700;
-      color: var(--text-main);
-      margin-bottom: 2px;
-    }
-
-    .adv-pill-sub {
-      font-size: 0.78rem;
-      color: var(--text-muted);
-      line-height: 1.35;
-    }
-
     /* FILTER CHIPS */
     .chips-section {
-      margin-bottom: 20px;
+      padding: 24px 0 8px;
+      margin-bottom: 8px;
     }
 
     .chips-label {
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: var(--text-dark);
-      margin-bottom: 12px;
+      margin-bottom: 10px;
       display: flex;
       align-items: center;
       gap: 8px;
@@ -594,21 +592,8 @@
 
     .chips-scroll-wrap {
       display: flex;
-      gap: 10px;
-      overflow-x: auto;
-      padding-bottom: 8px;
-      scrollbar-width: thin;
-      scrollbar-color: var(--border-gold) transparent;
-      -webkit-overflow-scrolling: touch;
-    }
-
-    .chips-scroll-wrap::-webkit-scrollbar {
-      height: 5px;
-    }
-
-    .chips-scroll-wrap::-webkit-scrollbar-thumb {
-      background: var(--border-gold);
-      border-radius: 4px;
+      flex-wrap: wrap;
+      gap: 8px;
     }
 
     .chip-btn {
@@ -616,9 +601,9 @@
       background: rgba(18, 21, 32, 0.7);
       border: 1px solid var(--border-subtle);
       color: var(--text-muted);
-      padding: 9px 18px;
-      border-radius: 30px;
-      font-size: 0.86rem;
+      padding: 7px 14px;
+      border-radius: 9999px;
+      font-size: 0.82rem;
       font-weight: 500;
       cursor: pointer;
       transition: var(--transition);
@@ -942,6 +927,58 @@
       color: #07080c;
       box-shadow: var(--shadow-gold);
     }
+
+    @media (max-width: 1160px) and (min-width: 993px) {
+      .sb-catalog-toggle { width: 38px; height: 38px; padding: 0; justify-content: center; }
+      .sb-catalog-btn-text { display: none; }
+      .nav-link { padding: 7px 11px; font-size: 0.8rem; }
+      .header-container { gap: 12px; }
+    }
+
+    @media (max-width: 992px) {
+      .header { min-height: 56px; }
+      .header-nav { display: none !important; }
+      .header-container { min-height: 56px; padding: 8px 12px !important; gap: 8px !important; }
+      .sb-catalog-toggle { width: 38px; height: 38px; padding: 0; justify-content: center; border-radius: 9999px; }
+      .sb-catalog-btn-text { display: none; }
+      .phone-number { font-size: 0.85rem !important; }
+      .btn-wa-header .btn-wa-text { display: none; }
+      .btn-wa-header { width: 38px !important; height: 38px !important; padding: 0 !important; justify-content: center !important; border-radius: 9999px !important; }
+      .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+      .hero-glass-grid { grid-template-columns: 1fr; gap: 12px; margin-top: 26px; }
+    }
+
+    @media (max-width: 640px) {
+      .header-container { padding: 8px 12px !important; gap: 8px !important; }
+      .header-left { flex: 1 1 auto !important; min-width: 0 !important; gap: 8px !important; }
+      .logo { gap: 6px !important; min-width: 0 !important; overflow: hidden !important; }
+      .site-logo-img { height: 26px !important; width: 26px !important; }
+      .logo-title { font-size: 0.73rem !important; letter-spacing: -0.03em !important; line-height: 1.15 !important; white-space: nowrap !important; overflow: hidden !important; text-overflow: ellipsis !important; }
+      .logo-title span { display: inline !important; }
+      .header-actions { gap: 6px !important; flex-shrink: 0 !important; }
+      .phone-number {
+        width: 38px !important; height: 38px !important; min-width: 38px !important; max-width: 38px !important;
+        padding: 0 !important; margin: 0 !important; border-radius: 9999px !important;
+        background: rgba(214, 189, 122, 0.15) !important; border: 1px solid var(--border-gold) !important;
+        display: block !important; position: relative !important; overflow: hidden !important;
+        text-indent: -9999px !important; font-size: 0 !important; line-height: 0 !important;
+      }
+      .phone-number::before {
+        content: '' !important; position: absolute !important; top: 50% !important; left: 50% !important;
+        transform: translate(-50%, -50%) !important; width: 18px !important; height: 18px !important;
+        background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f3e5b8' stroke-width='2.2'%3E%3Cpath d='M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z'/%3E%3C/svg%3E") no-repeat center !important;
+        background-size: contain !important; display: block !important;
+      }
+      .btn-wa-header { width: 38px !important; height: 38px !important; padding: 0 !important; justify-content: center !important; border-radius: 9999px !important; }
+      .hero-section { padding: 16px 0 32px; }
+      .breadcrumbs-bar { margin-bottom: 14px; }
+      .hero-title { font-size: 1.75rem; }
+      .hero-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+      .hero-metric-val { font-size: 1.15rem; }
+      .hero-metric-label { font-size: 0.72rem; line-height: 1.3; }
+      .hero-glass-card { min-height: auto; padding: 18px; }
+      #cart-float { bottom: 12px; right: 12px; padding: 9px 14px; font-size: 13px; }
+    }
   </style>
 
   <!-- ==========================================================================
@@ -1082,184 +1119,138 @@
 <body>
 
   <!-- ==========================================================================
-       TOP INFORMATIONAL BAR
-       ========================================================================== -->
-  <div class="topbar">
-    <div class="container topbar-container">
-      <div class="topbar-info">
-        <div class="topbar-item">
-          <span>📍 г. Невинномысск, ул. Монтажная, 10</span>
-        </div>
-        <div class="topbar-item">
-          <span>⏰ Пн–Сб: 08:00 – 18:00</span>
-        </div>
-        <div class="topbar-item">
-          <span class="topbar-badge">Склад открыт • Честная стенка по ГОСТу</span>
-        </div>
-      </div>
-      <div class="topbar-info">
-        <div class="topbar-item">
-          <span>🚚 Доставка за 1.5–2 ч манипулятором и Газелями</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ==========================================================================
        MAIN HEADER
        ========================================================================== -->
   <header class="header">
     <div class="container header-container">
-      <button class="catalog-btn sb-catalog-toggle" id="sbCatalogOpenBtn" type="button" aria-label="Открыть каталог стройматериалов">
-        <span>☰</span>
-        <span class="sb-catalog-btn-text">Каталог</span>
-      </button>
+      <div class="header-left">
+        <button class="catalog-btn sb-catalog-toggle" id="sbCatalogOpenBtn" type="button" aria-label="Открыть каталог стройматериалов">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <span class="sb-catalog-btn-text">Каталог</span>
+        </button>
 
-      <a href="index.html" class="logo" title="Стройбаза на Монтажной">
-        <img src="logo.png" alt="Стройбаза на Монтажной" class="site-logo-img">
-        <div class="logo-text">
+        <a href="index.html" class="logo" title="Стройбаза на Монтажной">
+          <img src="logo.png" alt="Стройбаза на Монтажной" width="34" height="34" style="aspect-ratio: 1/1;" class="site-logo-img" onerror="if(!this.tried){this.tried=true; this.src='logo.PNG';}">
           <span class="logo-title">СТРОЙБАЗА <span>НА МОНТАЖНОЙ</span></span>
-          <span class="logo-subtitle">Невинномысск • Металлопрокат</span>
-        </div>
-      </a>
+        </a>
+      </div>
 
-      <nav class="header-nav">
-        <a href="#calculator" class="nav-link">Калькулятор веса</a>
-        <a href="#gost-table" class="nav-link">Таблица ГОСТ</a>
+      <nav class="header-nav" aria-label="Навигация по странице">
+        <a href="#calculator" class="nav-link active">Калькулятор</a>
+        <a href="#gost-table" class="nav-link">ГОСТ</a>
         <a href="#expert-advice" class="nav-link">Ветровые нагрузки</a>
-        <a href="contacts.html" class="nav-link">Контакты склада</a>
+        <a href="contacts.html" class="nav-link">Контакты</a>
       </nav>
 
       <div class="header-actions">
-        <div class="phone-block">
-          <a href="tel:+79887328161" class="phone-number">+7 (988) 732-81-61</a>
-          <span class="phone-hint">Оплата строго при выгрузке</span>
-        </div>
+        <a href="tel:+79887328161" class="phone-number">+7 (988) 732-81-61</a>
         <!-- ИСПРАВЛЕННАЯ ССЫЛКА НА WHATSAPP -->
         <a href="https://wa.me/79887328161?text=Здравствуйте!%20Интересует%20профильная%20труба%20со%20склада%20в%20Невинномысске" target="_blank" rel="noopener" class="btn-wa-header" title="Написать в WhatsApp">
-          <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.23 8.23 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.44 0-2.86-.38-4.11-1.1l-.29-.17-3.12.82.83-3.04-.19-.3a8.2 8.2 0 0 1-1.26-4.45c0-4.54 3.69-8.24 8.24-8.24m4.52 11.64c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.01-1.24-.74-.66-1.24-1.48-1.39-1.73-.14-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.13-.15.17-.25.25-.42.08-.17.04-.32-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.13.17 1.78 2.71 4.3 3.8 2.53 1.09 2.53.73 2.99.69.45-.05 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.23 8.23 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.44 0-2.86-.38-4.11-1.1l-.29-.17-3.12.82.83-3.04-.19-.3a8.2 8.2 0 0 1-1.26-4.45c0-4.54 3.69-8.24 8.24-8.24m4.52 11.64c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.01-1.24-.74-.66-1.24-1.48-1.39-1.73-.14-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.13-.15.17-.25.25-.42.08-.17.04-.32-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.13.17 1.78 2.71 4.3 3.8 2.53 1.09 2.53.73 2.99.69.45-.05 1.47-.6 1.67-1.18.21-.58.21-1.08.15-1.18-.06-.1-.23-.17-.48-.29"/></svg>
           <span class="btn-wa-text">WhatsApp</span>
         </a>
       </div>
     </div>
   </header>
 
-  <!-- ==========================================================================
-       BREADCRUMBS
-       ========================================================================== -->
-  <div class="breadcrumbs-bar">
-    <div class="container">
-      <ul class="breadcrumbs">
-        <li><a href="index.html">Главная</a></li>
-        <li class="breadcrumbs-separator">/</li>
-        <li><a href="index.html#catalog">Каталог металлопроката</a></li>
-        <li class="breadcrumbs-separator">/</li>
-        <li class="breadcrumbs-current">Профильные трубы в Невинномысске</li>
-      </ul>
-    </div>
-  </div>
-
   <main>
     <!-- ==========================================================================
-         HERO SECTION (H1 & TRUST BADGES)
+         HERO SECTION (ADVERTRONIC-INSPIRED)
          ========================================================================== -->
     <section class="hero-section">
       <div class="container">
-        <div class="hero-badge-wrap">
-          <span class="hero-tag">Честная металлобаза ГОСТ в Невинномысске в Невинномысске</span>
-          <span class="badge" style="margin-left: 6px;"><time datetime="2026-12-01">Прайс обновлен: 1 декабря 2026 г.</time></span>
-          <span class="hero-tag" style="border-color: rgba(16, 185, 129, 0.4); color: var(--accent-green);">ГОСТ 8645-68 и ГОСТ 8639-82</span>
+        <div class="breadcrumbs-bar">
+          <ul class="breadcrumbs">
+            <li><a href="index.html">Главная</a></li>
+            <li class="breadcrumbs-separator">/</li>
+            <li><a href="index.html#catalog">Каталог металлопроката</a></li>
+            <li class="breadcrumbs-separator">/</li>
+            <li class="breadcrumbs-current">Профильные трубы в Невинномысске</li>
+          </ul>
+          <span class="hero-updated"><time datetime="2026-12-01">Прайс от 1 декабря 2026</time></span>
         </div>
 
-        <h1 class="hero-title">
-          Профильные стальные трубы в Невинномысске <span>(ГОСТ 8645-68 / 8639-82)</span>
-        </h1>
+        <div class="hero-grid">
+          <div class="hero-main">
+            <h1 class="hero-title">
+              Профильные стальные трубы
+              <span class="hero-title-muted">в Невинномысске (ГОСТ 8645-68 / 8639-82)</span>
+            </h1>
 
-        <p class="hero-desc">
-          Прямые поставки прямоугольной и квадратной профильной трубы от <strong>20х20 до 80х80 мм</strong> со склада на ул. Монтажная, 10. Без заниженного «минусового ТУ»: честная стенка 1.5, 2.0 и 3.0 мм с запасом прочности под ветровые нагрузки региона («армавирец» до 28 м/с).
-         В наличии на складе; актуальный остаток уточняйте.</p>
+            <p class="hero-desc">
+              Прямые поставки прямоугольной и квадратной профильной трубы от 20х20 до 80х80 мм со склада на ул. Монтажная, 10. Честная стенка 1.5, 2.0 и 3.0 мм под ветровые нагрузки до 28 м/с.
+            </p>
 
-        <!-- COMMERCIAL TRUST BADGES -->
-        <div class="trust-badges-bar">
-          <div class="trust-badges-header">
-            <span class="trust-badges-header-dot"></span>
-            Гарантии качества металлопроката на ул. Монтажная, 10
-          </div>
-          <div class="trust-badges-grid">
-            <div class="trust-badge-item">
-              <span class="trust-badge-check">✓</span>
-              <span><strong>Честная толщина стенки 1.5, 2.0 и 3.0 мм:</strong> контрольный замер штангенциркулем при вас</span>
-            </div>
-            <div class="trust-badge-item">
-              <span class="trust-badge-check">✓</span>
-              <span><strong>В наличии на складе; актуальный остаток уточняйте:</strong> ходовые сечения отгружаем в день обращения</span>
-            </div>
-            <div class="trust-badge-item">
-              <span class="trust-badge-check">✓</span>
-              <span><strong>Резка по согласованию хлыстов 6 м пополам:</strong> по 3 м для быстрой перевозки в прицепе</span>
-            </div>
-            <div class="trust-badge-item">
-              <span class="trust-badge-check">✓</span>
-              <span><strong>Оплата водителю строго при получении:</strong> наличные, перевод или оплата по счету +7% за товары, без НДС</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- 4 USP PILLS -->
-        <div class="hero-advantages">
-          <div class="adv-pill">
-            <div class="adv-pill-icon">💵</div>
-            <div>
-              <div class="adv-pill-title">Оплата строго при выгрузке</div>
-              <div class="adv-pill-sub">Без риска: проверка толщины штангенциркулем перед расчетом на объекте.</div>
+            <div class="hero-cta-row">
+              <a href="#catalog" class="hero-btn-primary">Выбрать сечение ↓</a>
+              <a href="#calculator" class="hero-link-secondary">Рассчитать вес →</a>
             </div>
           </div>
 
-          <div class="adv-pill">
-            <div class="adv-pill-icon">✂️</div>
-            <div>
-              <div class="adv-pill-title">Резка по согласованию пополам</div>
-              <div class="adv-pill-sub">Хлысты 6.0 м режем по 3.0 м по согласованию для экономии на длинномерном транспорте.</div>
+          <div class="hero-metrics">
+            <div class="hero-metric">
+              <div class="hero-metric-val">от 68 ₽/м</div>
+              <div class="hero-metric-label">Сечения от 20х20 до 80х80 мм в наличии</div>
             </div>
-          </div>
-
-          <div class="adv-pill">
-            <div class="adv-pill-icon">🚚</div>
-            <div>
-              <div class="adv-pill-title">Срочная доставка от 1.5 ч</div>
-              <div class="adv-pill-sub">Газели 6м (от 1000 ₽) и манипуляторы 15т по Невинномысску и Кочубеевскому району.</div>
+            <div class="hero-metric">
+              <div class="hero-metric-val">1.5–3.0 мм</div>
+              <div class="hero-metric-label">Честная стенка ГОСТ, замер штангенциркулем</div>
             </div>
-          </div>
-
-          <div class="adv-pill">
-            <div class="adv-pill-icon">📐</div>
-            <div>
-              <div class="adv-pill-title">Замер штангенциркулем</div>
-              <div class="adv-pill-sub">Выдаем поверенный прибор: лично контролируйте толщину стенки перед оплатой.</div>
+            <div class="hero-metric">
+              <div class="hero-metric-val">от 1.5 ч</div>
+              <div class="hero-metric-label">Доставка от 1000 ₽, оплата при выгрузке</div>
             </div>
           </div>
         </div>
 
-        <!-- FILTER CHIPS -->
-        <div class="chips-section">
-          <div class="chips-label">
-            Быстрый выбор по сечениям и назначению:
-          </div>
-          <div class="chips-scroll-wrap" id="chipsNav">
-            <button class="chip-btn active" data-filter="all">Все позиции <span class="chip-counter">6</span></button>
-            <button class="chip-btn" data-filter="40x20">⚡ 40х20 лаги для забора</button>
-            <button class="chip-btn" data-filter="40x40">40х40 столбы</button>
-            <button class="chip-btn" data-filter="60x40">60х40 фермы навеса</button>
-            <button class="chip-btn" data-filter="60x60">60х60 стойки</button>
-            <button class="chip-btn" data-filter="80x80">80х80 мощная воротная</button>
-            <button class="chip-btn" data-filter="rect">Прямоугольная ГОСТ 8645</button>
-            <button class="chip-btn" data-filter="square">Квадратная ГОСТ 8639</button>
-            <a href="#calculator" class="chip-btn" style="border-color: rgba(214,189,122,0.5); color: var(--gold-light);">🧮 Калькулятор веса</a>
-            <a href="#gost-table" class="chip-btn" style="border-color: rgba(56,189,248,0.4); color: var(--accent-blue);">📋 Таблица ГОСТ</a>
-          </div>
+        <div class="hero-glass-grid">
+          <a href="#catalog" class="hero-glass-card">
+            <div>
+              <div class="hero-glass-title">Оплата строго при выгрузке</div>
+              <div class="hero-glass-desc">Проверка толщины стенки перед расчетом: наличные, перевод или счёт (+7%, без НДС).</div>
+            </div>
+            <span class="hero-glass-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="#calculator" class="hero-glass-card">
+            <div>
+              <div class="hero-glass-title">Резка хлыстов 6 м пополам</div>
+              <div class="hero-glass-desc">Режем по 3.0 м по согласованию для перевозки в прицепе без переплаты за длинномер.</div>
+            </div>
+            <span class="hero-glass-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a href="#gost-table" class="hero-glass-card">
+            <div>
+              <div class="hero-glass-title">Замер стенки штангенциркулем</div>
+              <div class="hero-glass-desc">Выдаем поверенный прибор перед погрузкой: никакого минусового ТУ.</div>
+            </div>
+            <span class="hero-glass-arrow" aria-hidden="true">→</span>
+          </a>
         </div>
       </div>
     </section>
+
+    <!-- FILTER CHIPS -->
+    <div class="container">
+      <div class="chips-section">
+        <div class="chips-label">
+          Быстрый выбор по сечениям и назначению:
+        </div>
+        <div class="chips-scroll-wrap" id="chipsNav">
+          <button class="chip-btn active" data-filter="all">Все позиции <span class="chip-counter">6</span></button>
+          <button class="chip-btn" data-filter="40x20">⚡ 40х20 лаги для забора</button>
+          <button class="chip-btn" data-filter="40x40">40х40 столбы</button>
+          <button class="chip-btn" data-filter="60x40">60х40 фермы навеса</button>
+          <button class="chip-btn" data-filter="60x60">60х60 стойки</button>
+          <button class="chip-btn" data-filter="80x80">80х80 мощная воротная</button>
+          <button class="chip-btn" data-filter="rect">Прямоугольная ГОСТ 8645</button>
+          <button class="chip-btn" data-filter="square">Квадратная ГОСТ 8639</button>
+          <a href="#calculator" class="chip-btn" style="border-color: rgba(214,189,122,0.5); color: var(--gold-light);">🧮 Калькулятор веса</a>
+          <a href="#gost-table" class="chip-btn" style="border-color: rgba(56,189,248,0.4); color: var(--accent-blue);">📋 Таблица ГОСТ</a>
+        </div>
+      </div>
+    </div>
 
     <!-- ==========================================================================
          PRODUCT CARDS CATALOG
@@ -1269,7 +1260,7 @@
         <div class="section-header">
           <div>
             <h2 class="section-title">Каталог профильных труб <span>в наличии</span></h2>
-            <p class="section-subtitle">Цены склада на Монтажной 10 актуальны на сегодня. Оплата при выгрузке!</p>
+            <p class="section-subtitle">Цены склада на Монтажной 10 актуальны на сегодня. Оплата при выгрузке! В наличии на складе; актуальный остаток уточняйте.</p>
           </div>
           <div style="font-size: 0.85rem; color: var(--text-muted);">
             Хлысты: <strong>6.0 м</strong> (резка пополам <strong>3.0 м по согласованию</strong>)
@@ -3603,6 +3594,34 @@
           <a href="kp-truba-armatura-nevinnomyssk.pdf" download class="sb-metal-download-btn">
             📥 Скачать прайс-лист (PDF)
           </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- COMMERCIAL TRUST BADGES BAR -->
+    <div class="container">
+      <div class="trust-badges-bar">
+        <div class="trust-badges-header">
+          <span class="trust-badges-header-dot"></span>
+          Гарантии качества металлопроката на ул. Монтажная, 10
+        </div>
+        <div class="trust-badges-grid">
+          <div class="trust-badge-item">
+            <span class="trust-badge-check">✓</span>
+            <span><strong>Честная толщина стенки 1.5, 2.0 и 3.0 мм:</strong> контрольный замер штангенциркулем при вас</span>
+          </div>
+          <div class="trust-badge-item">
+            <span class="trust-badge-check">✓</span>
+            <span><strong>В наличии на складе; актуальный остаток уточняйте:</strong> ходовые сечения отгружаем в день обращения</span>
+          </div>
+          <div class="trust-badge-item">
+            <span class="trust-badge-check">✓</span>
+            <span><strong>Резка по согласованию хлыстов 6 м пополам:</strong> по 3 м для быстрой перевозки в прицепе</span>
+          </div>
+          <div class="trust-badge-item">
+            <span class="trust-badge-check">✓</span>
+            <span><strong>Оплата водителю строго при получении:</strong> наличные, перевод или оплата по счету +7% за товары, без НДС</span>
+          </div>
         </div>
       </div>
     </div>
