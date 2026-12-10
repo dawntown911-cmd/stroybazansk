@@ -46,6 +46,7 @@ Allow: /*.woff2*
 # ------------------------------------------------------------------------------
 User-agent: Yandex
 User-agent: YandexBot
+User-agent: YandexAdditionalBot
 User-agent: YandexDirect
 User-agent: YandexRenderResourcesBot
 Allow: /

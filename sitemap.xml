@@ -283,4 +283,60 @@
     <priority>0.5</priority>
   </url>
 
+  <!-- 5. ЦИФРОВОЙ СТРОИТЕЛЬНЫЙ ХАБ И ИНЖЕНЕРНЫЕ РУКОВОДСТВА -->
+  <url>
+    <loc>https://stroybazansk.ru/stroy-hub.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://stroybazansk.ru/armatura-a500s-vs-a240-a400.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stroybazansk.ru/raschet-armatury-fundament-tablica.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stroybazansk.ru/priemka-armatury-gost-tu-shtangencirkul.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stroybazansk.ru/rashod-tsementa-m500-beton-rastvor.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stroybazansk.ru/septik-iz-kolets-zhbi-raschet-smeta.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stroybazansk.ru/raschet-shlakobloka-garazh-fbs-fundament.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stroybazansk.ru/raschet-proftruby-zabor-naves-tablica.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://stroybazansk.ru/inzheneriya-gruntov-dostavka-stavropolskiy-kray.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
 </urlset>
