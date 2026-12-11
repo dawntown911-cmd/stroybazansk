@@ -937,7 +937,94 @@
         line-height: 1.25 !important;
     }
 }
-    </style>
+    
+    /* === MAX MESSENGER BUTTONS (SURGICAL ADDITION) === */
+    .btn-max {
+      background: #222428;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+    }
+    .btn-max:hover {
+      background: #2c2f36;
+      border-color: rgba(255, 255, 255, 0.26);
+    }
+    .atw-messengers-grid .btn-max {
+      grid-column: 1 / -1;
+    }
+    .sb-messengers .sb-max {
+      grid-column: 1 / -1;
+      background: #222428;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      gap: 8px;
+    }
+    .sb-messengers .sb-max:hover {
+      background: #2c2f36;
+      border-color: rgba(255, 255, 255, 0.26);
+    }
+    .btn-max-footer {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 12px;
+      background: #222428;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      border-radius: 9999px;
+      font-weight: 700;
+      font-size: 0.78rem;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .hdr-mob-pill {
+      display: none;
+      width: 34px;
+      height: 34px;
+      min-width: 34px;
+      padding: 0;
+      border-radius: 9999px;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+    .hdr-mob-wa {
+      background: #25d366;
+      color: #07080c;
+    }
+    .hdr-mob-max {
+      background: #222428;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+    .hdr-pill-always {
+      display: inline-flex !important;
+      width: 36px !important;
+      height: 36px !important;
+      min-width: 36px !important;
+    }
+    @media (max-width: 1360px) {
+      .nav { gap: 10px !important; font-size: 0.78rem !important; white-space: nowrap !important; }
+      .header-actions { gap: 6px !important; }
+      .phone-block a { font-size: 0.88rem !important; }
+      .header-actions .btn-primary { padding: 8px 12px !important; font-size: 0.82rem !important; }
+    }
+    @media (max-width: 768px) {
+      .header-inner { display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 6px !important; }
+      .brand { flex: 1 1 auto !important; min-width: 0 !important; gap: 6px !important; overflow: hidden !important; }
+      .brand-name { min-width: 0 !important; overflow: hidden !important; }
+      .brand-name strong { display: block !important; font-size: 0.78rem !important; white-space: nowrap !important; overflow: hidden !important; text-overflow: ellipsis !important; }
+      .header-actions { display: flex !important; align-items: center !important; gap: 6px !important; flex-shrink: 0 !important; }
+      .header-actions .btn-primary { padding: 6px 9px !important; font-size: 0.74rem !important; min-height: 34px !important; height: 34px !important; }
+      .hdr-mob-pill { display: inline-flex !important; width: 34px !important; height: 34px !important; min-width: 34px !important; }
+    }
+</style>
 </head>
 <body>
     <div class="glow-bg"><div class="glow-top"></div><div class="glow-bottom"></div></div>
@@ -982,6 +1069,8 @@
                     <span>Пн–Сб: 8:00 – 18:00, Вс: выходной</span>
                 </div>
                 <a class="btn btn-primary" href="tel:+79887328161">Позвонить</a>
+                <a href="https://wa.me/79887328161" target="_blank" rel="noopener noreferrer" class="hdr-mob-pill hdr-mob-wa hdr-pill-always" title="WhatsApp" aria-label="Написать в WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67Z"/></svg></a>
+                <a href="https://max.ru/u/f9LHodD0cOJ2erkiTXI-7ek9NpuO7yOyARHRaWjxkfi303p-xp3LQkJS6l0" target="_blank" rel="noopener noreferrer" class="hdr-mob-pill hdr-mob-max hdr-pill-always" title="Написать в MAX" aria-label="Написать в MAX"><img src="icon-max.png" alt="" width="16" height="16" aria-hidden="true" style="width:16px;height:16px;object-fit:contain;border-radius:4px;flex-shrink:0;display:block;"></a>
             </div>
         </div>
     </header>
@@ -1517,6 +1606,7 @@
                             <a href="https://t.me/TimurSB" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; padding: 7px 14px; background: rgba(56, 189, 248, 0.15); border: 1px solid rgba(56, 189, 248, 0.4); color: #38bdf8; border-radius: 9999px; font-weight: 700; font-size: 0.78rem; text-decoration: none;">
                                 Telegram
                             </a>
+              <a href="https://max.ru/u/f9LHodD0cOJ2erkiTXI-7ek9NpuO7yOyARHRaWjxkfi303p-xp3LQkJS6l0" target="_blank" rel="noopener noreferrer" class="btn-max-footer" title="Написать в MAX"><img src="icon-max.png" alt="" width="16" height="16" aria-hidden="true" style="width:16px;height:16px;object-fit:contain;border-radius:4px;flex-shrink:0;display:block;"><span>MAX</span></a>
                         </div>
                         <a href="mailto:stroybazansk@mail.ru" style="color: #6b7280; font-size: 0.8rem; text-decoration: none; margin-top: 6px;">stroybazansk@mail.ru</a>
                     </div>
@@ -1655,6 +1745,7 @@
           <a href="https://t.me/TimurSB" target="_blank" rel="noopener noreferrer" class="sb-btn-messenger sb-tg">
             <span>Telegram</span>
           </a>
+      <a href="https://max.ru/u/f9LHodD0cOJ2erkiTXI-7ek9NpuO7yOyARHRaWjxkfi303p-xp3LQkJS6l0" target="_blank" rel="noopener noreferrer" class="sb-btn-messenger sb-max"><img src="icon-max.png" alt="" width="16" height="16" aria-hidden="true" style="width:16px;height:16px;object-fit:contain;border-radius:4px;flex-shrink:0;display:block;"><span>Написать в MAX</span></a>
         </div>
       </div>
     </aside>
@@ -1718,6 +1809,43 @@
             }
         });
     });
+    </script>
+  <script>
+        let analyticsInit = false;
+        function startAnalytics() {
+            if (analyticsInit) return;
+            analyticsInit = true;
+
+            // Яндекс.Метрика (с выключенным вебвизором, чтобы не вешать процессор)
+            (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+            m[i].l=1*new Date();
+            k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+            (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+            ym(112839345, "init", {
+                clickmap: true,
+                trackLinks: true,
+                accurateTrackBounce: true,
+                webvisor: false
+            });
+
+            // Рамблер Топ-100
+            (function (w, d, c) {
+                (w[c] = w[c] || []).push(function() {
+                    try { w.top100Counter = new top100({ project: 7751868 }); } catch(e) {}
+                });
+                var n = d.getElementsByTagName("script")[0], s = d.createElement("script");
+                s.type = "text/javascript"; s.async = true;
+                s.src = "https://st.top100.ru/top100/top100.js";
+                n.parentNode.insertBefore(s, n);
+            })(window, document, "_top100q");
+        }
+
+        // Запуск только по первому скроллу/клику или через 2.5 секунды
+        ['scroll', 'mousemove', 'touchstart', 'keydown'].forEach(ev => {
+            window.addEventListener(ev, startAnalytics, { once: true, passive: true });
+        });
+        setTimeout(startAnalytics, 2500);
     </script>
 </body>
 </html>

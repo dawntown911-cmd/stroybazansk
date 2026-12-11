@@ -1423,7 +1423,109 @@
       }
       .btn-wa-header { width: 38px !important; height: 38px !important; padding: 0 !important; justify-content: center !important; border-radius: 8px !important; }
     }
-  </style>
+  
+    /* === MAX MESSENGER BUTTONS (SURGICAL ADDITION) === */
+    .btn-max-header {
+      background: #222428;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 8px 14px;
+      border-radius: 9999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+    .btn-max-header:hover {
+      background: #2c2f36;
+      border-color: rgba(255, 255, 255, 0.24);
+      transform: translateY(-1px);
+    }
+    .sb-drawer-max {
+      margin-top: 8px;
+      width: 100%;
+      box-sizing: border-box;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 16px;
+      background: #222428;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 9999px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+    .sb-drawer-max:hover {
+      background: #2c2f36;
+      border-color: rgba(255, 255, 255, 0.25);
+    }
+    .btn-max-footer {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 12px;
+      background: #222428;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      border-radius: 9999px;
+      font-weight: 700;
+      font-size: 0.78rem;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .btn-max-footer:hover {
+      background: #2c2f36;
+      border-color: rgba(255, 255, 255, 0.26);
+    }
+    .btn-max-span {
+      grid-column: 1 / -1;
+      background: #222428;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 13px 18px;
+      border-radius: 10px;
+      font-size: 0.94rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+    .btn-max-span:hover {
+      background: #2c2f36;
+      border-color: rgba(255, 255, 255, 0.26);
+      transform: translateY(-2px);
+    }
+    @media (max-width: 1360px) {
+      .header-nav { gap: 14px !important; }
+      .header-nav .nav-link { font-size: 0.84rem !important; }
+      .header-actions { gap: 8px !important; }
+      .phone-number { font-size: 0.9rem !important; }
+      .btn-wa-header, .btn-max-header { padding: 7px 11px !important; font-size: 0.8rem !important; }
+    }
+    @media (max-width: 640px) {
+      .btn-max-header {
+        width: 38px !important;
+        height: 38px !important;
+        min-width: 38px !important;
+        max-width: 38px !important;
+        padding: 0 !important;
+        justify-content: center !important;
+      }
+      .btn-max-header span { display: none !important; }
+    }
+</style>
 </head>
 <body>
 
@@ -1484,6 +1586,10 @@
         <a href="https://wa.me/79887328161?text=Здравствуйте!%20Интересует%20смета%20на%20армопояс%20дома%2010х10%20м%20со%20склада%20в%20Невинномысске" target="_blank" rel="noopener" class="btn-wa-header" title="Написать в WhatsApp">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67Z"/></svg>
           <span>WhatsApp</span>
+        </a>
+        <a href="https://max.ru/u/f9LHodD0cOJ2erkiTXI-7ek9NpuO7yOyARHRaWjxkfi303p-xp3LQkJS6l0" target="_blank" rel="noopener noreferrer" class="btn-max-header" title="Написать в MAX">
+          <img src="icon-max.png" alt="" width="16" height="16" aria-hidden="true" style="width:16px;height:16px;object-fit:contain;border-radius:4px;flex-shrink:0;display:block;">
+          <span>MAX</span>
         </a>
       </div>
     </div>
@@ -1682,6 +1788,10 @@
               <a href="https://wa.me/79887328161?text=Здравствуйте!%20Хочу%20заказать%20готовый%20комплект%20на%20армопояс%20дома%2010х10%20м%20за%2022130%20руб.%20со%20склада%20на%20Монтажной%2010" target="_blank" rel="noopener" class="btn-wa-package">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67Z"/></svg>
                 Заказ сметы в WhatsApp
+              </a>
+              <a href="https://max.ru/u/f9LHodD0cOJ2erkiTXI-7ek9NpuO7yOyARHRaWjxkfi303p-xp3LQkJS6l0" target="_blank" rel="noopener noreferrer" class="btn-max-span">
+                <img src="icon-max.png" alt="" width="18" height="18" aria-hidden="true" style="width:18px;height:18px;object-fit:contain;border-radius:4px;flex-shrink:0;display:block;">
+                <span>Написать в MAX</span>
               </a>
             </div>
 
@@ -2066,6 +2176,10 @@
               <a href="https://t.me/TimurSB" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; padding: 7px 14px; background: rgba(56, 189, 248, 0.15); border: 1px solid rgba(56, 189, 248, 0.4); color: #38bdf8; border-radius: 9999px; font-weight: 700; font-size: 0.78rem; text-decoration: none;">
                 Telegram
               </a>
+              <a href="https://max.ru/u/f9LHodD0cOJ2erkiTXI-7ek9NpuO7yOyARHRaWjxkfi303p-xp3LQkJS6l0" target="_blank" rel="noopener noreferrer" class="btn-max-footer" title="Написать в MAX">
+                <img src="icon-max.png" alt="" width="16" height="16" aria-hidden="true" style="width:16px;height:16px;object-fit:contain;border-radius:4px;flex-shrink:0;display:block;">
+                <span>MAX</span>
+              </a>
             </div>
             <a href="mailto:stroybazansk@mail.ru" style="color: #6b7280; font-size: 0.8rem; text-decoration: none; margin-top: 6px;">stroybazansk@mail.ru</a>
           </div>
@@ -2137,6 +2251,10 @@
         <div class="sb-drawer-hint">Оплата при выгрузке водителю-экспедитору</div>
         <a href="https://wa.me/79887328161?text=Здравствуйте!%20Интересует%20смета%20на%20армопояс%20дома%2010х10%20со%20склада%20на%20Монтажной%2010" target="_blank" rel="noopener" class="sb-drawer-wa">
           Написать в WhatsApp
+        </a>
+        <a href="https://max.ru/u/f9LHodD0cOJ2erkiTXI-7ek9NpuO7yOyARHRaWjxkfi303p-xp3LQkJS6l0" target="_blank" rel="noopener noreferrer" class="sb-drawer-max">
+          <img src="icon-max.png" alt="" width="18" height="18" aria-hidden="true" style="width:18px;height:18px;object-fit:contain;border-radius:4px;flex-shrink:0;display:block;">
+          <span>Написать в MAX</span>
         </a>
       </div>
     </div>
@@ -2539,5 +2657,42 @@
       if (overlay) overlay.addEventListener('click', closeDrawer);
     });
   </script>
+  <script>
+        let analyticsInit = false;
+        function startAnalytics() {
+            if (analyticsInit) return;
+            analyticsInit = true;
+
+            // Яндекс.Метрика (с выключенным вебвизором, чтобы не вешать процессор)
+            (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+            m[i].l=1*new Date();
+            k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+            (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+            ym(112839345, "init", {
+                clickmap: true,
+                trackLinks: true,
+                accurateTrackBounce: true,
+                webvisor: false
+            });
+
+            // Рамблер Топ-100
+            (function (w, d, c) {
+                (w[c] = w[c] || []).push(function() {
+                    try { w.top100Counter = new top100({ project: 7751868 }); } catch(e) {}
+                });
+                var n = d.getElementsByTagName("script")[0], s = d.createElement("script");
+                s.type = "text/javascript"; s.async = true;
+                s.src = "https://st.top100.ru/top100/top100.js";
+                n.parentNode.insertBefore(s, n);
+            })(window, document, "_top100q");
+        }
+
+        // Запуск только по первому скроллу/клику или через 2.5 секунды
+        ['scroll', 'mousemove', 'touchstart', 'keydown'].forEach(ev => {
+            window.addEventListener(ev, startAnalytics, { once: true, passive: true });
+        });
+        setTimeout(startAnalytics, 2500);
+    </script>
 </body>
 </html>
