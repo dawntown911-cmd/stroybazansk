@@ -3014,6 +3014,8 @@ _tmr.push({id: "3828579", type: "pageView", start: (new Date()).getTime()});
         '</a>';
 
       document.getElementById('order-success').style.display = 'block';
+      window._tmr = window._tmr || [];
+      window._tmr.push({ type: 'reachGoal', id: 3828579, value: 20000, goal: 'lead' });
 
       localStorage.setItem('sb_cart', JSON.stringify(cart));
       updateCartUI();
@@ -3060,6 +3062,17 @@ _tmr.push({id: "3828579", type: "pageView", start: (new Date()).getTime()});
             window.addEventListener(ev, startAnalytics, { once: true, passive: true });
         });
         setTimeout(startAnalytics, 2500);
+    </script>
+    <script>
+      (function () {
+        var SELECTOR = 'a[href^="tel:"], a[href*="wa.me/"], a[href*="whatsapp.com"], a[href*="t.me/"], a[href*="telegram.me"], a[href*="max.ru/"], #calcWaBtn, button[onclick*="sendCanopyOrder"], button[onclick*="sendFenceOrder"], button[onclick*="sendFoundOrder"]';
+        document.addEventListener('click', function (e) {
+          if (!e.target || typeof e.target.closest !== 'function') return;
+          if (!e.target.closest(SELECTOR)) return;
+          window._tmr = window._tmr || [];
+          window._tmr.push({ type: 'reachGoal', id: 3828579, value: 20000, goal: 'lead' });
+        });
+      })();
     </script>
 </body>
 </html>
