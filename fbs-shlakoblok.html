@@ -425,7 +425,84 @@
             .products-grid { grid-template-columns: 1fr; }
             .card-actions-2btn { grid-template-columns: 1fr; }
         }
-    </style>
+    
+    /* === MAX MESSENGER BUTTONS (SURGICAL ADDITION) === */
+    .btn-max {
+      background: #222428;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+    }
+    .btn-max:hover {
+      background: #2c2f36;
+      border-color: rgba(255, 255, 255, 0.26);
+    }
+    .atw-messengers-grid .btn-max {
+      grid-column: 1 / -1;
+    }
+    .sb-messengers .sb-max {
+      grid-column: 1 / -1;
+      background: #222428;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      gap: 8px;
+    }
+    .sb-messengers .sb-max:hover {
+      background: #2c2f36;
+      border-color: rgba(255, 255, 255, 0.26);
+    }
+    .btn-max-footer {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 12px;
+      background: #222428;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      border-radius: 9999px;
+      font-weight: 700;
+      font-size: 0.78rem;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .hdr-mob-pill {
+      display: none;
+      width: 34px;
+      height: 34px;
+      min-width: 34px;
+      padding: 0;
+      border-radius: 9999px;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+    .hdr-mob-wa {
+      background: #25d366;
+      color: #07080c;
+    }
+    .hdr-mob-max {
+      background: #222428;
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+    }
+    .hdr-pill-always {
+      display: inline-flex !important;
+      width: 36px !important;
+      height: 36px !important;
+      min-width: 36px !important;
+    }
+    @media (max-width: 768px) {
+      .header-actions { display: flex !important; align-items: center !important; gap: 6px !important; }
+      .header-actions .btn-primary { padding: 7px 10px !important; font-size: 0.78rem !important; min-height: 34px !important; }
+      .hdr-mob-pill { display: inline-flex !important; }
+    }
+</style>
 </head>
 <body>
     <div class="glow-bg"><div class="glow-top"></div><div class="glow-bottom"></div></div>
@@ -474,6 +551,8 @@
                     <span>Пн–Сб: 8:00 – 18:00, Вс: выходной</span>
                 </div>
                 <a class="btn btn-primary" href="tel:+79887328161">Позвонить</a>
+                <a href="https://wa.me/79887328161" target="_blank" rel="noopener noreferrer" class="hdr-mob-pill hdr-mob-wa" title="WhatsApp" aria-label="Написать в WhatsApp"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67Z"/></svg></a>
+                <a href="https://max.ru/u/f9LHodD0cOJ2erkiTXI-7ek9NpuO7yOyARHRaWjxkfi303p-xp3LQkJS6l0" target="_blank" rel="noopener noreferrer" class="hdr-mob-pill hdr-mob-max" title="Написать в MAX" aria-label="Написать в MAX"><img src="icon-max.png" alt="" width="16" height="16" aria-hidden="true" style="width:16px;height:16px;object-fit:contain;border-radius:4px;flex-shrink:0;display:block;"></a>
             </div>
         </div>
     </header>
@@ -494,6 +573,7 @@
                     <a class="btn btn-primary" href="#catalog">Выбрать блоки и шлакоблок</a>
                     <a class="btn btn-wa" href="https://wa.me/79887328161?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D1%8E%D1%82%20%D0%B1%D0%BB%D0%BE%D0%BA%D0%B8%20%D0%A4%D0%91%D0%A1%20%D0%B8%20%D1%88%D0%BB%D0%B0%D0%BA%D0%BE%D0%B1%D0%BB%D0%BE%D0%BA%20%D1%81%20%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%BE%D0%B9." target="_blank" rel="noopener">Написать в WhatsApp</a>
                     <a class="btn btn-tg" href="https://t.me/TimurSB" target="_blank" rel="noopener">Telegram менеджера</a>
+                    <a class="btn btn-max" href="https://max.ru/u/f9LHodD0cOJ2erkiTXI-7ek9NpuO7yOyARHRaWjxkfi303p-xp3LQkJS6l0" target="_blank" rel="noopener noreferrer"><img src="icon-max.png" alt="" width="18" height="18" aria-hidden="true" style="width:18px;height:18px;object-fit:contain;border-radius:4px;flex-shrink:0;display:block;"><span>Написать в MAX</span></a>
                 </div>
             </div>
         </section>
@@ -1276,6 +1356,7 @@
                         <div style="display: flex; gap: 8px; margin-top: 6px;">
                             <a href="https://wa.me/79887328161" target="_blank" rel="noopener" class="btn btn-wa" style="height: 32px; padding: 0 10px; font-size: 0.76rem;">WhatsApp</a>
                             <a href="https://t.me/TimurSB" target="_blank" rel="noopener" class="btn btn-tg" style="height: 32px; padding: 0 10px; font-size: 0.76rem;">Telegram</a>
+                            <a href="https://max.ru/u/f9LHodD0cOJ2erkiTXI-7ek9NpuO7yOyARHRaWjxkfi303p-xp3LQkJS6l0" target="_blank" rel="noopener noreferrer" class="btn btn-max" style="height: 32px; padding: 0 10px; font-size: 0.76rem; gap: 5px;"><img src="icon-max.png" alt="" width="16" height="16" aria-hidden="true" style="width:16px;height:16px;object-fit:contain;border-radius:4px;flex-shrink:0;display:block;"><span>MAX</span></a>
                         </div>
                         <a href="mailto:stroybazansk@mail.ru" style="color: var(--soft); font-size: 0.8rem; margin-top: 4px;">stroybazansk@mail.ru</a>
                     </div>
@@ -1384,6 +1465,7 @@
                 <a href="https://t.me/TimurSB" target="_blank" rel="noopener" class="btn btn-tg" style="height: 38px; font-size: 0.8rem; border-radius: 6px;">
                     Telegram
                 </a>
+                <a href="https://max.ru/u/f9LHodD0cOJ2erkiTXI-7ek9NpuO7yOyARHRaWjxkfi303p-xp3LQkJS6l0" target="_blank" rel="noopener noreferrer" class="btn btn-max" style="grid-column: 1 / -1; height: 38px; font-size: 0.8rem; border-radius: 6px;"><img src="icon-max.png" alt="" width="16" height="16" aria-hidden="true" style="width:16px;height:16px;object-fit:contain;border-radius:4px;flex-shrink:0;display:block;"><span>Написать в MAX</span></a>
             </div>
         </div>
     </aside>
